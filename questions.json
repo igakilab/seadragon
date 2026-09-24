@@ -1,0 +1,99 @@
+[
+  {
+    "genre": "生き物",
+    "difficulty": "子供向け",
+    "text": "世界で一番大きな生き物は？",
+    "choice1": "シロナガスクジラ",
+    "choice2": "アフリカゾウ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "子供向け",
+    "text": "パンダの主食は？",
+    "choice1": "タケノコ",
+    "choice2": "笹",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "子供向け",
+    "text": "野生のコアラが住んでいる場所は？",
+    "choice1": "南アフリカ",
+    "choice2": "オーストラリア",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "子供向け",
+    "text": "コアラが1日のうち半分以上の時間を使ってしているのは？",
+    "choice1": "寝ること",
+    "choice2": "走ること",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "子供向け",
+    "text": "一番速く走れる動物は？",
+    "choice1": "チーター",
+    "choice2": "シマウマ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "チーターが走るときの一番速いスピードはどれ？",
+    "choice1": "車",
+    "choice2": "自転車",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+
+  
+  {
+    "difficulty": "子供向け",
+    "genre": "地理",
+    "text": "世界で最も深いところにある海溝の名前として正しいのはどちらでしょうか？",
+    "choice1": "マリアナ海溝",
+    "choice2": "トンガ・ケルマデック海溝",
+    "answer": "choice1",
+    "time_limit": 5
+  },
+
+
+  { 
+    "genre": "音楽",
+    "difficulty": "子供向け",
+    "text": "ドレミの歌のドは？",
+    "choice1": "ドーナツ",
+    "choice2": "ドラム",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+
+  { 
+    "genre": "音楽",
+    "difficulty": "子供向け",
+    "text": "アイネクライネナハトムジークをかいた人は？",
+    "choice1": "モーツァルト",
+    "choice2": "ショパン",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+
+  { 
+    "genre": "音楽",
+    "difficulty": "子供向け",
+    "text": "音に空間的な広がりや奥行きを持たせるエフェクトは？",
+    "choice1": "リバーブ",
+    "choice2": "イコライザー",
+    "answer": "choice1",
+    "time_limit": 10
+  }
+]
