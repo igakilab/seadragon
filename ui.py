@@ -1,0 +1,546 @@
+"""ui.py"""
+import os
+import math
+import pygame
+
+WIDTH, HEIGHT = 1280, 720
+FULLSCREEN = False
+
+ZOOM_MAX   = 1.40
+ZOOM_SLOW  = 0.06
+ZOOM_RUSH  = 0.34
+
+# GAME OVER 演出の調整用
+CRASH_AT   = 0.30     # 衝突する瞬間（0.0〜1.0 の進行度）
+CRASH_ZOOM = 0.34     # 突進でどこまで寄るか
+SHAKE_AMP  = 26       # 衝突時の画面の揺れ幅（px）
+CRASH_FADE = 0.92     # 行き止まりが出きるタイミング（CRASH_AT に対する割合）
+SINK_PAN   = 0.95     # どれだけ視点が下がるか（0.0〜1.0）
+SINK_LEVEL = 0.66     # 最終的な水位（画面高さに対する割合）
+
+_BASE = os.path.dirname(os.path.abspath(__file__))
+BG_DIR = os.path.join(_BASE, "assets", "bg")
+UI_DIR = os.path.join(_BASE, "assets", "ui")
+
+SIGN_RECT = pygame.Rect(  40,  38,  930, 108)
+CARD_L    = pygame.Rect(  85, 225,  360, 330)
+CARD_R    = pygame.Rect( 835, 225,  360, 330)
+TIMER_C   = (WIDTH // 2, 275)
+CAM_RECT  = pygame.Rect(1004,  30,  248, 140)
+DEST_L    = pygame.Rect(  85, 566,  360,  46)
+DEST_R    = pygame.Rect( 835, 566,  360,  46)
+CHOSEN    = pygame.Rect( 410, 190,  460, 340)   # suspense で中央に出すカード
+VOTE_Y    = 676
+
+FONTS = "meiryo,yugothic,msgothic,notosanscjkjp,notosansjp,ipagothic,takaogothic"
+
+_screen = None
+_font_cache   = {}
+_img_cache    = {}
+_bgsrc_cache  = {}
+_last_bg      = None
+_bg_t0        = 0
+
+# BGM保存用ディレクトリの設定
+BGM_DIR = os.path.join(_BASE, "assets", "bgm")
+SE_DIR = os.path.join(_BASE, "assets", "se")
+_current_bgm = None
+
+def init(surface=None):
+    global _screen
+    pygame.init()
+    try:
+        pygame.mixer.init()  # ミキサー初期化
+    except Exception as e:
+        print(f"[ui] mixer init error: {e}")
+
+    if surface is not None:
+        _screen = surface
+        return
+    flags = pygame.FULLSCREEN if FULLSCREEN else 0
+    _screen = pygame.display.set_mode((WIDTH, HEIGHT), flags)
+    pygame.display.set_caption("quiz game")
+
+def play_bgm(name, loop=-1, volume=0.5):
+    global _current_bgm
+    if _current_bgm == name:
+        return
+    _current_bgm = name
+    path = os.path.join(BGM_DIR, name)
+    if not os.path.exists(path):
+        print(f"[ui] BGMファイルが見つかりません: {path}")
+        return
+    try:
+        pygame.mixer.music.load(path)
+        pygame.mixer.music.set_volume(volume)
+        pygame.mixer.music.play(loop)
+    except Exception as e:
+        print(f"[ui] BGM再生エラー: {e}")
+
+def play_se(name, volume=0.7):
+    path = os.path.join(SE_DIR, name)
+    if not os.path.exists(path):
+        print(f"[ui] SEファイルが見つかりません: {path}")
+        return
+    try:
+        sound = pygame.mixer.Sound(path)
+        sound.set_volume(volume)
+        sound.play()
+    except Exception as e:
+        print(f"[ui] SE再生エラー: {e}")
+########
+
+def init(surface=None):
+    global _screen
+    pygame.init()
+    if surface is not None:
+        _screen = surface
+        return
+    flags = pygame.FULLSCREEN if FULLSCREEN else 0
+    _screen = pygame.display.set_mode((WIDTH, HEIGHT), flags)
+    pygame.display.set_caption("quiz game")
+
+
+def _font(size, bold=False):
+    key = (size, bold)
+    if key not in _font_cache:
+        _font_cache[key] = pygame.font.SysFont(FONTS, size, bold=bold)
+    return _font_cache[key]
+
+
+def _img(directory, name):
+    if not name:
+        return None
+    key = os.path.join(directory, name)
+    if key not in _img_cache:
+        try:
+            _img_cache[key] = pygame.image.load(key).convert_alpha()
+        except Exception:
+            _img_cache[key] = None
+    return _img_cache[key]
+
+
+def _placeholder_bg(name):
+    """素材が無くても落ちないようにするための代用画像"""
+    surf = pygame.Surface((WIDTH, HEIGHT))
+    seed = sum(ord(c) for c in (name or "none"))
+    top = ((seed * 37) % 90 + 20, (seed * 53) % 90 + 30, (seed * 71) % 90 + 60)
+    for y in range(HEIGHT):
+        r = y / HEIGHT
+        pygame.draw.line(surf, (int(top[0] * (1 - r * .7)),
+                                int(top[1] * (1 - r * .7)),
+                                int(top[2] * (1 - r * .5))), (0, y), (WIDTH, y))
+    f = _font(26)
+    t = f.render(f"[背景未設定] {name or '-'}", True, (255, 255, 255))
+    surf.blit(t, t.get_rect(center=(WIDTH // 2, HEIGHT - 40)))
+    return surf
+
+
+def _bg_source(name):
+    if name not in _bgsrc_cache:
+        img = _img(BG_DIR, name) or _placeholder_bg(name)
+        tw, th = int(WIDTH * ZOOM_MAX), int(HEIGHT * ZOOM_MAX)
+        iw, ih = img.get_size()
+        scale = max(tw / iw, th / ih)
+        # int() の切り捨てで 1px 足りなくなることがあるので、必ず tw,th 以上を確保する
+        big = pygame.transform.smoothscale(
+            img, (max(tw, math.ceil(iw * scale)), max(th, math.ceil(ih * scale))))
+        rect = pygame.Rect(0, 0, tw, th)
+        rect.center = big.get_rect().center
+        _bgsrc_cache[name] = big.subsurface(rect).copy().convert()
+    return _bgsrc_cache[name]
+
+
+def _draw_bg(name, zoom=1.0, alpha=255, oy=0.0, ox=0.0):
+    """oy/ox: -1.0〜1.0 で切り出し位置をずらす（oy が + で下＝視点が沈む）"""
+    src = _bg_source(name)
+    zoom = max(1.0, min(zoom, ZOOM_MAX))
+    sw, sh = src.get_size()
+    rw, rh = int(sw / zoom), int(sh / zoom)
+    rect = pygame.Rect(0, 0, rw, rh)
+    cx, cy = src.get_rect().center
+    rect.center = (cx + int((sw - rw) / 2 * max(-1.0, min(1.0, ox))),
+                   cy + int((sh - rh) / 2 * max(-1.0, min(1.0, oy))))
+    view = pygame.transform.smoothscale(src.subsurface(rect), (WIDTH, HEIGHT))
+    if alpha < 255:
+        view.set_alpha(alpha)
+    _screen.blit(view, (0, 0))
+
+
+def _seg(p, a, b):
+    """進行度 p を、区間 [a, b] の中の 0.0〜1.0 に変換する"""
+    if p <= a:
+        return 0.0
+    if p >= b:
+        return 1.0
+    return (p - a) / (b - a)
+
+
+def _ease_out(t):
+    return 1 - (1 - t) ** 3
+
+
+def _ease_in(t):
+    return t * t * t
+
+
+def _ease_out_back(t, s=1.9):
+    """1.0 を少し行き過ぎてから戻る＝バウンス"""
+    t -= 1
+    return t * t * ((s + 1) * t + s) + 1
+
+
+def _wrap(text, font, max_w):
+    lines, cur = [], ""
+    for ch in str(text):
+        if ch == "\n":
+            lines.append(cur); cur = ""; continue
+        if cur and font.size(cur + ch)[0] > max_w:
+            lines.append(cur); cur = ch
+        else:
+            cur += ch
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def _text(s, size, color, center, bold=False, outline=(0, 0, 0), ow=2):
+    f = _font(size, bold)
+    img = f.render(str(s), True, color)
+    r = img.get_rect(center=center)
+    if ow:
+        o = f.render(str(s), True, outline)
+        for dx, dy in ((-ow, 0), (ow, 0), (0, -ow), (0, ow),
+                       (-ow, -ow), (ow, -ow), (-ow, ow), (ow, ow)):
+            _screen.blit(o, r.move(dx, dy))
+    _screen.blit(img, r)
+
+
+def _text_surf(s, size, color, bold=False, outline=(0, 0, 0), ow=3):
+    """縁取り付きテキストを Surface で返す（拡大・透過させたいとき用）"""
+    f = _font(size, bold)
+    img = f.render(str(s), True, color)
+    if not ow:
+        return img
+    w, h = img.get_size()
+    surf = pygame.Surface((w + ow * 2, h + ow * 2), pygame.SRCALPHA)
+    o = f.render(str(s), True, outline)
+    for dx, dy in ((-ow, 0), (ow, 0), (0, -ow), (0, ow),
+                   (-ow, -ow), (ow, -ow), (-ow, ow), (ow, ow)):
+        surf.blit(o, (ow + dx, ow + dy))
+    surf.blit(img, (ow, ow))
+    return surf
+
+
+def _blit(surf, center, scale=1.0, alpha=255):
+    if scale != 1.0:
+        w, h = surf.get_size()
+        surf = pygame.transform.smoothscale(
+            surf, (max(1, int(w * scale)), max(1, int(h * scale))))
+    if alpha < 255:
+        surf = surf.copy()
+        surf.set_alpha(int(alpha))
+    _screen.blit(surf, surf.get_rect(center=center))
+
+
+def _text_block(s, rect, size, color, bold=False, outline=None, line_gap=6):
+    """rect に収まるまでフォントを縮めて複数行で描く"""
+    while size > 14:
+        f = _font(size, bold)
+        lines = _wrap(s, f, rect.w - 24)
+        h = len(lines) * (f.get_height() + line_gap) - line_gap
+        if h <= rect.h - 12:
+            break
+        size -= 2
+    f = _font(size, bold)
+    lines = _wrap(s, f, rect.w - 24)
+    h = len(lines) * (f.get_height() + line_gap) - line_gap
+    y = rect.centery - h // 2 + f.get_height() // 2
+    for ln in lines:
+        _text(ln, size, color, (rect.centerx, y), bold,
+              outline=outline, ow=(2 if outline else 0))
+        y += f.get_height() + line_gap
+
+
+def _panel(rect, name, fallback_fill, fallback_edge, radius=18):
+    """UI画像があれば貼る。無ければ角丸矩形で代用する"""
+    img = _img(UI_DIR, name)
+    if img:
+        _screen.blit(pygame.transform.smoothscale(img, rect.size), rect.topleft)
+    else:
+        pygame.draw.rect(_screen, fallback_fill, rect, border_radius=radius)
+        pygame.draw.rect(_screen, fallback_edge, rect, width=5, border_radius=radius)
+
+
+def _sign(text):
+    _panel(SIGN_RECT, "sign.png", (150, 96, 46), (96, 58, 24), radius=6)
+    _text_block(text, SIGN_RECT.inflate(-40, -20), 42, (255, 255, 255),
+                bold=True, outline=(60, 30, 10))
+
+
+def _card(rect, text, highlight=None):
+    _panel(rect, "card.png", (250, 250, 250), (110, 110, 120))
+    _text_block(text, rect.inflate(-30, -30), 64, (25, 25, 30), bold=True)
+    if highlight:
+        pygame.draw.rect(_screen, highlight, rect.inflate(14, 14),
+                         width=8, border_radius=24)
+
+
+def _dest(rect, label):
+    """カードの下に「この選択肢を選ぶとどこへ行くか」を出す"""
+    if not label:
+        return
+    plate = pygame.Surface(rect.size, pygame.SRCALPHA)
+    pygame.draw.rect(plate, (0, 0, 0, 145), plate.get_rect(), border_radius=rect.h // 2)
+    _screen.blit(plate, rect.topleft)
+    _text(f"→ {label}", 26, (180, 225, 255), rect.center, bold=True, ow=2)
+
+
+def _timer(t):
+    """背景の色に負けないよう、半透明の下地を敷いてから描く"""
+    f = _font(82, True)
+    txt = f"{t:.2f}"
+    w, h = f.size(txt)
+    plate = pygame.Rect(0, 0, w + 56, h + 12)
+    plate.center = TIMER_C
+    s = pygame.Surface(plate.size, pygame.SRCALPHA)
+    pygame.draw.rect(s, (0, 0, 0, 130), s.get_rect(), border_radius=plate.h // 2)
+    _screen.blit(s, plate.topleft)
+    _text(txt, 82, (255, 220, 0), TIMER_C, bold=True, ow=3)
+
+
+def _hud(state):
+    band = pygame.Surface((WIDTH, 76), pygame.SRCALPHA)
+    pygame.draw.rect(band, (0, 0, 0, 110), band.get_rect())
+    _screen.blit(band, (0, HEIGHT - 76))
+    d, md = state.get("depth"), state.get("max_depth")
+    if d and md:
+        _text(f"{d} / {md} 問目", 30, (255, 255, 255), (110, 180), bold=True)
+    _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
+          32, (150, 215, 255), (WIDTH // 2, VOTE_Y), bold=True)
+
+
+def _draw_camera(frame, rect):
+    if frame is None:
+        return
+    import cv2
+    rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB).transpose(1, 0, 2)
+    surf = pygame.transform.smoothscale(pygame.surfarray.make_surface(rgb), rect.size)
+    _screen.blit(surf, rect.topleft)
+    pygame.draw.rect(_screen, (230, 230, 230), rect, width=3, border_radius=4)
+
+
+def _draw_path(path, y, p, t0, t1):
+    """通った経路を1つずつ順に出す"""
+    if not path:
+        return
+    f = _font(32, True)
+    parts = []
+    for i, label in enumerate(path):
+        if i:
+            parts.append(" → ")
+        parts.append(label)
+    widths = [f.size(t)[0] for t in parts]
+    x = WIDTH // 2 - sum(widths) // 2
+    step = (t1 - t0) / len(path)
+    for i, t in enumerate(parts):
+        a = _seg(p, t0 + (i // 2) * step, t0 + (i // 2 + 1) * step)
+        if a > 0:
+            _blit(_text_surf(t, 32, (255, 255, 255) if i % 2 == 0 else (150, 200, 240), True),
+                  (x + widths[i] // 2, y), alpha=255 * a)
+        x += widths[i]
+
+
+def _flood(p):
+    """画面下から水が波打ちながらせり上がる。背景が何であっても成立する"""
+    lvl = _ease_out(_seg(p, CRASH_AT + 0.02, 0.88))
+    if lvl <= 0:
+        return
+    top = HEIGHT - int(HEIGHT * SINK_LEVEL * lvl)
+    pts = []
+    for x in range(0, WIDTH + 17, 16):
+        x = min(x, WIDTH)
+        y = top + int(10 * math.sin(x / 115.0 + p * 6.5)) + int(5 * math.sin(x / 43.0 - p * 11))
+        pts.append((x, y))
+    layer = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+    pygame.draw.polygon(layer, (10, 34, 74, 210), pts + [(WIDTH, HEIGHT), (0, HEIGHT)])
+    pygame.draw.lines(layer, (205, 235, 255, 235), False, pts, 4)
+    for i in range(14):                                   # 水面から立ちのぼる泡
+        bx = int((i * 97 + 40) % WIDTH)
+        ph = (p * 1.6 + i * 0.13) % 1.0
+        pygame.draw.circle(layer, (210, 240, 255, int(200 * (1 - ph))),
+                           (bx, top - int(150 * ph)), 3 + (i % 4), 2)
+    _screen.blit(layer, (0, 0))
+
+
+def _result_clear(state, p):
+    ov = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+    ov.fill((0, 0, 0, int(85 * _seg(p, 0.0, 0.25))))
+    _screen.blit(ov, (0, 0))
+
+    # 2.4倍の大きさから弾んで着地
+    _blit(_text_surf("CLEAR!", 92, (255, 225, 90), True, ow=4), (WIDTH // 2, 195),
+          2.4 + (1.0 - 2.4) * _ease_out_back(_seg(p, 0.0, 0.40)))
+
+    a = _seg(p, 0.38, 0.72)
+    if a > 0:
+        dy = int(45 * (1 - _ease_out(a)))                 # 下からスライドイン
+        for i, s in enumerate([f"{state.get('reached', 0)} / {state.get('question_count', 0)} 問正解",
+                               f"合計タイム {state.get('total_time', 0):.2f} 秒"]):
+            _blit(_text_surf(s, 40, (245, 245, 245)), (WIDTH // 2, 330 + i * 62 + dy),
+                  alpha=255 * a)
+
+    _draw_path(state.get("path") or [], 470, p, 0.70, 1.00)
+
+    if p >= 0.98:
+        _blit(_text_surf("Enter でタイトルへ", 34, (205, 205, 205)), (WIDTH // 2, 585))
+
+
+def _result_gameover(state, p):
+    _flood(p)
+
+    f = 1.0 - _seg(p, CRASH_AT, CRASH_AT + 0.10)          # 衝突の白フラッシュ
+    if p >= CRASH_AT and f > 0:
+        fl = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+        fl.fill((255, 255, 255, int(190 * f)))
+        _screen.blit(fl, (0, 0))
+
+    ov = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+    ov.fill((4, 10, 34, int(150 * _seg(p, CRASH_AT, CRASH_AT + 0.30))))
+    _screen.blit(ov, (0, 0))
+
+    a = _seg(p, CRASH_AT + 0.06, 0.66)
+    if a > 0:
+        _blit(_text_surf("GAME OVER", 92, (235, 235, 235), True, ow=4),
+              (WIDTH // 2, 168 + int(35 * _ease_out(a))), alpha=255 * a)
+
+    c = _seg(p, 0.58, 0.76)                               # 答え合わせは衝突後に
+    ct = state.get("correct_text")
+    if c > 0 and ct:
+        _blit(_text_surf(f"正解は「{ct}」", 46, (255, 226, 120), True, ow=3),
+              (WIDTH // 2, 300), alpha=255 * c)
+
+    b = _seg(p, 0.74, 0.90)
+    if b > 0:
+        for i, s in enumerate([f"{state.get('reached', 0)} / {state.get('question_count', 0)} 問正解",
+                               f"合計タイム {state.get('total_time', 0):.2f} 秒"]):
+            _blit(_text_surf(s, 38, (225, 225, 225)), (WIDTH // 2, 380 + i * 56),
+                  alpha=255 * b)
+
+    _draw_path(state.get("path") or [], 500, p, 0.86, 1.00)
+
+    if p >= 0.98:
+        _blit(_text_surf("Enter でタイトルへ", 34, (195, 195, 195)), (WIDTH // 2, 600))
+
+
+def _progress(state, bg):
+    global _last_bg, _bg_t0
+    if bg != _last_bg:
+        _last_bg, _bg_t0 = bg, pygame.time.get_ticks()
+    a = state.get("anim")
+    if a is not None:
+        return max(0.0, min(1.0, float(a)))
+    return min(1.0, (pygame.time.get_ticks() - _bg_t0) / 10000.0)   # anim 未指定時の代用
+
+
+def draw(state, frame, flip=True):
+    scene = state.get("scene", "title")
+    bg = state.get("bg") or ("title.png" if scene == "title" else "sea.png")
+    p = _progress(state, bg)
+
+    # ── 背景 ──
+    if scene == "moving":
+        _draw_bg(bg, 1.0 + ZOOM_SLOW + ZOOM_RUSH * p)
+        nxt = state.get("next_bg")
+        if nxt:
+            _draw_bg(nxt, 1.0 + ZOOM_SLOW * (1.0 - p), alpha=int(255 * min(1.0, p * 1.4)))
+        lbl = state.get("next_label")
+        if lbl:
+            a = min(_seg(p, 0.12, 0.42), 1.0 - _seg(p, 0.86, 1.0))
+            if a > 0:
+                _blit(_text_surf(f"{lbl} へ", 64, (255, 255, 255), True, ow=4),
+                      (WIDTH // 2, HEIGHT - 110), alpha=255 * a)
+        else:
+            _text("進んでいる...", 40, (255, 255, 255), (WIDTH // 2, HEIGHT - 70), bold=True)
+
+    elif scene == "result" and not state.get("is_clear"):
+        # 突進 → 衝突 → 沈没
+        dash = _ease_in(_seg(p, 0.0, CRASH_AT))
+        sink = _ease_out(_seg(p, CRASH_AT, 1.0))
+        zoom = 1.0 + ZOOM_SLOW + CRASH_ZOOM * dash - 0.10 * sink
+        sh = _seg(p, CRASH_AT, CRASH_AT + 0.16)
+        ox = 0.0
+        if 0 < sh < 1.0:                                   # 衝突直後だけ揺らす
+            ox = math.sin(sh * 34.0) * (1.0 - sh) * (SHAKE_AMP / WIDTH) * 6.0
+        _draw_bg(bg, zoom, oy=SINK_PAN * sink * 0.5, ox=ox)
+        cb = state.get("crash_bg")
+        if cb:                                             # 行き止まりが正面に迫る
+            a = _ease_in(_seg(p, 0.02, CRASH_AT * CRASH_FADE))
+            if a > 0:
+                _draw_bg(cb, zoom, alpha=int(255 * min(1.0, a * 1.35)),
+                         oy=SINK_PAN * sink, ox=ox)
+    else:
+        _draw_bg(bg, 1.0 + ZOOM_SLOW * p)
+
+    # ── 前景 ──
+    if scene == "title":
+        _text("ゲームのタイトル", 78, (255, 255, 255), (WIDTH // 2, 250), bold=True)
+        _text("Enter でスタート", 36, (235, 235, 235), (WIDTH // 2, 400))
+
+    elif scene == "suspense":
+        # 選ばれた選択肢だけを中央に。看板・タイマー・票数は出さない
+        _card(CHOSEN, state.get("chosen_text", "？"))
+
+    elif scene in ("question", "feedback"):
+        side = state.get("answer_side")
+        res  = state.get("judge_result")
+        hl_l = hl_r = None
+        if scene == "feedback" and side:
+            ok, ng = (60, 220, 110), (235, 70, 70)
+            hl_l = ok if side == "left"  else ng
+            hl_r = ok if side == "right" else ng
+
+        _sign(state.get("text", ""))
+        _card(CARD_L, state.get("choice1", ""), hl_l)
+        _card(CARD_R, state.get("choice2", ""), hl_r)
+        _dest(DEST_L, state.get("dest1", ""))
+        _dest(DEST_R, state.get("dest2", ""))
+
+        if scene == "question":
+            _timer(state.get("time_left", 0))
+            _draw_camera(frame, CAM_RECT)
+        else:
+            mark = _img(UI_DIR, "mark_ok.png" if res == "correct" else "mark_ng.png")
+            if mark:
+                m = pygame.transform.smoothscale(mark, (220, 220))
+                _screen.blit(m, m.get_rect(center=(WIDTH // 2, 380)))
+            else:
+                _text("○ 正解！" if res == "correct" else "× はずれ", 76,
+                      (90, 255, 140) if res == "correct" else (255, 110, 110),
+                      (WIDTH // 2, 380), bold=True, ow=3)
+        _hud(state)
+
+    elif scene == "result":
+        if state.get("is_clear"):
+            _result_clear(state, p)
+        else:
+            _result_gameover(state, p)
+
+    elif scene == "select_difficulty":
+        _text("難易度を選んでください", 56, (255, 255, 255), (WIDTH // 2, 180), bold=True)
+        diffs = state.get("difficulties", [])
+        for i, d in enumerate(diffs):
+            _text(d["label"], 36, (220, 220, 220), (WIDTH // 2, 300 + i * 70))
+
+    elif scene == "select_genre":
+        _text("ジャンルを選んでください", 56, (255, 255, 255), (WIDTH // 2, 180), bold=True)
+        genres = state.get("genres", [])
+        for i, g in enumerate(genres):
+            _text(g["label"], 36, (220, 220, 220), (WIDTH // 2, 280 + i * 60))
+
+    if flip:
+        pygame.display.flip()
+
+
+def quit():
+    pygame.quit()

@@ -1,0 +1,14 @@
+{
+  "start": "sea",
+  "nodes": {
+    "sea":    {"bg": "sea.png",    "label": "大海原", "next": {"left": "jungle", "right": "snow"}},
+
+    "jungle": {"bg": "jungle.png", "label": "ジャングル", "next": {"left": "ruins", "right": "swamp"}},
+    "snow":   {"bg": "snow.png",   "label": "雪国",     "next": {"left": "cave",  "right": "aurora"}},
+
+    "ruins":  {"bg": "ruins.png",  "label": "古代遺跡", "next": null},
+    "swamp":  {"bg": "swamp.png",  "label": "沼地",     "next": null},
+    "cave":   {"bg": "cave.png",   "label": "氷の洞窟", "next": null},
+    "aurora": {"bg": "aurora.png", "label": "オーロラ", "next": null}
+  }
+}
