@@ -22,15 +22,15 @@ _BASE = os.path.dirname(os.path.abspath(__file__))
 BG_DIR = os.path.join(_BASE, "assets", "bg")
 UI_DIR = os.path.join(_BASE, "assets", "ui")
 
-SIGN_RECT = pygame.Rect(  40,  38,  930, 108)
+SIGN_RECT = pygame.Rect( 290,  38,  700, 116)   # 画面中央に左右対称（右端990でカメラを避ける）
 CARD_L    = pygame.Rect(  85, 225,  360, 330)
 CARD_R    = pygame.Rect( 835, 225,  360, 330)
 TIMER_C   = (WIDTH // 2, 275)
 CAM_RECT  = pygame.Rect(1004,  30,  248, 140)
-DEST_L    = pygame.Rect(  85, 566,  360,  46)
+DEST_L    = pygame.Rect(  85, 566,  360,  46) #46
 DEST_R    = pygame.Rect( 835, 566,  360,  46)
 CHOSEN    = pygame.Rect( 410, 190,  460, 340)   # suspense で中央に出すカード
-VOTE_Y    = 676
+VOTE_Y    = 376
 
 FONTS = "meiryo,yugothic,msgothic,notosanscjkjp,notosansjp,ipagothic,takaogothic"
 
@@ -41,54 +41,6 @@ _bgsrc_cache  = {}
 _last_bg      = None
 _bg_t0        = 0
 
-# BGM保存用ディレクトリの設定
-BGM_DIR = os.path.join(_BASE, "assets", "bgm")
-SE_DIR = os.path.join(_BASE, "assets", "se")
-_current_bgm = None
-
-def init(surface=None):
-    global _screen
-    pygame.init()
-    try:
-        pygame.mixer.init()  # ミキサー初期化
-    except Exception as e:
-        print(f"[ui] mixer init error: {e}")
-
-    if surface is not None:
-        _screen = surface
-        return
-    flags = pygame.FULLSCREEN if FULLSCREEN else 0
-    _screen = pygame.display.set_mode((WIDTH, HEIGHT), flags)
-    pygame.display.set_caption("quiz game")
-
-def play_bgm(name, loop=-1, volume=0.5):
-    global _current_bgm
-    if _current_bgm == name:
-        return
-    _current_bgm = name
-    path = os.path.join(BGM_DIR, name)
-    if not os.path.exists(path):
-        print(f"[ui] BGMファイルが見つかりません: {path}")
-        return
-    try:
-        pygame.mixer.music.load(path)
-        pygame.mixer.music.set_volume(volume)
-        pygame.mixer.music.play(loop)
-    except Exception as e:
-        print(f"[ui] BGM再生エラー: {e}")
-
-def play_se(name, volume=0.7):
-    path = os.path.join(SE_DIR, name)
-    if not os.path.exists(path):
-        print(f"[ui] SEファイルが見つかりません: {path}")
-        return
-    try:
-        sound = pygame.mixer.Sound(path)
-        sound.set_volume(volume)
-        sound.play()
-    except Exception as e:
-        print(f"[ui] SE再生エラー: {e}")
-########
 
 def init(surface=None):
     global _screen
@@ -317,7 +269,7 @@ def _hud(state):
     if d and md:
         _text(f"{d} / {md} 問目", 30, (255, 255, 255), (110, 180), bold=True)
     _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
-          32, (150, 215, 255), (WIDTH // 2, VOTE_Y), bold=True)
+          64, (150, 215, 255), (WIDTH // 2, VOTE_Y), bold=True)
 
 
 def _draw_camera(frame, rect):
@@ -433,6 +385,33 @@ def _result_gameover(state, p):
         _blit(_text_surf("Enter でタイトルへ", 34, (195, 195, 195)), (WIDTH // 2, 600))
 
 
+def _select(state, is_genre):
+    """タイトル背景が明るいので、暗い下地を敷いてから項目を並べる"""
+    items = state.get("genres" if is_genre else "difficulties", [])
+    ov = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+    ov.fill((0, 0, 0, 120))
+    _screen.blit(ov, (0, 0))
+    _text("ジャンルを選んでください" if is_genre else "難易度を選んでください",
+          56, (255, 255, 255), (WIDTH // 2, 145), bold=True, ow=3)
+
+    cols = 2 if len(items) > 5 else 1      # 6個以上は縦に入りきらないので2列にする
+    rows = max(1, (len(items) + cols - 1) // cols)
+    pw   = 620 if cols == 1 else 430
+    top  = 265 if cols == 1 else 255
+    for i, it in enumerate(items):
+        cx = WIDTH // 2 if cols == 1 else WIDTH // 2 + (-1 if i < rows else 1) * 235
+        cy = top + (i % rows) * 84
+        r = pygame.Rect(0, 0, pw, 66)
+        r.center = (cx, cy)
+        plate = pygame.Surface(r.size, pygame.SRCALPHA)
+        pygame.draw.rect(plate, (0, 0, 0, 155), plate.get_rect(), border_radius=33)
+        pygame.draw.rect(plate, (255, 255, 255, 90), plate.get_rect(),
+                         width=2, border_radius=33)
+        _screen.blit(plate, r.topleft)
+        _text(it["label"], 34, (255, 255, 255), r.center, bold=True)
+    _text("数字キーで選んでね", 30, (220, 220, 220), (WIDTH // 2, HEIGHT - 56))
+
+
 def _progress(state, bg):
     global _last_bg, _bg_t0
     if bg != _last_bg:
@@ -526,17 +505,8 @@ def draw(state, frame, flip=True):
         else:
             _result_gameover(state, p)
 
-    elif scene == "select_difficulty":
-        _text("難易度を選んでください", 56, (255, 255, 255), (WIDTH // 2, 180), bold=True)
-        diffs = state.get("difficulties", [])
-        for i, d in enumerate(diffs):
-            _text(d["label"], 36, (220, 220, 220), (WIDTH // 2, 300 + i * 70))
-
-    elif scene == "select_genre":
-        _text("ジャンルを選んでください", 56, (255, 255, 255), (WIDTH // 2, 180), bold=True)
-        genres = state.get("genres", [])
-        for i, g in enumerate(genres):
-            _text(g["label"], 36, (220, 220, 220), (WIDTH // 2, 280 + i * 60))
+    elif scene in ("select_genre", "select_difficulty"):
+        _select(state, scene == "select_genre")
 
     if flip:
         pygame.display.flip()

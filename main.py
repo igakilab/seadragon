@@ -22,13 +22,8 @@ def main():
                 if   e.key == pygame.K_ESCAPE: keys.append("ESC")
                 elif e.key == pygame.K_RETURN: keys.append("ENTER")
                 elif e.key == pygame.K_q:      running = False   # ★開発用の終了キー
-                elif pygame.K_1 <= e.key <= pygame.K_4:
+                elif pygame.K_1 <= e.key <= pygame.K_9:
                     keys.append(str(e.key - pygame.K_0))
-
-                # ★開発用の操作キー
-                elif e.key == pygame.K_LEFT:  keys.append("LEFT")
-                elif e.key == pygame.K_RIGHT: keys.append("RIGHT")
-                #  ★開発用
 
         votes = vision.get_votes()          # 見る
         state = game.update(votes, keys, dt) # 考える
