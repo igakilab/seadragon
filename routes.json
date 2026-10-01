@@ -1,14 +1,25 @@
 {
-  "start": "sea",
+  "start": "sea1",
   "nodes": {
-    "sea":    {"bg": "sea.png",    "label": "大海原", "next": {"left": "jungle", "right": "snow"}},
+    "sea1":    {"bg": "sea.png",    "label": "大海原",         "next": {"left": "sea2",    "right": "sea2"}},
+    "sea2":    {"bg": "sea.png",    "label": "嵐の海",         "next": {"left": "jungle1", "right": "snow1"}},
 
-    "jungle": {"bg": "jungle.png", "label": "ジャングル", "next": {"left": "ruins", "right": "swamp"}},
-    "snow":   {"bg": "snow.png",   "label": "雪国",     "next": {"left": "cave",  "right": "aurora"}},
+    "jungle1": {"bg": "jungle.png", "label": "ジャングル",     "next": {"left": "jungle2", "right": "jungle2"}},
+    "jungle2": {"bg": "jungle.png", "label": "ジャングルの奥", "next": {"left": "ruins1",  "right": "swamp1"}},
 
-    "ruins":  {"bg": "ruins.png",  "label": "古代遺跡", "next": null},
-    "swamp":  {"bg": "swamp.png",  "label": "沼地",     "next": null},
-    "cave":   {"bg": "cave.png",   "label": "氷の洞窟", "next": null},
-    "aurora": {"bg": "aurora.png", "label": "オーロラ", "next": null}
+    "snow1":   {"bg": "snow.png",   "label": "雪国",           "next": {"left": "snow2",   "right": "snow2"}},
+    "snow2":   {"bg": "snow.png",   "label": "吹雪の谷",       "next": {"left": "cave1",   "right": "aurora1"}},
+
+    "ruins1":  {"bg": "ruins.png",  "label": "古代遺跡",       "next": {"left": "ruins2",  "right": "ruins2"}},
+    "ruins2":  {"bg": "ruins.png",  "label": "遺跡の最深部",   "next": null},
+
+    "swamp1":  {"bg": "swamp.png",  "label": "沼地",           "next": {"left": "swamp2",  "right": "swamp2"}},
+    "swamp2":  {"bg": "swamp.png",  "label": "沼の底",         "next": null},
+
+    "cave1":   {"bg": "cave.png",   "label": "氷の洞窟",       "next": {"left": "cave2",   "right": "cave2"}},
+    "cave2":   {"bg": "cave.png",   "label": "洞窟の最奥",     "next": null},
+
+    "aurora1": {"bg": "aurora.png", "label": "オーロラ",       "next": {"left": "aurora2", "right": "aurora2"}},
+    "aurora2": {"bg": "aurora.png", "label": "光の果て",       "next": null}
   }
 }
