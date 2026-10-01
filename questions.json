@@ -868,5 +868,140 @@
     "answer": "choice1",
     "time_limit": 10,
     "explain": "アラバスタで味方の目印にした印。別れの時は全員が左腕を上げた"
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "重複",
+    "choice1": "ちょうふく",
+    "choice2": "じゅうふく",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "依存心",
+    "choice1": "いぞんしん",
+    "choice2": "いそんしん",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "汎用",
+    "choice1": "はんよう",
+    "choice2": "ぼんよう",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "礼賛",
+    "choice1": "れいさん",
+    "choice2": "らいさん",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "他人事",
+    "choice1": "ひとごと",
+    "choice2": "たにんごと",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "代替",
+    "choice1": "だいがえ",
+    "choice2": "だいたい",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "貼付",
+    "choice1": "ちょうふ",
+    "choice2": "てんぷ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "早急",
+    "choice1": "そうきゅう",
+    "choice2": "さっきゅう",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "嫌悪",
+    "choice1": "けんお",
+    "choice2": "けんあく",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "一段落",
+    "choice1": "ひとだんらく",
+    "choice2": "いちだんらく",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "続柄",
+    "choice1": "つづきがら",
+    "choice2": "ぞくがら",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "惜敗",
+    "choice1": "ざんぱい",
+    "choice2": "せきはい",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "既存",
+    "choice1": "きそん",
+    "choice2": "きぞん",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "過不足",
+    "choice1": "かぶそく",
+    "choice2": "かふそく",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字・読み",
+    "difficulty": "一般",
+    "text": "職人気質",
+    "choice1": "しょくにんかたぎ",
+    "choice2": "しょくにんきしつ",
+    "answer": "choice1",
+    "time_limit": 10
   }
 ]
