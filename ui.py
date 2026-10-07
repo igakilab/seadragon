@@ -22,6 +22,38 @@ _BASE = os.path.dirname(os.path.abspath(__file__))
 BG_DIR = os.path.join(_BASE, "assets", "bg")
 UI_DIR = os.path.join(_BASE, "assets", "ui")
 
+BGM_DIR = os.path.join(_BASE, "assets", "bgm")
+SE_DIR  = os.path.join(_BASE, "assets", "se")
+_current_bgm = None
+
+def play_bgm(name, loop=-1, volume=0.5):
+    global _current_bgm
+    if _current_bgm == name:
+        return
+    _current_bgm = name
+    path = os.path.join(BGM_DIR, name)
+    if not os.path.exists(path):
+        print(f"[ui] BGMファイルが見つかりません: {path}")
+        return
+    try:
+        pygame.mixer.music.load(path)
+        pygame.mixer.music.set_volume(volume)
+        pygame.mixer.music.play(loop)
+    except Exception as e:
+        print(f"[ui] BGM再生エラー: {e}")
+
+def play_se(name, volume=0.7):
+    path = os.path.join(SE_DIR, name)
+    if not os.path.exists(path):
+        print(f"[ui] SEファイルが見つかりません: {path}")
+        return
+    try:
+        sound = pygame.mixer.Sound(path)
+        sound.set_volume(volume)
+        sound.play()
+    except Exception as e:
+        print(f"[ui] SE再生エラー: {e}")
+
 SIGN_RECT = pygame.Rect( 290,  38,  700, 116)   # 画面中央に左右対称（右端990でカメラを避ける）
 CARD_L    = pygame.Rect(  85, 225,  360, 330)
 CARD_R    = pygame.Rect( 835, 225,  360, 330)
@@ -45,6 +77,11 @@ _bg_t0        = 0
 def init(surface=None):
     global _screen
     pygame.init()
+    try:
+        pygame.mixer.init()  # ミキサーの初期化
+    except Exception as e:
+        print(f"[ui] mixer init error: {e}")
+
     if surface is not None:
         _screen = surface
         return
