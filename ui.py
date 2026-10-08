@@ -18,51 +18,32 @@ CRASH_FADE = 0.92     # 行き止まりが出きるタイミング（CRASH_AT �
 SINK_PAN   = 0.95     # どれだけ視点が下がるか（0.0〜1.0）
 SINK_LEVEL = 0.66     # 最終的な水位（画面高さに対する割合）
 
+# 滝落下の演出。(画像, 開始, 終了, ズーム開始, ズーム終了, 縦位置開始, 縦位置終了, 加速)
+# 進行度 0.0〜1.0 のどこで何枚目を出すか。前後を少し重ねてクロスフェードさせる
+FALL_FRAMES = [
+    ("fall1.png", 0.00, 0.21, 1.00, 1.14, -0.60,  0.25, True),
+    ("fall2.png", 0.17, 0.41, 1.20, 1.02, -0.95,  0.95, False),
+    ("fall3.png", 0.38, 0.60, 1.02, 1.24, -0.95,  0.95, False),
+    ("fall4.png", 0.56, 0.79, 1.04, 1.32, -0.55,  0.85, True),
+    ("fall5.png", 0.75, 1.00, 1.34, 1.02,  0.35,  0.00, False),
+]
+#FALL_FRAMESの左から2, 3項目目で画像の時間調整
+FALL_IMPACT = 0.75    # 着水する瞬間
+FALL_FADE   = 0.05    # 1枚ごとのクロスフェードの長さ
+
 _BASE = os.path.dirname(os.path.abspath(__file__))
 BG_DIR = os.path.join(_BASE, "assets", "bg")
 UI_DIR = os.path.join(_BASE, "assets", "ui")
-
-BGM_DIR = os.path.join(_BASE, "assets", "bgm")
-SE_DIR  = os.path.join(_BASE, "assets", "se")
-_current_bgm = None
-
-def play_bgm(name, loop=-1, volume=0.5):
-    global _current_bgm
-    if _current_bgm == name:
-        return
-    _current_bgm = name
-    path = os.path.join(BGM_DIR, name)
-    if not os.path.exists(path):
-        print(f"[ui] BGMファイルが見つかりません: {path}")
-        return
-    try:
-        pygame.mixer.music.load(path)
-        pygame.mixer.music.set_volume(volume)
-        pygame.mixer.music.play(loop)
-    except Exception as e:
-        print(f"[ui] BGM再生エラー: {e}")
-
-def play_se(name, volume=0.7):
-    path = os.path.join(SE_DIR, name)
-    if not os.path.exists(path):
-        print(f"[ui] SEファイルが見つかりません: {path}")
-        return
-    try:
-        sound = pygame.mixer.Sound(path)
-        sound.set_volume(volume)
-        sound.play()
-    except Exception as e:
-        print(f"[ui] SE再生エラー: {e}")
 
 SIGN_RECT = pygame.Rect( 290,  38,  700, 116)   # 画面中央に左右対称（右端990でカメラを避ける）
 CARD_L    = pygame.Rect(  85, 225,  360, 330)
 CARD_R    = pygame.Rect( 835, 225,  360, 330)
 TIMER_C   = (WIDTH // 2, 275)
 CAM_RECT  = pygame.Rect(1004,  30,  248, 140)
-DEST_L    = pygame.Rect(  85, 566,  360,  46) #46
+DEST_L    = pygame.Rect(  85, 566,  360,  46)
 DEST_R    = pygame.Rect( 835, 566,  360,  46)
 CHOSEN    = pygame.Rect( 410, 190,  460, 340)   # suspense で中央に出すカード
-VOTE_Y    = 376
+VOTE_Y    = 400
 
 FONTS = "meiryo,yugothic,msgothic,notosanscjkjp,notosansjp,ipagothic,takaogothic"
 
@@ -77,11 +58,6 @@ _bg_t0        = 0
 def init(surface=None):
     global _screen
     pygame.init()
-    try:
-        pygame.mixer.init()  # ミキサーの初期化
-    except Exception as e:
-        print(f"[ui] mixer init error: {e}")
-
     if surface is not None:
         _screen = surface
         return
@@ -306,7 +282,7 @@ def _hud(state):
     if d and md:
         _text(f"{d} / {md} 問目", 30, (255, 255, 255), (110, 180), bold=True)
     _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
-          64, (150, 215, 255), (WIDTH // 2, VOTE_Y), bold=True)
+          32, (150, 215, 255), (WIDTH // 2, VOTE_Y), bold=True)
 
 
 def _draw_camera(frame, rect):
@@ -422,6 +398,38 @@ def _result_gameover(state, p):
         _blit(_text_surf("Enter でタイトルへ", 34, (195, 195, 195)), (WIDTH // 2, 600))
 
 
+def _falling(state, p):
+    """5枚の絵をパンとズームで繋いで落下に見せる。縦に動かすのが肝"""
+    _draw_bg(state.get("bg"), 1.0 + ZOOM_SLOW)            # 1枚目が乗るまでの下地
+
+    shake = 0.0
+    if 0.23 < p < FALL_IMPACT:
+        shake = math.sin(p * 90.0) * 0.05
+    elif FALL_IMPACT <= p < FALL_IMPACT + 0.11:           # 着水の衝撃
+        k = (p - FALL_IMPACT) / 0.11
+        shake = math.sin(k * 30.0) * 0.18 * (1.0 - k)
+
+    for name, t0, t1, z0, z1, o0, o1, accel in FALL_FRAMES:
+        if not (t0 <= p <= t1 + 0.001):
+            continue
+        q = (p - t0) / (t1 - t0)
+        e = _ease_in(q) if accel else q
+        a = int(255 * min(1.0, (p - t0) / FALL_FADE))
+        _draw_bg(name, z0 + (z1 - z0) * e, a, o0 + (o1 - o0) * e, shake)
+
+    if FALL_IMPACT <= p < FALL_IMPACT + 0.07:
+        f = 1.0 - (p - FALL_IMPACT) / 0.07
+        fl = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+        fl.fill((255, 255, 255, int(200 * f)))
+        _screen.blit(fl, (0, 0))
+
+    nxt = state.get("next_bg")                            # しぶきが晴れて到着
+    if nxt:
+        a = _seg(p, 0.86, 1.0)
+        if a > 0:
+            _draw_bg(nxt, 1.0, int(255 * a))
+
+
 def _select(state, is_genre):
     """タイトル背景が明るいので、暗い下地を敷いてから項目を並べる"""
     items = state.get("genres" if is_genre else "difficulties", [])
@@ -470,14 +478,9 @@ def draw(state, frame, flip=True):
         nxt = state.get("next_bg")
         if nxt:
             _draw_bg(nxt, 1.0 + ZOOM_SLOW * (1.0 - p), alpha=int(255 * min(1.0, p * 1.4)))
-        lbl = state.get("next_label")
-        if lbl:
-            a = min(_seg(p, 0.12, 0.42), 1.0 - _seg(p, 0.86, 1.0))
-            if a > 0:
-                _blit(_text_surf(f"{lbl} へ", 64, (255, 255, 255), True, ow=4),
-                      (WIDTH // 2, HEIGHT - 110), alpha=255 * a)
-        else:
-            _text("進んでいる...", 40, (255, 255, 255), (WIDTH // 2, HEIGHT - 70), bold=True)
+
+    elif scene == "falling":
+        _falling(state, p)
 
     elif scene == "result" and not state.get("is_clear"):
         # 突進 → 衝突 → 沈没
