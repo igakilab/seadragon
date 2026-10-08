@@ -1,10 +1,15 @@
-
 """game.py"""
 import json
 import random
+import ui
  
 MISS_IS_GAMEOVER = True    # False にすると間違えても先に進む
-USE_DIFFICULTY   = False   # True に戻すと難易度選択画面が復活する
+
+DIFFICULTY_COUNTS = [
+    {"id": "子供向け", "count": 2},
+    {"id": "一般",     "count": 2},
+    {"id": "専門",     "count": 2},
+]
  
 SUSPENSE_DUR  = 2.0        # 締め切ってから次に進むまでの「溜め」（秒）
 FEEDBACK_OK   = 1.5        # 正解の表示時間（秒）
@@ -36,19 +41,12 @@ GENRES = [
     {"id": "ONE PIECE", "label": "8. ONE PIECE"},
 ]
  
-DIFFICULTIES = [
-    {"id": "子供向け", "label": "1. こども向け"},
-    {"id": "一般",     "label": "2. 一般"},
-    {"id": "専門",     "label": "3. 専門"},
-]
- 
 _questions = []
-_filtered  = []            # ジャンル・難易度で絞ったあとの問題
+_filtered  = []
 _nodes     = {}
 _start     = None
 _max_depth = 0
-_order     = []            # 各深さに割り当てる問題のインデックス
- 
+
 _state = {}
 _votes = {}                # 投票の蓄積
  
@@ -105,19 +103,43 @@ def _node():
  
  
 def _question():
-    return _filtered[_order[_state["depth"]]]
+    return _filtered[_state["depth"]]
  
  
 def _apply_filter():
     """選ばれたジャンル（と難易度）で問題を絞る。0件なら全問に戻す"""
     global _filtered
-    genre, diff = _state.get("genre"), _state.get("difficulty")
-    _filtered = [q for q in _questions
-                 if (genre == "all" or q.get("genre") == genre)
-                 and (not USE_DIFFICULTY or q.get("difficulty") == diff)]
-    if not _filtered:
-        _filtered = list(_questions)
- 
+    _filtered = []
+    genre = _state.get("genre")
+
+    # 1. ジャンルで一次絞り込み（all の場合は全問）
+    genre_pool = [q for q in _questions if (genre == "all" or q.get("genre") == genre)]
+    if not genre_pool:
+        genre_pool = list(_questions)
+
+    # 2. 難易度ごとに指定数をランダム抽出
+    for step in DIFFICULTY_COUNTS:
+        diff_id = step["id"]
+        count   = step["count"]
+
+        # 該当する難易度の問題を抽出
+        pool = [q for q in genre_pool if q.get("difficulty") == diff_id]
+
+        # もし選んだジャンルにその難易度が無ければ、全問題データから該当難易度を探す
+        if not pool:
+            pool = [q for q in _questions if q.get("difficulty") == diff_id]
+        
+        # 問題数が足りない場合はジャンルプール全体から補填
+        if not pool:
+            pool = list(genre_pool)
+            
+        if len(pool) >= count:
+            selected = random.sample(pool, count)
+        else:
+            selected = [random.choice(pool) for _ in range(count)]
+            
+        _filtered.extend(selected)
+
  
 def _reset():
     _state.clear()
@@ -127,19 +149,13 @@ def _reset():
                   judge_result=None, answer_side=None, locked_total=1,
                   final_left=0, final_right=0,
                   chosen_side="none", chosen_text="", at_goal=False,
-                  fell=False, genre=None, difficulty=None)
+                  fell=False, genre=None)
     _votes.clear()
     _votes.update(left=0, right=0, frames=0)
  
  
 def _start_game(votes):
-    global _order
     _apply_filter()
-    n = len(_filtered)
-    if n >= _max_depth:
-        _order = random.sample(range(n), _max_depth)
-    else:                                   # 問題が足りないときは重複を許す
-        _order = [random.randrange(n) for _ in range(_max_depth)]
     _state.update(scene="question", node=_start, depth=0,
                   path=[_nodes[_start].get("label", _start)],
                   timer=0.0, total_time=0.0, reached=0, is_clear=False,
@@ -148,6 +164,7 @@ def _start_game(votes):
                   locked_total=max(votes.get("total", 0), 1))
     _state["time_left"] = _question().get("time_limit", 10.0)
     _clear_votes()
+    ui.play_se("shutsudai.mp3")
  
  
 def _clear_votes():
@@ -189,6 +206,8 @@ def _arrive():
         s["node"] = s["next_node"]
         s["path"].append(_node().get("label", s["node"]))
     # 着いてから正誤を見せる（depth はまだ進めない）
+    if s["judge_result"] == "correct":        
+        ui.play_se("seikai.mp3")
     s.update(scene="feedback", timer=0.0)
  
  
@@ -213,6 +232,7 @@ def update(votes, keys, dt):
     scene = s["scene"]
  
     if scene == "title":
+        ui.play_bgm("title.mp3")
         s["timer"] += dt
         if "ENTER" in keys:
             s.update(scene="select_genre", timer=0.0)
@@ -225,24 +245,11 @@ def update(votes, keys, dt):
             for k in keys:
                 if k.isdigit() and 1 <= int(k) <= len(GENRES):
                     s["genre"] = GENRES[int(k) - 1]["id"]
-                    if USE_DIFFICULTY:
-                        s.update(scene="select_difficulty", timer=0.0)
-                    else:
-                        _start_game(votes)
-                    break
- 
-    elif scene == "select_difficulty":
-        s["timer"] += dt
-        if "ESC" in keys:
-            s.update(scene="select_genre", timer=0.0)
-        else:
-            for k in keys:
-                if k.isdigit() and 1 <= int(k) <= len(DIFFICULTIES):
-                    s["difficulty"] = DIFFICULTIES[int(k) - 1]["id"]
                     _start_game(votes)
                     break
  
     elif scene == "question":
+        ui.play_bgm("quiz.mp3")
         s["time_left"]  -= dt
         s["total_time"] += dt
  
@@ -315,12 +322,17 @@ def update(votes, keys, dt):
             else:
                 s["depth"] += 1                    # ここで次の問題へ
                 s.update(scene="question", timer=0.0,
-                         judge_result=None, answer_side=None,
-                         chosen_side="none", chosen_text="")
+                        judge_result=None, answer_side=None,
+                        chosen_side="none", chosen_text="")
                 s["time_left"] = _question().get("time_limit", 10.0)
                 _clear_votes()
+                ui.play_se("shutsudai.mp3")
  
     elif scene == "result":
+        if s["is_clear"]:
+            ui.play_bgm("result.mp3", loop=0)
+        else:
+            ui.play_bgm("gameover.mp3", loop=0)
         s["timer"] += dt
         dur = RESULT_CLEAR if s["is_clear"] else RESULT_OVER
         if s["timer"] >= dur and ("ENTER" in keys or "ESC" in keys):
@@ -341,13 +353,11 @@ def _build(votes):
         "total": votes.get("total", 0),
     }
  
-    if scene in ("title", "select_genre", "select_difficulty"):
+    if scene in ("title", "select_genre"):
         out["bg"]   = "title.png"
         out["anim"] = min(s["timer"] / TITLE_ZOOM, 1.0)
         out["genres"]         = GENRES
-        out["difficulties"]   = DIFFICULTIES
         out["selected_genre"] = s.get("genre")
-        out["selected_diff"]  = s.get("difficulty")
         return out
  
     if scene == "suspense":
@@ -370,7 +380,7 @@ def _build(votes):
             "choice2":   q.get("choice2", ""),
             "time_left": max(s["time_left"], 0.0),
             "depth":     s["depth"] + 1,
-            "max_depth": _max_depth,
+            "max_depth": len(_filtered),
         })
         if scene == "question":
             out["anim"] = min(max(1.0 - s["time_left"] / limit, 0.0), 1.0)
