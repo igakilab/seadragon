@@ -149,7 +149,8 @@ def _reset():
                   judge_result=None, answer_side=None, locked_total=1,
                   final_left=0, final_right=0,
                   chosen_side="none", chosen_text="", at_goal=False,
-                  fell=False, genre=None)
+                  fell=False, genre=None,
+                  pending_se=None, se_timer=0.0)
     _votes.clear()
     _votes.update(left=0, right=0, frames=0)
  
@@ -164,7 +165,8 @@ def _start_game(votes):
                   locked_total=max(votes.get("total", 0), 1))
     _state["time_left"] = _question().get("time_limit", 10.0)
     _clear_votes()
-    ui.play_se("shutsudai.mp3")
+    _state["pending_se"] = "shutsudai.mp3"
+    _state["se_timer"] = 0.3
  
  
 def _clear_votes():
@@ -228,6 +230,13 @@ def update(votes, keys, dt):
     s = _state
     if not s:
         _reset()
+    
+    # SEタイマーのカウントダウン処理
+    if s.get("pending_se") and s.get("se_timer", 0) > 0:
+        s["se_timer"] -= dt
+        if s["se_timer"] <= 0:
+            ui.play_se(s["pending_se"])
+            s["pending_se"] = None
  
     scene = s["scene"]
  
@@ -236,6 +245,7 @@ def update(votes, keys, dt):
         s["timer"] += dt
         if "ENTER" in keys:
             s.update(scene="select_genre", timer=0.0)
+            ui.play_se("cleck.mp3")
  
     elif scene == "select_genre":
         s["timer"] += dt
@@ -245,6 +255,7 @@ def update(votes, keys, dt):
             for k in keys:
                 if k.isdigit() and 1 <= int(k) <= len(GENRES):
                     s["genre"] = GENRES[int(k) - 1]["id"]
+                    ui.play_se("cleck.mp3")
                     _start_game(votes)
                     break
  
