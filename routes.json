@@ -1,11 +1,11 @@
 {
   "start": "sea1",
   "nodes": {
-    "sea1":    {"bg": "sea.png",    "label": "大海原", "fall": false,         "next": {"left": "sea2",    "right": "sea2"}},
-    "sea2":    {"bg": "sea.png",    "label": "嵐の海", "fall": false,         "next": {"left": "jungle1", "right": "snow1"}},
+    "sea1":    {"bg": "sea.png",    "label": "大海原",         "next": {"left": "sea2",    "right": "sea2"}},
+    "sea2":    {"bg": "sea.png",    "label": "嵐の海",         "next": {"left": "jungle1", "right": "snow1"}},
 
-    "jungle1": {"bg": "jungle.png", "label": "ジャングル",        "next": {"left": "jungle2", "right": "jungle2"}},
-    "jungle2": {"bg": "jungle.png", "label": "ジャングルの奥",        "next": {"left": "ruins1",  "right": "swamp1"}},
+    "jungle1": {"bg": "jungle.png", "label": "ジャングル",     "next": {"left": "jungle2", "right": "jungle2"}},
+    "jungle2": {"bg": "jungle.png", "label": "ジャングルの奥", "next": {"left": "ruins1",  "right": "swamp1"}},
 
     "snow1":   {"bg": "snow.png",   "label": "雪国",           "next": {"left": "snow2",   "right": "snow2"}},
     "snow2":   {"bg": "snow.png",   "label": "吹雪の谷",       "next": {"left": "cave1",   "right": "aurora1"}},
