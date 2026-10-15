@@ -4,7 +4,7 @@ import sys
 import cv2
 
 USE_CAMERA  = True         # False にするとキーボード（← →）だけで動く
-CAMERA_ID   = 0
+CAMERA_ID   = 1
 FRAME_W     = 960
 FRAME_H     = 540
 
