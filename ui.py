@@ -539,7 +539,7 @@ def draw(state, frame, flip=True):
 
     # ── 前景 ──
     if scene == "title":
-        _text("ゲームのタイトル", 78, (255, 255, 255), (WIDTH // 2, 250), bold=True)
+        _text("大工大冒険", 78, (255, 255, 255), (WIDTH // 2, 250), bold=True)
         _text("Enter でスタート", 36, (235, 235, 235), (WIDTH // 2, 400))
 
     elif scene == "suspense":
