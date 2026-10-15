@@ -8,7 +8,8 @@ MISS_IS_GAMEOVER = True    # False にすると間違えても先に進む
 DIFFICULTY_COUNTS = [
     {"id": "子供向け", "count": 2},
     {"id": "一般",     "count": 2},
-    {"id": "専門",     "count": 2},
+    {"id": "専門",     "count": 3},
+    {"id": "BOSS", "count" 3}
 ]
  
 SUSPENSE_DUR  = 2.0        # 締め切ってから次に進むまでの「溜め」（秒）
