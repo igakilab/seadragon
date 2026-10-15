@@ -40,7 +40,7 @@ GENRES = [
     {"id": "アニメ",    "label": "6. アニメ"},
     {"id": "ポケモン",  "label": "7. ポケモン"},
     {"id": "ONE PIECE", "label": "8. ONE PIECE"},
-    {"id": "漢字", "label": "9.　漢字"},
+    {"id": "漢字", "label": "9. 漢字"},
 ]
  
 _questions = []
