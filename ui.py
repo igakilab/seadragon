@@ -407,6 +407,13 @@ def _result_clear(state, p):
 
     if p >= 0.98:
         _blit(_text_surf("Enter でタイトルへ", 34, (205, 205, 205)), (WIDTH // 2, 585))
+    
+    c_alpha = _seg(p, 0.70, 1.00)
+    if c_alpha > 0:
+        credit_text = "BGM,SE : BGM工房404 / OtoLogic / ポケットサウンド – https://pocket-se.info/"
+        surf = _text_surf(credit_text, 18, (200, 200, 200), ow=1)
+        # 右端から 30px 空けた位置（WIDTH - 30）に右揃えで配置
+        _screen.blit(surf, surf.get_rect(right=WIDTH - 30, bottom=HEIGHT - 20))
 
 
 def _result_gameover(state, p):
@@ -441,6 +448,13 @@ def _result_gameover(state, p):
 
     if p >= 0.98:
         _blit(_text_surf("Enter でタイトルへ", 34, (195, 195, 195)), (WIDTH // 2, 600))
+    
+    c_alpha = _seg(p, 0.70, 1.00)
+    if c_alpha > 0:
+        credit_text = "BGM,SE : BGM工房404 / OtoLogic / ポケットサウンド – https://pocket-se.info/"
+        surf = _text_surf(credit_text, 18, (200, 200, 200), ow=1)
+        # 右端から 30px 空けた位置（WIDTH - 30）に右揃えで配置
+        _screen.blit(surf, surf.get_rect(right=WIDTH - 30, bottom=HEIGHT - 20))
 
 
 def _falling(state, p):
