@@ -871,7 +871,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "子供向け",
     "text": "重複",
     "choice1": "ちょうふく",
     "choice2": "じゅうふく",
@@ -880,7 +880,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "子供向け",
     "text": "依存心",
     "choice1": "いぞんしん",
     "choice2": "いそんしん",
@@ -898,7 +898,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "専門",
+    "difficulty": "一般",
     "text": "礼賛",
     "choice1": "れいさん",
     "choice2": "らいさん",
@@ -907,7 +907,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "専門",
+    "difficulty": "子供向け",
     "text": "他人事",
     "choice1": "ひとごと",
     "choice2": "たにんごと",
@@ -916,7 +916,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "一般",
     "text": "代替",
     "choice1": "だいがえ",
     "choice2": "だいたい",
@@ -925,7 +925,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "一般",
     "text": "貼付",
     "choice1": "ちょうふ",
     "choice2": "てんぷ",
@@ -934,7 +934,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "専門",
     "text": "早急",
     "choice1": "そうきゅう",
     "choice2": "さっきゅう",
@@ -943,7 +943,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "専門",
     "text": "嫌悪",
     "choice1": "けんお",
     "choice2": "けんあく",
@@ -952,7 +952,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "専門",
     "text": "一段落",
     "choice1": "ひとだんらく",
     "choice2": "いちだんらく",
@@ -961,7 +961,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "BOSS",
     "text": "続柄",
     "choice1": "つづきがら",
     "choice2": "ぞくがら",
@@ -970,7 +970,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "BOSS",
     "text": "惜敗",
     "choice1": "ざんぱい",
     "choice2": "せきはい",
@@ -979,7 +979,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "BOSS",
     "text": "既存",
     "choice1": "きそん",
     "choice2": "きぞん",
@@ -988,7 +988,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "BOSS",
     "text": "過不足",
     "choice1": "かぶそく",
     "choice2": "かふそく",
@@ -997,7 +997,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "一般",
+    "difficulty": "BOSS",
     "text": "職人気質",
     "choice1": "しょくにんかたぎ",
     "choice2": "しょくにんきしつ",

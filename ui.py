@@ -4,7 +4,7 @@ import math
 import pygame
 
 WIDTH, HEIGHT = 1280, 720
-FULLSCREEN = False
+FULLSCREEN = True
 
 ZOOM_MAX   = 1.40
 ZOOM_SLOW  = 0.06
@@ -76,6 +76,18 @@ DEST_L    = pygame.Rect(  85, 566,  360,  46)
 DEST_R    = pygame.Rect( 835, 566,  360,  46)
 CHOSEN    = pygame.Rect( 410, 190,  460, 340)   # suspense で中央に出すカード
 VOTE_Y    = 400
+
+CHECK_CAM = pygame.Rect( 360, 230,  560, 315)
+CHECK_GAUGE = pygame.Rect( 440, 580,  400, 18)
+
+# ボス戦だけレイアウトを変える。選択肢を下に寄せて中央をボスに明け渡す
+BOSS_CARD_L  = pygame.Rect( 120, 552,  420,  92)
+BOSS_CARD_R  = pygame.Rect( 740, 552,  420,  92)
+BOSS_C       = (WIDTH // 2, 382)                  # ボス画像の中心
+BOSS_H       = 420                                # ボス画像の高さの目安（px）
+BOSS_HP_C    = (WIDTH // 2, 192)
+MY_HP_C      = (182, 686)
+BOSS_TIMER_C = (1105, 300)                        # ボス戦だけタイマーを右に逃がす
 
 FONTS = "meiryo,yugothic,msgothic,notosanscjkjp,notosansjp,ipagothic,takaogothic"
 
@@ -297,17 +309,18 @@ def _dest(rect, label):
     _text(f"→ {label}", 26, (180, 225, 255), rect.center, bold=True, ow=2)
 
 
-def _timer(t):
+def _timer(t, center=None):
     """背景の色に負けないよう、半透明の下地を敷いてから描く"""
+    center = center or TIMER_C
     f = _font(82, True)
     txt = f"{t:.2f}"
     w, h = f.size(txt)
     plate = pygame.Rect(0, 0, w + 56, h + 12)
-    plate.center = TIMER_C
+    plate.center = center
     s = pygame.Surface(plate.size, pygame.SRCALPHA)
     pygame.draw.rect(s, (0, 0, 0, 130), s.get_rect(), border_radius=plate.h // 2)
     _screen.blit(s, plate.topleft)
-    _text(txt, 82, (255, 220, 0), TIMER_C, bold=True, ow=3)
+    _text(txt, 82, (255, 220, 0), center, bold=True, ow=3)
 
 
 def _hud(state):
@@ -317,8 +330,9 @@ def _hud(state):
     d, md = state.get("depth"), state.get("max_depth")
     if d and md:
         _text(f"{d} / {md} 問目", 30, (255, 255, 255), (110, 180), bold=True)
-    _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
-          32, (150, 215, 255), (WIDTH // 2, VOTE_Y), bold=True)
+    if state.get("scene") == "question":
+        _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
+              32, (150, 215, 255), (WIDTH // 2, VOTE_Y), bold=True)
 
 
 def _draw_camera(frame, rect):
@@ -335,7 +349,8 @@ def _draw_path(path, y, p, t0, t1):
     """通った経路を1つずつ順に出す"""
     if not path:
         return
-    f = _font(32, True)
+    size = 32 if len(path) <= 7 else 24     # 長くなったら小さくして横幅に収める
+    f = _font(size, True)
     parts = []
     for i, label in enumerate(path):
         if i:
@@ -347,7 +362,7 @@ def _draw_path(path, y, p, t0, t1):
     for i, t in enumerate(parts):
         a = _seg(p, t0 + (i // 2) * step, t0 + (i // 2 + 1) * step)
         if a > 0:
-            _blit(_text_surf(t, 32, (255, 255, 255) if i % 2 == 0 else (150, 200, 240), True),
+            _blit(_text_surf(t, size, (255, 255, 255) if i % 2 == 0 else (150, 200, 240), True),
                   (x + widths[i] // 2, y), alpha=255 * a)
         x += widths[i]
 
@@ -386,12 +401,9 @@ def _result_clear(state, p):
     a = _seg(p, 0.38, 0.72)
     if a > 0:
         dy = int(45 * (1 - _ease_out(a)))                 # 下からスライドイン
-        for i, s in enumerate([f"{state.get('reached', 0)} / {state.get('question_count', 0)} 問正解",
-                               f"合計タイム {state.get('total_time', 0):.2f} 秒"]):
-            _blit(_text_surf(s, 40, (245, 245, 245)), (WIDTH // 2, 330 + i * 62 + dy),
-                  alpha=255 * a)
-
-    _draw_path(state.get("path") or [], 470, p, 0.70, 1.00)
+        _blit(_text_surf(f"{state.get('reached', 0)} / "
+                         f"{state.get('question_count', 0)} 問正解", 48, (245, 245, 245)),
+              (WIDTH // 2, 345 + dy), alpha=255 * a)
 
     if p >= 0.98:
         _blit(_text_surf("Enter でタイトルへ", 34, (205, 205, 205)), (WIDTH // 2, 585))
@@ -423,12 +435,9 @@ def _result_gameover(state, p):
 
     b = _seg(p, 0.74, 0.90)
     if b > 0:
-        for i, s in enumerate([f"{state.get('reached', 0)} / {state.get('question_count', 0)} 問正解",
-                               f"合計タイム {state.get('total_time', 0):.2f} 秒"]):
-            _blit(_text_surf(s, 38, (225, 225, 225)), (WIDTH // 2, 380 + i * 56),
-                  alpha=255 * b)
-
-    _draw_path(state.get("path") or [], 500, p, 0.86, 1.00)
+        _blit(_text_surf(f"{state.get('reached', 0)} / "
+                         f"{state.get('question_count', 0)} 問正解", 44, (225, 225, 225)),
+              (WIDTH // 2, 390), alpha=255 * b)
 
     if p >= 0.98:
         _blit(_text_surf("Enter でタイトルへ", 34, (195, 195, 195)), (WIDTH // 2, 600))
@@ -464,6 +473,159 @@ def _falling(state, p):
         a = _seg(p, 0.86, 1.0)
         if a > 0:
             _draw_bg(nxt, 1.0, int(255 * a))
+
+
+def _heart(cx, cy, size, color, edge=(20, 20, 20)):
+    pts = []
+    for i in range(0, 360, 6):
+        t = math.radians(i)
+        x = 16 * math.sin(t) ** 3
+        y = -(13 * math.cos(t) - 5 * math.cos(2 * t)
+              - 2 * math.cos(3 * t) - math.cos(4 * t))
+        pts.append((cx + x * size / 16.0, cy + y * size / 16.0))
+    pygame.draw.polygon(_screen, color, pts)
+    pygame.draw.polygon(_screen, edge, pts, 2)
+
+
+def _hp_row(center, label, total, left, size, color):
+    """減ったぶんは消さずに灰色で残す。残り何回かが一目で分かる"""
+    f  = _font(22, True)
+    lw = f.size(label)[0]
+    gap = int(size * 1.45)
+    r = pygame.Rect(0, 0, lw + gap * total + 46, size + 22)
+    r.center = center
+    plate = pygame.Surface(r.size, pygame.SRCALPHA)
+    pygame.draw.rect(plate, (0, 0, 0, 150), plate.get_rect(), border_radius=r.h // 2)
+    _screen.blit(plate, r.topleft)
+    _text(label, 22, (255, 255, 255), (r.left + 18 + lw // 2, r.centery),
+          bold=True, ow=0)
+    x = r.left + 18 + lw + 14 + gap // 2
+    for i in range(total):
+        _heart(x, r.centery, size, color if i < left else (70, 70, 80))
+        x += gap
+
+
+def _draw_boss(cx, cy, scale, tint):
+    img = _img(UI_DIR, "boss_char.png")
+    if img:
+        w, h = img.get_size()
+        k = BOSS_H * scale / h
+        s = pygame.transform.smoothscale(img, (max(1, int(w * k)), max(1, int(h * k))))
+    else:                                   # 絵が来るまでの仮置き
+        s = pygame.Surface((int(BOSS_H * scale), int(BOSS_H * scale)), pygame.SRCALPHA)
+        pygame.draw.ellipse(s, (48, 36, 84), s.get_rect().inflate(-40, -120))
+        _r = s.get_rect()
+        pygame.draw.ellipse(s, (62, 48, 104),
+                            (_r.w * 0.26, _r.h * 0.08, _r.w * 0.48, _r.h * 0.42))
+    if tint > 0:
+        s = s.copy()
+        ov = pygame.Surface(s.get_size(), pygame.SRCALPHA)
+        ov.fill((255, 40, 40, int(190 * tint)))
+        s.blit(ov, (0, 0))
+    _screen.blit(s, s.get_rect(center=(cx, cy)))
+
+
+def _boss_fight(state, frame):
+    """ボス戦の画面。カードを下に寄せて、空いた中央をボスに使う"""
+    scene = state.get("scene")
+    fb    = state.get("fb_t", 0.0)
+    res   = state.get("judge_result")
+    dmg   = scene == "feedback" and res == "correct"
+    hit   = scene == "feedback" and res != "correct"
+
+    flash = back = tint = red = 0.0
+    shake = 0
+    if dmg:                                  # 光る → 仰け反る → 赤く点滅
+        flash = max(0.0, 1.0 - fb / 0.14)
+        back  = max(0.0, 1.0 - max(0.0, fb - 0.05) / 0.45)
+        if 0.05 < fb < 0.75:
+            tint = 0.75 * abs(math.sin((fb - 0.05) * 18))
+    elif hit:                                # 赤く点滅しながら横に揺れる
+        red   = max(0.0, 1.0 - fb / 0.6) * abs(math.sin(fb * 22))
+        shake = int(math.sin(fb * 40) * SHAKE_AMP * max(0.0, 1.0 - fb / 0.5))
+
+    _draw_boss(BOSS_C[0] + shake, BOSS_C[1] + int(back * 55), 1.0 - 0.05 * back, tint)
+
+    _sign(state.get("text", ""))
+    hl_l = hl_r = None
+    if scene == "feedback" and state.get("answer_side"):
+        ok, ng = (60, 220, 110), (235, 70, 70)
+        hl_l = ok if state["answer_side"] == "left"  else ng
+        hl_r = ok if state["answer_side"] == "right" else ng
+    _card(BOSS_CARD_L, state.get("choice1", ""), hl_l)
+    _card(BOSS_CARD_R, state.get("choice2", ""), hl_r)
+
+    bmax = state.get("boss_hp_max", 3); bhp = state.get("boss_hp", bmax)
+    mmax = state.get("my_hp_max", 3);   mhp = state.get("my_hp", mmax)
+    if dmg and fb < 0.45:                    # ハートが割れるのはアニメの途中
+        bhp += 1
+    if hit and fb < 0.40:
+        mhp += 1
+    _hp_row(BOSS_HP_C, "ボス",   bmax, min(bhp, bmax), 30, (255, 80, 90))
+    _hp_row(MY_HP_C,   "あなた", mmax, min(mhp, mmax), 28, (90, 230, 255))
+
+    if scene == "question":
+        _timer(state.get("time_left", 0), BOSS_TIMER_C)
+        _draw_camera(frame, CAM_RECT)
+
+    if flash > 0:
+        fl = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+        fl.fill((255, 255, 255, int(220 * flash)))
+        _screen.blit(fl, (0, 0))
+    if red > 0:
+        fl = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+        fl.fill((255, 30, 30, int(130 * red)))
+        _screen.blit(fl, (0, 0))
+
+
+def _check(state, frame):
+    """開始前に、マーカーが読めているかを左右で試してもらう"""
+    step = state.get("check_step", "left")
+    hold = state.get("check_hold", 0.0)
+
+    ov = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+    ov.fill((0, 0, 0, 130))
+    _screen.blit(ov, (0, 0))
+
+    if step in ("left", "right"):
+        # 立ってほしい側を光らせる。文字が読めなくても伝わるように
+        t = pygame.time.get_ticks() / 1000.0
+        half = pygame.Surface((WIDTH // 2, HEIGHT), pygame.SRCALPHA)
+        half.fill((90, 200, 255, int(60 + 40 * math.sin(t * 6))))
+        _screen.blit(half, (0, 0) if step == "left" else (WIDTH // 2, 0))
+
+    msg = {"left":  "マーカーを持って 左 に立ってください",
+           "right": "つぎは 右 に立ってください",
+           "ok":    "準備OK！"}[step]
+    _text(msg, 52, (255, 255, 255), (WIDTH // 2, 120), bold=True, ow=3)
+
+    if frame is not None:
+        _draw_camera(frame, CHECK_CAM)
+    else:
+        pygame.draw.rect(_screen, (30, 30, 30), CHECK_CAM, border_radius=6)
+        _text("カメラが使えません", 34, (255, 190, 120), CHECK_CAM.center, bold=True)
+        pygame.draw.rect(_screen, (235, 235, 235), CHECK_CAM, width=4, border_radius=6)
+
+    if step in ("left", "right"):
+        _text("1 / 2" if step == "left" else "2 / 2", 28, (220, 220, 220),
+              (WIDTH // 2, 186))
+        plate = pygame.Surface(CHECK_GAUGE.size, pygame.SRCALPHA)
+        pygame.draw.rect(plate, (0, 0, 0, 150), plate.get_rect(), border_radius=9)
+        _screen.blit(plate, CHECK_GAUGE.topleft)
+        if hold > 0:
+            r = CHECK_GAUGE.copy()
+            r.w = max(1, int(CHECK_GAUGE.w * min(hold, 1.0)))
+            pygame.draw.rect(_screen, (90, 230, 140), r, border_radius=9)
+        pygame.draw.rect(_screen, (255, 255, 255), CHECK_GAUGE, width=2, border_radius=9)
+        if hold <= 0:
+            _text("マーカーがカメラに写っていません", 30, (255, 190, 120),
+                  (WIDTH // 2, 628), bold=True)
+    else:
+        n = min(3, int(state.get("countdown", 0.0)) + 1)
+        _text(str(n), 140, (255, 225, 90), (WIDTH // 2, 620), bold=True, ow=4)
+
+    _text("Enter でスキップ   /   ESC で戻る", 26, (205, 205, 205),
+          (WIDTH // 2, HEIGHT - 26))
 
 
 def _select(state, is_genre):
@@ -547,33 +709,34 @@ def draw(state, frame, flip=True):
         _card(CHOSEN, state.get("chosen_text", "？"))
 
     elif scene in ("question", "feedback"):
-        side = state.get("answer_side")
-        res  = state.get("judge_result")
-        hl_l = hl_r = None
-        if scene == "feedback" and side:
-            ok, ng = (60, 220, 110), (235, 70, 70)
-            hl_l = ok if side == "left"  else ng
-            hl_r = ok if side == "right" else ng
-
-        _sign(state.get("text", ""))
-        _card(CARD_L, state.get("choice1", ""), hl_l)
-        _card(CARD_R, state.get("choice2", ""), hl_r)
-        _dest(DEST_L, state.get("dest1", ""))
-        _dest(DEST_R, state.get("dest2", ""))
-
-        if scene == "question":
-            _timer(state.get("time_left", 0))
-            _draw_camera(frame, CAM_RECT)
+        if state.get("boss"):
+            _boss_fight(state, frame)
         else:
-            mark = _img(UI_DIR, "mark_ok.png" if res == "correct" else "mark_ng.png")
-            if mark:
-                m = pygame.transform.smoothscale(mark, (220, 220))
-                _screen.blit(m, m.get_rect(center=(WIDTH // 2, 380)))
+            side = state.get("answer_side")
+            res  = state.get("judge_result")
+            hl_l = hl_r = None
+            if scene == "feedback" and side:
+                ok, ng = (60, 220, 110), (235, 70, 70)
+                hl_l = ok if side == "left"  else ng
+                hl_r = ok if side == "right" else ng
+
+            _sign(state.get("text", ""))
+            _card(CARD_L, state.get("choice1", ""), hl_l)
+            _card(CARD_R, state.get("choice2", ""), hl_r)
+
+            if scene == "question":
+                _timer(state.get("time_left", 0))
+                _draw_camera(frame, CAM_RECT)
             else:
-                _text("○ 正解！" if res == "correct" else "× はずれ", 76,
-                      (90, 255, 140) if res == "correct" else (255, 110, 110),
-                      (WIDTH // 2, 380), bold=True, ow=3)
-        _hud(state)
+                mark = _img(UI_DIR, "mark_ok.png" if res == "correct" else "mark_ng.png")
+                if mark:
+                    m = pygame.transform.smoothscale(mark, (220, 220))
+                    _screen.blit(m, m.get_rect(center=(WIDTH // 2, 380)))
+                else:
+                    _text("○ 正解！" if res == "correct" else "× はずれ", 76,
+                            (90, 255, 140) if res == "correct" else (255, 110, 110),
+                            (WIDTH // 2, 380), bold=True, ow=3)
+            _hud(state)
 
     elif scene == "result":
         if state.get("is_clear"):
@@ -581,6 +744,9 @@ def draw(state, frame, flip=True):
         else:
             _result_gameover(state, p)
 
+    elif scene == "check":
+        _check(state, frame)
+    
     elif scene in ("select_genre", "select_difficulty"):
         _select(state, scene == "select_genre")
 
