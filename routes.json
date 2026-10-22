@@ -1,25 +1,31 @@
 {
   "start": "sea1",
   "nodes": {
-    "sea1":    {"bg": "sea.png",    "label": "大海原", "fall": false,         "next": {"left": "sea2",    "right": "sea2"}},
-    "sea2":    {"bg": "sea.png",    "label": "嵐の海", "fall": false,         "next": {"left": "jungle1", "right": "snow1"}},
+    "sea1":    {"bg": "sea.png",    "label": "大海原",         "fall": false, "next": {"left": "sea2",    "right": "sea2"}},
+    "sea2":    {"bg": "sea.png",    "label": "嵐の海",         "fall": false, "next": {"left": "jungle1", "right": "snow1"}},
 
-    "jungle1": {"bg": "jungle.png", "label": "ジャングル",        "next": {"left": "jungle2", "right": "jungle2"}},
-    "jungle2": {"bg": "jungle.png", "label": "ジャングルの奥",        "next": {"left": "ruins1",  "right": "swamp1"}},
+    "jungle1": {"bg": "jungle.png", "label": "ジャングル",     "next": {"left": "jungle2", "right": "jungle2"}},
+    "jungle2": {"bg": "jungle.png", "label": "ジャングルの奥", "next": {"left": "ruins1",  "right": "swamp1"}},
 
     "snow1":   {"bg": "snow.png",   "label": "雪国",           "next": {"left": "snow2",   "right": "snow2"}},
     "snow2":   {"bg": "snow.png",   "label": "吹雪の谷",       "next": {"left": "cave1",   "right": "aurora1"}},
 
     "ruins1":  {"bg": "ruins.png",  "label": "古代遺跡",       "next": {"left": "ruins2",  "right": "ruins2"}},
-    "ruins2":  {"bg": "ruins.png",  "label": "遺跡の最深部",   "next": null},
+    "ruins2":  {"bg": "ruins.png",  "label": "遺跡の最深部",   "next": {"left": "final",   "right": "final"}},
 
     "swamp1":  {"bg": "swamp.png",  "label": "沼地",           "next": {"left": "swamp2",  "right": "swamp2"}},
-    "swamp2":  {"bg": "swamp.png",  "label": "沼の底",         "next": null},
+    "swamp2":  {"bg": "swamp.png",  "label": "沼の底",         "next": {"left": "final",   "right": "final"}},
 
     "cave1":   {"bg": "cave.png",   "label": "氷の洞窟",       "next": {"left": "cave2",   "right": "cave2"}},
-    "cave2":   {"bg": "cave.png",   "label": "洞窟の最奥",     "next": null},
+    "cave2":   {"bg": "cave.png",   "label": "洞窟の最奥",     "next": {"left": "final",   "right": "final"}},
 
     "aurora1": {"bg": "aurora.png", "label": "オーロラ",       "next": {"left": "aurora2", "right": "aurora2"}},
-    "aurora2": {"bg": "aurora.png", "label": "光の果て",       "next": null}
+    "aurora2": {"bg": "aurora.png", "label": "光の果て",       "next": {"left": "final",   "right": "final"}},
+
+    "final":   {"bg": "sea.png",    "label": "決戦の海",       "fall": false, "next": {"left": "boss1", "right": "boss1"}},
+
+    "boss1":   {"bg": "boss.png",   "label": "海の王",  "boss": true, "fall": false, "next": {"left": "boss2", "right": "boss2"}},
+    "boss2":   {"bg": "boss.png",   "label": "海の王",  "boss": true, "fall": false, "next": {"left": "boss3", "right": "boss3"}},
+    "boss3":   {"bg": "boss.png",   "label": "海の王",  "boss": true, "fall": false, "next": null}
   }
 }
