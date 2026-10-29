@@ -73,6 +73,15 @@
   },
   {
     "genre": "音楽",
+    "difficulty": "やさしい",
+    "text": "トライアングルはどこを叩くとキレイに音がなる？",
+    "choice1": "三角形の頂点(角)",
+    "choice2": "三角形の底辺の真ん中(下の平らなところ)",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
     "difficulty": "一般",
     "text": "アイネクライネナハトムジークをかいた人は？",
     "choice1": "モーツァルト",
@@ -82,10 +91,118 @@
   },
   {
     "genre": "音楽",
+    "difficulty": "一般",
+    "text": "基本的なベースの弦の数は？",
+    "choice1": "4本",
+    "choice2": "6本",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "一般",
+    "text": "ギターやベースは基本的にどっちの手で弦を押さえる？",
+    "choice1": "左手",
+    "choice2": "右手",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "一般",
+    "text": "ライブで観客同士がぶつかり合うことを何ていう？",
+    "choice1": "プッシュ",
+    "choice2": "モッシュ",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "一般",
+    "text": "様々なライブハウスをまわるフェスを何という？",
+    "choice1": "サークルライブ",
+    "choice2": "サーキットライブ",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
     "difficulty": "専門",
     "text": "音に空間的な広がりや奥行きを持たせるエフェクトは？",
     "choice1": "リバーブ",
     "choice2": "イコライザー",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "専門",
+    "text": "ドラムの基本セッティングのクラッシュシンバルの数は？",
+    "choice1": "1枚",
+    "choice2": "2枚",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "専門",
+    "text": "一般的なライブハウスは何として運営している？",
+    "choice1": "楽器屋",
+    "choice2": "飲食店",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "BOSS",
+    "text": "バンド演奏に合わせて事前に用意した同期音源やクリックを再生することを何という？",
+    "choice1": "シーケンス",
+    "choice2": "セッション",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "BOSS",
+    "text": "ライブで音量調整などを行う音響エンジニアのことを何という？",
+    "choice1": "AE",
+    "choice2": "PA",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "BOSS",
+    "text": "ドラムでハイタム、フロアタムがセッティングされているときのタム数は？",
+    "choice1": "1タム",
+    "choice2": "2タム",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "BOSS",
+    "text": "ライブハウスが飲食店なのは何の法律が関わっている？",
+    "choice1": "風営法",
+    "choice2": "興行場法",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "BOSS",
+    "text": "「ド」から「ソ♭」までの音程の名前は？",
+    "choice1": "減5度",
+    "choice2": "増5度",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "音楽",
+    "difficulty": "BOSS",
+    "text": "「C⁰7」の構成音はどっち？",
+    "choice1": "ド/ミ♭/ソ♭/ラ",
+    "choice2": "ド/ミ♭/ソ♭/シ♭",
     "answer": "choice1",
     "time_limit": 10
   },
