@@ -2779,5 +2779,185 @@
     "choice2": "そんたく",
     "answer": "choice2",
     "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "子供向け",
+    "text": "ガリの原料",
+    "choice1": "ショウガ",
+    "choice2": "ダイコン",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "子供向け",
+    "text": "納豆の原料",
+    "choice1": "大豆",
+    "choice2": "小麦",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "子供向け",
+    "text": "チョコレートの原料",
+    "choice1": "カカオ豆",
+    "choice2": "コーヒー豆",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "一般",
+    "text": "キャベツの原種",
+    "choice1": "ブロッコリー",
+    "choice2": "レタス",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "一般",
+    "text": "カルボナーラの本来の意味",
+    "choice1": "炭焼き職人風",
+    "choice2": "漁師風",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "一般",
+    "text": "豆腐の凝固剤",
+    "choice1": "にがり",
+    "choice2": "重曹",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "専門",
+    "text": "スパゲッティの本来の意味",
+    "choice1": "ひも",
+    "choice2": "小さな車輪",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "専門",
+    "text": "トラウトサーモンの正体",
+    "choice1": "ニジマス",
+    "choice2": "シロザケ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "BOSS",
+    "text": "シュールストレミングの魚",
+    "choice1": "ニシン",
+    "choice2": "イワシ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "食べ物",
+    "difficulty": "BOSS",
+    "text": "サフランの使用部位",
+    "choice1": "めしべ",
+    "choice2": "おしべ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "子供向け",
+    "text": "マリオが大きくなるのは？",
+    "choice1": "スーパーキノコ",
+    "choice2": "1UPキノコ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "子供向け",
+    "text": "ダイヤモンドを掘れるのは？",
+    "choice1": "木のつるはし",
+    "choice2": "鉄のつるはし",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "子供向け",
+    "text": "太鼓の達人の赤い太鼓の名前",
+    "choice1": "どんちゃん",
+    "choice2": "かっちゃん",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "一般",
+    "text": "ゼルダの伝説の主人公",
+    "choice1": "リンク",
+    "choice2": "ゼルダ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "一般",
+    "text": "ドラクエで経験値が多いのは",
+    "choice1": "メタルスライム",
+    "choice2": "キングスライム",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "一般",
+    "text": "どうぶつの森で最初に出会うのは？",
+    "choice1": "しずえ",
+    "choice2": "たぬきち",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "専門",
+    "text": "パックマンの敵が青い状態の名前",
+    "choice1": "イジケ",
+    "choice2": "パニック",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "専門",
+    "text": "スプラトゥーンに存在するのは？",
+    "choice1": "うに",
+    "choice2": "まぐろ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "BOSS",
+    "text": "世界初の家庭用ゲーム機は？",
+    "choice1": "オデッセイ",
+    "choice2": "アタリ2600",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "ゲーム",
+    "difficulty": "BOSS",
+    "text": "FF1の真のラストボスの名前は？",
+    "choice1": "カオス",
+    "choice2": "ガーランド",
+    "answer": "choice1",
+    "time_limit": 10
   }
 ]
