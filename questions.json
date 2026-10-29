@@ -1285,301 +1285,272 @@
     "time_limit": 10
   },
   {
-    "genre": "歴史",
-    "difficulty": "やさしい",
-    "text": "新しい一万円札にえがかれている人は？",
-    "choice1": "福沢諭吉",
-    "choice2": "渋沢栄一",
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "相殺",
+    "choice1": "そうさつ",
+    "choice2": "そうさい",
     "answer": "choice2",
-    "time_limit": 10,
-    "explain": "旧札もまだ使えるので「新しい」が決め手"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
-    "difficulty": "やさしい",
-    "text": "「鳴かぬなら殺してしまえホトトギス」は誰？",
-    "choice1": "徳川家康",
-    "choice2": "織田信長",
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "遵守",
+    "choice1": "じゅんしゅ",
+    "choice2": "そんしゅ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "間髪をいれず",
+    "choice1": "かんはつをいれず",
+    "choice2": "かんぱつをいれず",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "漸く",
+    "choice1": "しばらく",
+    "choice2": "ようやく",
     "answer": "choice2",
-    "time_limit": 10,
-    "explain": "句は後世の作。家康は「鳴くまで待とう」"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
-    "difficulty": "やさしい",
-    "text": "伊達政宗の兜についている飾りの形は？",
-    "choice1": "三日月",
-    "choice2": "太陽",
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "脆弱",
+    "choice1": "ぜいじゃく",
+    "choice2": "きじゃく",
     "answer": "choice1",
-    "time_limit": 10,
-    "explain": "弦月型の前立て。独眼竜のトレードマーク"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
-    "difficulty": "やさしい",
-    "text": "西郷隆盛の銅像が連れている動物は？",
-    "choice1": "犬",
-    "choice2": "馬",
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "破綻",
+    "choice1": "はたん",
+    "choice2": "はじょう",
     "answer": "choice1",
-    "time_limit": 10,
-    "explain": "上野公園の銅像。愛犬ツンを連れている"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
-    "difficulty": "やさしい",
-    "text": "新選組が着ていた羽織の模様は？",
-    "choice1": "水玉",
-    "choice2": "ギザギザ",
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "各々",
+    "choice1": "めいめい",
+    "choice2": "おのおの",
     "answer": "choice2",
-    "time_limit": 10,
-    "explain": "浅葱色のだんだら模様。山形のギザギザ"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
-    "difficulty": "やさしい",
-    "text": "秀吉が作らせた持ち運べる茶室の材料は？",
-    "choice1": "金",
-    "choice2": "木",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "黄金の茶室。組み立て式で運べた"
-  },
-  {
-    "genre": "歴史",
-    "difficulty": "やさしい",
-    "text": "侍が頭に結っていた髪型は？",
-    "choice1": "ポニーテール",
-    "choice2": "ちょんまげ",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "兜をかぶると蒸れるので頭頂を剃ったとされる"
-  },
-  {
-    "genre": "歴史",
-    "difficulty": "やさしい",
-    "text": "忍者が投げる武器は？",
-    "choice1": "手裏剣",
-    "choice2": "ブーメラン",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "投げたあと戻ってはこない"
-  },
-  {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "一般",
-    "text": "信長が手紙の中で秀吉を呼んだあだ名は？",
-    "choice1": "猿",
-    "choice2": "ハゲネズミ",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "ねね宛ての書状に「はげねずみ」とある"
+    "text": "割愛",
+    "choice1": "かつあい",
+    "choice2": "わりあい",
+    "answer": "choice1",
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "一般",
-    "text": "日本を「ジパング」と西洋に紹介したのは？",
-    "choice1": "マルコ・ポーロ",
-    "choice2": "ザビエル",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "東方見聞録。本人は日本に来ていない"
+    "text": "市井",
+    "choice1": "しじょう",
+    "choice2": "しせい",
+    "answer": "choice2",
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "一般",
-    "text": "伊達政宗が片目を失った原因は？",
-    "choice1": "戦でのケガ",
-    "choice2": "病気",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "幼いころの疱瘡（天然痘）によるもの"
+    "text": "示唆",
+    "choice1": "しさ",
+    "choice2": "しきょう",
+    "answer": "choice1",
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "一般",
-    "text": "徳川家の家紋にえがかれている植物は？",
-    "choice1": "葵",
-    "choice2": "菊",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "三つ葉葵。印籠でおなじみ。菊は皇室の紋"
+    "text": "凡例",
+    "choice1": "ぼんれい",
+    "choice2": "はんれい",
+    "answer": "choice2",
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "一般",
-    "text": "坂本龍馬が愛用した当時めずらしい武器は？",
-    "choice1": "弓",
-    "choice2": "ピストル",
+    "text": "言質",
+    "choice1": "げんしち",
+    "choice2": "げんち",
     "answer": "choice2",
-    "time_limit": 10,
-    "explain": "寺田屋で実際に撃って難を逃れている"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "一般",
-    "text": "本能寺の変のあと信長の遺体は？",
-    "choice1": "見つからなかった",
-    "choice2": "丁重に葬られた",
+    "text": "頒布",
+    "choice1": "はんぷ",
+    "choice2": "りょうふ",
     "answer": "choice1",
-    "time_limit": 10,
-    "explain": "今も発見されていない"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "一般",
-    "text": "ペリーが日本への贈り物に持ってきたのは？",
-    "choice1": "蒸気機関車の模型",
-    "choice2": "大砲",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "実際に走らせて見せた。電信機も贈っている"
-  },
-  {
-    "genre": "歴史",
-    "difficulty": "一般",
-    "text": "徳川吉宗が庶民のために植えさせた木は？",
-    "choice1": "松",
-    "choice2": "桜",
+    "text": "早急",
+    "choice1": "そうきゅう",
+    "choice2": "さっきゅう",
     "answer": "choice2",
-    "time_limit": 10,
-    "explain": "花見の習慣が広まるきっかけと言われる"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
-    "difficulty": "一般",
-    "text": "秀吉が信長に気に入られたと言われる行動は？",
-    "choice1": "草履を温めた",
-    "choice2": "馬を助けた",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "江戸時代の読み物が出どころ。史実かは不明"
-  },
-  {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "専門",
-    "text": "信長が家臣にしたアフリカ出身の人物は？",
-    "choice1": "与一",
-    "choice2": "弥助",
+    "text": "出納",
+    "choice1": "しゅつのう",
+    "choice2": "すいのう",
     "answer": "choice2",
-    "time_limit": 10,
-    "explain": "信長公記に記述がある"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "専門",
-    "text": "秀吉の刀狩で集めた刀は何に使うとされた？",
-    "choice1": "鉄砲の材料",
-    "choice2": "大仏の釘",
+    "text": "拘泥",
+    "choice1": "こうでい",
+    "choice2": "こうどろ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "軋轢",
+    "choice1": "さつれき",
+    "choice2": "あつれき",
     "answer": "choice2",
-    "time_limit": 10,
-    "explain": "刀狩令の条文にそう書かれている"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "専門",
-    "text": "風林火山の「風」が表しているのは？",
-    "choice1": "速いこと",
-    "choice2": "静かなこと",
+    "text": "反故",
+    "choice1": "ほご",
+    "choice2": "はんこ",
     "answer": "choice1",
-    "time_limit": 10,
-    "explain": "疾きこと風の如く。静かなのは林のほう"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "専門",
-    "text": "徳川家康が自分で作っていたものは？",
-    "choice1": "刀",
-    "choice2": "薬",
+    "text": "間諜",
+    "choice1": "かんぼうえい",
+    "choice2": "かんちょう",
     "answer": "choice2",
-    "time_limit": 10,
-    "explain": "薬研で調合して自分で飲んでいた"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "専門",
-    "text": "上杉謙信が旗に掲げていた1文字は？",
-    "choice1": "毘",
-    "choice2": "竜",
+    "text": "希求",
+    "choice1": "ききゅう",
+    "choice2": "きこう",
     "answer": "choice1",
-    "time_limit": 10,
-    "explain": "毘沙門天の毘。自らを毘沙門天の化身とした"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "専門",
-    "text": "日本に旧石器時代があると最初に見つけたのは？",
-    "choice1": "大学の先生",
-    "choice2": "行商をしていた人",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "相沢忠洋。独学で発掘し学界の常識を覆した"
-  },
-  {
-    "genre": "歴史",
-    "difficulty": "専門",
-    "text": "負けて逃げた家康が味噌だと言い張ったと伝わるのは？",
-    "choice1": "うんち",
-    "choice2": "どろ",
+    "text": "逝去",
+    "choice1": "せいきょ",
+    "choice2": "せいきょう",
     "answer": "choice1",
-    "time_limit": 10,
-    "explain": "江戸後期の本が出どころ。研究では作り話とされる"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "専門",
-    "text": "江戸時代、長崎から江戸まで歩いて運ばれた動物は？",
-    "choice1": "ゾウ",
-    "choice2": "キリン",
+    "text": "杜撰",
+    "choice1": "ずさん",
+    "choice2": "とせん",
     "answer": "choice1",
-    "time_limit": 10,
-    "explain": "ベトナムから来た象。京都では天皇の前にも出た"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
-    "difficulty": "専門",
-    "text": "新選組の土方歳三が若いころ売っていたものは？",
-    "choice1": "薬",
-    "choice2": "刀",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "実家の家伝薬「石田散薬」を売り歩いていた"
-  },
-  {
-    "genre": "歴史",
-    "difficulty": "専門",
-    "text": "伊能忠敬が日本中を歩いて地図を作り始めたのは？",
-    "choice1": "25歳",
-    "choice2": "55歳",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "隠居してから天文学を学び直し、17年歩いた"
-  },
-  {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "BOSS",
-    "text": "秀吉の右手の指は何本だったと記録される？",
-    "choice1": "5本",
-    "choice2": "6本",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "国祖遺言とフロイス日本史。親指が1本多い"
-  },
-  {
-    "genre": "歴史",
-    "difficulty": "BOSS",
-    "text": "信長が安土城に1500人集めて開いた大会は？",
-    "choice1": "相撲",
-    "choice2": "競馬",
+    "text": "兀々",
+    "choice1": "こつこつ",
+    "choice2": "ぐつぐつ",
     "answer": "choice1",
-    "time_limit": 10,
-    "explain": "強かった14人をその場で家臣に取り立てた"
+    "time_limit": 10
   },
   {
-    "genre": "歴史",
+    "genre": "漢字",
     "difficulty": "BOSS",
-    "text": "新選組・沖田総司が亡くなった原因は？",
-    "choice1": "斬られた",
-    "choice2": "病気",
+    "text": "宿痾",
+    "choice1": "しゅくあく",
+    "choice2": "しゅくあ",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "知悉",
+    "choice1": "ちしつ",
+    "choice2": "ちし",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "嚆矢",
+    "choice1": "こうし",
+    "choice2": "きょうし",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "舌禍",
+    "choice1": "ぜつか",
+    "choice2": "ぜっか",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "横柄",
+    "choice1": "よこがら",
+    "choice2": "おうへい",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "貪婪",
+    "choice1": "どんらん",
+    "choice2": "たんらん",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "忖度",
+    "choice1": "すんたく",
+    "choice2": "そんたく",
     "answer": "choice2",
     "time_limit": 10
   },
