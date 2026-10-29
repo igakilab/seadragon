@@ -1,7 +1,7 @@
 [
   {
     "genre": "生き物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "世界で一番大きな生き物は？",
     "choice1": "シロナガスクジラ",
     "choice2": "アフリカゾウ",
@@ -10,7 +10,7 @@
   },
   {
     "genre": "生き物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "パンダの主食は？",
     "choice1": "タケノコ",
     "choice2": "笹",
@@ -19,7 +19,7 @@
   },
   {
     "genre": "生き物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "野生のコアラが住んでいる場所は？",
     "choice1": "南アフリカ",
     "choice2": "オーストラリア",
@@ -28,7 +28,7 @@
   },
   {
     "genre": "生き物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "コアラが1日のうち半分以上の時間を使ってしているのは？",
     "choice1": "寝ること",
     "choice2": "走ること",
@@ -37,7 +37,7 @@
   },
   {
     "genre": "生き物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "一番速く走れる動物は？",
     "choice1": "チーター",
     "choice2": "シマウマ",
@@ -54,7 +54,7 @@
     "time_limit": 10
   },
   {
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "genre": "地理",
     "text": "世界で最も深いところにある海溝の名前として正しいのはどちらでしょうか？",
     "choice1": "マリアナ海溝",
@@ -64,7 +64,7 @@
   },
   {
     "genre": "音楽",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "ドレミの歌のドは？",
     "choice1": "ドーナツ",
     "choice2": "ドラム",
@@ -91,7 +91,7 @@
   },
   {
     "genre": "生き物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "パンダの赤ちゃんは生まれたとき何色？",
     "choice1": "ピンク色",
     "choice2": "白と黒",
@@ -111,7 +111,7 @@
   },
   {
     "genre": "地理",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "日本で一番高い山は？",
     "choice1": "富士山",
     "choice2": "北岳",
@@ -141,7 +141,7 @@
   },
   {
     "genre": "音楽",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "ピアノの鍵盤で数が多いのは？",
     "choice1": "白い鍵盤",
     "choice2": "黒い鍵盤",
@@ -170,118 +170,18 @@
     "explain": "拍手が聞こえず、歌手に振り向かされて初めて気づいた"
   },
   {
-    "genre": "情報",
-    "difficulty": "子供向け",
-    "text": "マウスの名前の由来は？",
-    "choice1": "発明した人の名前",
-    "choice2": "形がネズミに似ているから",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "昔はケーブルが尻尾のように出ていて本当にネズミ型だった"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "一般",
-    "text": "WWW は何の略？",
-    "choice1": "World Wide Web",
-    "choice2": "Wide World Web",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "1989年にティム・バーナーズ＝リーが考案した仕組み"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "専門",
-    "text": "Python の名前の由来は？",
-    "choice1": "ヘビ",
-    "choice2": "コメディ番組",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "英国の『空飛ぶモンティ・パイソン』が由来。ヘビではない"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "専門",
-    "text": "1947年、コンピュータの故障の原因として見つかった虫は？",
-    "choice1": "蛾",
-    "choice2": "ゴキブリ",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "リレーに挟まった蛾。ただし「バグ」という言葉はそれ以前からあった"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "子供向け",
-    "text": "QRコードを発明した国は？",
-    "choice1": "アメリカ",
-    "choice2": "日本",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "1994年に日本のデンソーウェーブが開発。車の部品管理用だった"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "一般",
-    "text": "1バイトは何ビット？",
-    "choice1": "8ビット",
-    "choice2": "10ビット",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "1ビットは0か1のどちらか。それが8個で1バイト"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "専門",
-    "text": "世界で初めてのプログラマーと言われるのは？",
-    "choice1": "チャールズ・バベッジ",
-    "choice2": "エイダ・ラブレス",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "19世紀に計算機のプログラムを書いた。バベッジは計算機の設計者"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "子供向け",
-    "text": "パソコンで「Ctrl＋Z」を押すとどうなる？",
-    "choice1": "元に戻す",
-    "choice2": "やり直す",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "Ctrl＋Zは元に戻す。やり直しはCtrl＋Y"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "一般",
-    "text": "2進数の「10」は10進数でいくつ？",
-    "choice1": "10",
-    "choice2": "2",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "2進数は0と1しか使わないので、「10」は2のこと"
-  },
-  {
-    "genre": "情報",
-    "difficulty": "一般",
-    "text": "Google の名前の由来は？",
-    "choice1": "大きな数の単位",
-    "choice2": "創業者の名前",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "10の100乗を表す「googol」から。つづり間違いという説も"
-  },
-  {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "ドラえもんが生まれたのは何年？",
-    "choice1": "2112年",
-    "choice2": "2012年",
-    "answer": "choice1",
+    "choice1": "2012年",
+    "choice2": "2112年",
+    "answer": "choice2",
     "time_limit": 10,
     "explain": "2112年9月3日生まれ。22世紀からやってきた"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
     "text": "アンパンマンの顔の中のあんこは？",
     "choice1": "こしあん",
     "choice2": "つぶあん",
@@ -290,8 +190,8 @@
     "explain": "公式設定ではつぶあん"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "一般",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "『天空の城ラピュタ』の滅びの呪文は？",
     "choice1": "バルス",
     "choice2": "バロス",
@@ -300,8 +200,8 @@
     "explain": "放送のたびにSNSで一斉に唱えられる「バルス祭り」が恒例"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "ピカチュウが進化すると？",
     "choice1": "ピチュー",
     "choice2": "ライチュウ",
@@ -310,38 +210,38 @@
     "explain": "ピチューは進化前。かみなりのいしでライチュウに進化"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "サザエさんの今の苗字は？",
-    "choice1": "フグ田",
-    "choice2": "磯野",
-    "answer": "choice1",
+    "choice1": "磯野",
+    "choice2": "フグ田",
+    "answer": "choice2",
     "time_limit": 10,
     "explain": "マスオさんと結婚したのでフグ田サザエ。磯野は旧姓"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "炭治郎が最初に教わった呼吸は？",
+    "text": "ヒノカミ神楽の正体は何の呼吸？",
     "choice1": "炎の呼吸",
-    "choice2": "水の呼吸",
+    "choice2": "日の呼吸",
     "answer": "choice2",
     "time_limit": 10,
-    "explain": "鱗滝さんに教わったのは水の呼吸。のちにヒノカミ神楽も使う"
+    "explain": "すべての呼吸の始まり。炎の呼吸は煉獄さんの流派"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "専門",
-    "text": "フリーレンの種族は？",
-    "choice1": "エルフ",
-    "choice2": "ドワーフ",
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "フリーレンの口ぐせは？",
+    "choice1": "ヒンメルならそうした",
+    "choice2": "ヒンメルならもういないじゃない",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "千年以上生きるエルフの魔法使い。ドワーフは仲間のアイゼン"
+    "explain": "亡き勇者ヒンメルの行いをなぞるように生きている"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
     "text": "アーニャの特殊能力は？",
     "choice1": "未来が見える",
     "choice2": "心が読める",
@@ -350,27 +250,17 @@
     "explain": "心が読めるのはアーニャ。未来が見えるのは犬のボンド"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "専門",
-    "text": "ルフィが食べた悪魔の実の本当の名前は？",
-    "choice1": "ヒトヒトの実",
-    "choice2": "ゴムゴムの実",
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "五条悟の領域展開の名前は？",
+    "choice1": "無量空処",
+    "choice2": "虚式 茈",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "正式名は「ヒトヒトの実 幻獣種 モデル“ニカ”」。ゴムゴムは仮の名"
+    "explain": "茈は術式をぶつける攻撃技。領域展開は無量空処"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "専門",
-    "text": "五条悟の術式は？",
-    "choice1": "十種影法術",
-    "choice2": "無下限呪術",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "無下限呪術は五条悟。十種影法術は伏黒恵の術式"
-  },
-  {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "ドラえもんが苦手な生き物は？",
     "choice1": "ゴキブリ",
@@ -380,8 +270,18 @@
     "explain": "ネズミに耳をかじられたのがトラウマ。青くなった原因でもある"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "しんちゃんの家の白い犬の名前は？",
+    "choice1": "クロ",
+    "choice2": "シロ",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "しんのすけが拾ってきた白い犬。段ボールに入っていた"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
     "text": "しんのすけの妹の名前は？",
     "choice1": "ひまわり",
     "choice2": "ひまり",
@@ -390,7 +290,7 @@
     "explain": "野原ひまわり。しんのすけより行動力があると言われる"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "まる子の本名は？",
     "choice1": "さくらももこ",
@@ -400,7 +300,7 @@
     "explain": "原作者と同じ名前。まる子はあだ名"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "毛利蘭が得意な武道は？",
     "choice1": "柔道",
@@ -410,18 +310,8 @@
     "explain": "都大会優勝の腕前。犯人を蹴り飛ばす場面も多い"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "専門",
-    "text": "タラちゃんの正式な名前は？",
-    "choice1": "磯野タラオ",
-    "choice2": "フグ田タラオ",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "父がマスオさんなので磯野ではなくフグ田"
-  },
-  {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "バイキンマンが乗る巨大ロボットは？",
     "choice1": "だだんだん",
     "choice2": "かびるんるん",
@@ -430,8 +320,8 @@
     "explain": "バイキンメカの中でも最強クラス。かびるんるんは手下"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
     "text": "『魔女の宅急便』のキキの黒猫は？",
     "choice1": "ジョジョ",
     "choice2": "ジジ",
@@ -440,18 +330,8 @@
     "explain": "キキと話ができる相棒。物語の後半で話せなくなる"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
-    "text": "『千と千尋の神隠し』で千尋につけられた名前は？",
-    "choice1": "千",
-    "choice2": "尋",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "湯婆婆に名前を奪われた。名前を忘れると元の世界に戻れない"
-  },
-  {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "サトシの最初のパートナーは？",
     "choice1": "ヒトカゲ",
     "choice2": "ピカチュウ",
@@ -460,37 +340,37 @@
     "explain": "最初は全然なつかず、言うことを聞かなかった"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "悟空が大猿に変身する原因は？",
-    "choice1": "満月",
-    "choice2": "太陽",
-    "answer": "choice1",
+    "text": "悟空が理性を失って暴れた変身は？",
+    "choice1": "スーパーサイヤ人4",
+    "choice2": "大猿",
+    "answer": "choice2",
     "time_limit": 10,
-    "explain": "しっぽがあるサイヤ人は満月を見ると大猿になる"
+    "explain": "理性を失い暴れる。4は理性を保ったまま大猿の力を使う"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "炭治郎の妹の名前は？",
-    "choice1": "禰豆子",
-    "choice2": "カナヲ",
-    "answer": "choice1",
+    "choice1": "カナヲ",
+    "choice2": "禰豆子",
+    "answer": "choice2",
     "time_limit": 10,
     "explain": "鬼にされたが人を襲わない。カナヲは炭治郎の同期"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "一般",
-    "text": "鬼舞辻無惨が苦手なものは？",
-    "choice1": "水",
-    "choice2": "日の光",
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "無惨が青い彼岸花を探す理由は？",
+    "choice1": "不老不死になるため",
+    "choice2": "日光を克服するため",
     "answer": "choice2",
     "time_limit": 10,
-    "explain": "鬼は日光を浴びると消える。無惨はそれを克服したかった"
+    "explain": "すでに不老不死に近い。弱点の日光だけを克服したかった"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "虎杖悠仁が飲み込んだものは？",
     "choice1": "呪霊の核",
@@ -500,19 +380,19 @@
     "explain": "特級呪物。全部で20本あり、集めると宿儺が復活する"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
-    "text": "ルフィの夢は？",
-    "choice1": "海賊王になる",
-    "choice2": "世界一の剣豪になる",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "ルフィが目指しているのは？",
+    "choice1": "海賊王",
+    "choice2": "海軍将校",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "世界一の剣豪を目指しているのは仲間のゾロ"
+    "explain": "海軍将校はコビーの夢。ルフィの\"夢\"は未だ謎"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "巨人の弱点はどこ？",
+    "text": "『進撃の巨人』で巨人の弱点は？",
     "choice1": "うなじ",
     "choice2": "心臓",
     "answer": "choice1",
@@ -520,17 +400,17 @@
     "explain": "首の後ろを削ぎ落とさないと倒せない"
   },
   {
-    "genre": "アニメ",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
     "text": "日向翔陽がやっているスポーツは？",
     "choice1": "バスケットボール",
     "choice2": "バレーボール",
     "answer": "choice2",
     "time_limit": 10,
-    "explain": "小柄だが跳躍力が武器。バスケはスラムダンク"
+    "explain": "ハイキューは排球＝バレーボールのこと。バスケはスラムダンク"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "ロイドの表向きの職業は？",
     "choice1": "弁護士",
@@ -540,17 +420,17 @@
     "explain": "本業はスパイ。病院勤めは家族を作るための仮の顔"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "主人公の双子の名前は？",
+    "text": "『推しの子』の双子の名前は？",
     "choice1": "アクアとルビー",
-    "choice2": "アクアとサファイア",
+    "choice2": "ルビーとサファイア",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "アイドルだった母アイの子ども。二人とも前世の記憶を持つ"
+    "explain": "アクアはアクアマリンの略。母はアイドルのアイ"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "フリーレンが旅をした勇者の名前は？",
     "choice1": "ハイター",
@@ -560,7 +440,7 @@
     "explain": "ハイターは同じ一行の僧侶。勇者はヒンメル"
   },
   {
-    "genre": "アニメ",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "デンジが合体した悪魔は？",
     "choice1": "ポチタ",
@@ -570,8 +450,8 @@
     "explain": "飼っていたチェンソーの悪魔。パワーは血の魔人"
   },
   {
-    "genre": "ポケモン",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "ポケモンの正式名称は？",
     "choice1": "ポケットモンスター",
     "choice2": "ポケットモンスターズ",
@@ -580,17 +460,7 @@
     "explain": "略して「ポケモン」。海外でも Pokémon で通じる"
   },
   {
-    "genre": "ポケモン",
-    "difficulty": "子供向け",
-    "text": "ピカチュウのタイプは？",
-    "choice1": "ほのお",
-    "choice2": "でんき",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "ほっぺの電気袋に電気をためる。弱点はじめんタイプ"
-  },
-  {
-    "genre": "ポケモン",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "初代で登場したポケモンは何匹？",
     "choice1": "151匹",
@@ -600,8 +470,8 @@
     "explain": "251匹は金・銀までの数。今は1000匹を超えている"
   },
   {
-    "genre": "ポケモン",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
     "text": "コイキングが進化すると？",
     "choice1": "ギャラドス",
     "choice2": "ゴルダック",
@@ -610,8 +480,8 @@
     "explain": "はねるしかできないが、レベル20で凶暴なギャラドスになる"
   },
   {
-    "genre": "ポケモン",
-    "difficulty": "専門",
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
     "text": "イーブイが進化できる姿は何種類？",
     "choice1": "3種類",
     "choice2": "8種類",
@@ -620,8 +490,8 @@
     "explain": "シャワーズからニンフィアまで8種類。まとめて「ブイズ」と呼ばれる"
   },
   {
-    "genre": "ポケモン",
-    "difficulty": "一般",
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
     "text": "ミュウツーが生まれたきっかけは？",
     "choice1": "ミュウの遺伝子",
     "choice2": "隕石",
@@ -630,7 +500,7 @@
     "explain": "ミュウの遺伝子から人工的に作られたポケモン"
   },
   {
-    "genre": "ポケモン",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "ヒトカゲのしっぽの火が消えるとどうなる？",
     "choice1": "進化する",
@@ -640,17 +510,17 @@
     "explain": "図鑑に書かれている設定。元気なときは炎が大きく燃える"
   },
   {
-    "genre": "ポケモン",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "ロケット団のニャースの特徴は？",
-    "choice1": "人間の言葉を話す",
-    "choice2": "空を飛べる",
-    "answer": "choice1",
+    "choice1": "空を飛べる",
+    "choice2": "人間の言葉を話す",
+    "answer": "choice2",
     "time_limit": 10,
     "explain": "努力して人語を覚えた。そのかわり進化できなくなった"
   },
   {
-    "genre": "ポケモン",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "サトシと最初に旅をした仲間は？",
     "choice1": "ハルカとマサト",
@@ -660,18 +530,8 @@
     "explain": "カントー地方をこの3人で旅した。ハルカはホウエン編"
   },
   {
-    "genre": "ポケモン",
-    "difficulty": "専門",
-    "text": "ピカチュウの声を担当しているのは？",
-    "choice1": "林原めぐみ",
-    "choice2": "大谷育江",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "林原めぐみはロケット団のムサシ役"
-  },
-  {
-    "genre": "ONE PIECE",
-    "difficulty": "子供向け",
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
     "text": "ゾロの戦闘スタイルは？",
     "choice1": "二刀流",
     "choice2": "三刀流",
@@ -680,37 +540,17 @@
     "explain": "口にも刀をくわえて3本使う。夢は世界一の大剣豪"
   },
   {
-    "genre": "ONE PIECE",
-    "difficulty": "子供向け",
-    "text": "麦わらの一味の船医は？",
-    "choice1": "ウソップ",
-    "choice2": "チョッパー",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "ヒトヒトの実を食べたトナカイ。ウソップは狙撃手"
-  },
-  {
-    "genre": "ONE PIECE",
-    "difficulty": "一般",
-    "text": "ルフィに麦わら帽子を預けたのは？",
-    "choice1": "エース",
-    "choice2": "シャンクス",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "いつか返す約束で預かった。元はロジャーの帽子"
-  },
-  {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "ナミの夢は？",
-    "choice1": "世界中の海図を描くこと",
-    "choice2": "世界一の泥棒になること",
-    "answer": "choice1",
+    "choice1": "世界一の泥棒になること",
+    "choice2": "世界中の海図を描くこと",
+    "answer": "choice2",
     "time_limit": 10,
     "explain": "航海士として世界地図を描くのが夢。泥棒は昔の手段"
   },
   {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "ルフィの育ての親は？",
     "choice1": "マキノ",
@@ -720,17 +560,7 @@
     "explain": "ガープがダダンに預けた。マキノは村の酒場の店員"
   },
   {
-    "genre": "ONE PIECE",
-    "difficulty": "一般",
-    "text": "一味がメリー号に乗っていた期間は？",
-    "choice1": "数ヶ月",
-    "choice2": "約5年",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "作中では数ヶ月。連載では約8年にわたって一味を運んだ"
-  },
-  {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "シャンクスの左目に傷をつけたのは？",
     "choice1": "黒ひげ",
@@ -740,37 +570,17 @@
     "explain": "腕を食べたのが近海の主。目の傷は黒ひげにやられた"
   },
   {
-    "genre": "ONE PIECE",
-    "difficulty": "専門",
-    "text": "バラティエを襲った海賊団の船長は？",
-    "choice1": "ギン",
-    "choice2": "ドン・クリーク",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "ギンは同じクリーク海賊団の戦闘隊長。船長ではない"
-  },
-  {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "「嘘つきノーランド」の話は本当だった？",
-    "choice1": "本当だった",
-    "choice2": "嘘だった",
-    "answer": "choice1",
+    "choice1": "嘘だった",
+    "choice2": "本当だった",
+    "answer": "choice2",
     "time_limit": 10,
     "explain": "黄金郷は空島にあった。誰も信じず処刑されてしまった"
   },
   {
-    "genre": "ONE PIECE",
-    "difficulty": "専門",
-    "text": "ルフィの声を担当しているのは？",
-    "choice1": "田中真弓",
-    "choice2": "野沢雅子",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "クリリンやパズーも演じるベテラン。野沢雅子は悟空役"
-  },
-  {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "ガープが大将にならないのはなぜ？",
     "choice1": "天竜人の下につきたくないから",
@@ -780,7 +590,7 @@
     "explain": "大将になると天竜人の直属になる。それを嫌って昇進を断り続けた"
   },
   {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "ルフィ・エース・サボは血のつながった兄弟？",
     "choice1": "血はつながっていない",
@@ -790,17 +600,7 @@
     "explain": "盃を交わした義兄弟。血縁はないが本物の兄弟として育った"
   },
   {
-    "genre": "ONE PIECE",
-    "difficulty": "専門",
-    "text": "今、魚人島を縄張りにしている海賊は？",
-    "choice1": "ビッグマム海賊団",
-    "choice2": "麦わらの一味",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "ルフィが守ると宣言した。魚人島編まではビッグマムの縄張り"
-  },
-  {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "「まったく！いい人生だった！」は誰のセリフ？",
     "choice1": "Dr.クレハ",
@@ -810,7 +610,7 @@
     "explain": "チョッパーの恩人。Dr.クレハはチョッパーに医術を教えた師匠"
   },
   {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "ロビンが生まれたのはどこ？",
     "choice1": "オハラ",
@@ -820,7 +620,7 @@
     "explain": "西の海にある島。全知の樹で歴史を研究する学者たちの島だった"
   },
   {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "一般",
     "text": "ゴールド・ロジャーが処刑されたのは？",
     "choice1": "マリンフォード",
@@ -830,8 +630,8 @@
     "explain": "生まれ故郷ローグタウン。マリンフォードで処刑されたのはエース"
   },
   {
-    "genre": "ONE PIECE",
-    "difficulty": "一般",
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
     "text": "ルフィの麦わら帽子に傷をつけたのは？",
     "choice1": "黒ひげ",
     "choice2": "道化のバギー",
@@ -840,17 +640,7 @@
     "explain": "バギーにナイフで切られ、ナミが縫って直した"
   },
   {
-    "genre": "ONE PIECE",
-    "difficulty": "専門",
-    "text": "ドフラミンゴとコラソンは実の兄弟？",
-    "choice1": "実の兄弟",
-    "choice2": "実の兄弟じゃない",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "コラソンの本名はドンキホーテ・ロシナンテ。ドフラミンゴの実の弟"
-  },
-  {
-    "genre": "ONE PIECE",
+    "genre": "アニメ・マンガ",
     "difficulty": "専門",
     "text": "ベルメールさんのみかん畑を荒らしたのは？",
     "choice1": "アーロン一味",
@@ -860,8 +650,8 @@
     "explain": "金を探す名目で掘り返した。アーロンと通じていたネズミ大佐"
   },
   {
-    "genre": "ONE PIECE",
-    "difficulty": "専門",
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
     "text": "麦わらの一味とビビ・カルーの仲間の証は？",
     "choice1": "左腕に✕印",
     "choice2": "右腕に〇印",
@@ -870,8 +660,498 @@
     "explain": "アラバスタで味方の目印にした印。別れの時は全員が左腕を上げた"
   },
   {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "ドラえもんの体重は？",
+    "choice1": "69.3kg",
+    "choice2": "129.3kg",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "身長129.3cm、体重129.3kg。数字がそろっている"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "ルフィがギア2を初めて使った相手は？",
+    "choice1": "ロブ・ルッチ",
+    "choice2": "ブルーノ",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "エニエスロビーのCP9ブルーノ戦。ルッチ戦ではギア3も使う"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "『鬼滅の刃』の柱は何人？",
+    "choice1": "9人",
+    "choice2": "12人",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "炎・水・岩・風・蛇・恋・霞・音・蟲の9人。12は十二鬼月の数"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "「コナン」の名前の由来は？",
+    "choice1": "江戸川乱歩",
+    "choice2": "コナン・ドイル",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "江戸川乱歩は名字の由来。名前はホームズの作者から"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "ゾロの刀「和道一文字」の元の持ち主は？",
+    "choice1": "くいな",
+    "choice2": "こうしろう",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "亡くなったくいなの形見。父のこうしろうから託された"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "悟空のサイヤ人としての名前は？",
+    "choice1": "バーダック",
+    "choice2": "カカロット",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "バーダックは父親の名前。ベジータはカカロットと呼ぶ"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "ピカチュウの図鑑番号は？",
+    "choice1": "25番",
+    "choice2": "1番",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "1番はフシギダネ。25番は初代からずっと変わらない"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "桜木花道の背番号は？",
+    "choice1": "10番",
+    "choice2": "4番",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "4番は主将の赤木。花道は湘北で10番を背負う"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "『推しの子』アイの最後の言葉は？",
+    "choice1": "大好き",
+    "choice2": "愛してる",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "名前のアイは\"愛\"。最後にやっと愛してると言えた"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "ドキンちゃんが好きなのは？",
+    "choice1": "カレーパンマン",
+    "choice2": "しょくぱんまん",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "バイキンマンの相棒だが、しょくぱんまんに片思い"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "フェルンを育てたのは？",
+    "choice1": "ハイター",
+    "choice2": "アイゼン",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "僧侶ハイターが孤児の彼女を引き取り、フリーレンに託した"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "五条悟を封印した呪具は？",
+    "choice1": "帳",
+    "choice2": "獄門疆",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "帳は外と中を仕切る結界。封印したのは獄門疆"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "アーニャが通う学校は？",
+    "choice1": "イーデン校",
+    "choice2": "ウォルブルク校",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "名門イーデン校。ロイドの任務のために入学した"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "[クレヨンしんちゃん」で野原家が住んでいる市は？",
+    "choice1": "春日部市",
+    "choice2": "越谷市",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "埼玉県春日部市。市の観光大使にもなっている"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "組織がコナンに飲ませた薬は？",
+    "choice1": "APTX4869",
+    "choice2": "OITX4649",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "1412は怪盗キッドのコード。4869は「シャーロック」の語呂"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "かめはめ波を編み出したのは？",
+    "choice1": "亀仙人",
+    "choice2": "悟空",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "50年かけて考案した技。悟空は一度見ただけで覚えた"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "アイが所属していたグループは？",
+    "choice1": "ニューB小町",
+    "choice2": "B小町",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "ニューB小町はルビーたちが復活させたほう"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "調査兵団の紋章は？",
+    "choice1": "自由の翼",
+    "choice2": "薔薇",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "薔薇は駐屯兵団、一角獣は憲兵団の紋章"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "超大型巨人の身長は？",
+    "choice1": "15m",
+    "choice2": "60m",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "壁の高さ50mを超える。普通の巨人は3〜15m"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "一番外側にある壁は？",
+    "choice1": "ウォール・マリア",
+    "choice2": "ウォール・シーナ",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "外からマリア・ローゼ・シーナ。1話で破られるのがマリア"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "リヴァイの意外な一面は？",
+    "choice1": "潔癖症",
+    "choice2": "高所恐怖症",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "掃除にうるさい。立体機動を使うので高所は平気"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "「進撃の巨人」の巨人の正体は？",
+    "choice1": "人間",
+    "choice2": "人工の兵器",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "ユミルの民が巨人に変えられた姿"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "エレンが未来を見たのは誰の記憶？",
+    "choice1": "始祖のユミル",
+    "choice2": "父グリシャ",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "ヒストリアに触れた時、父の記憶の中で未来を見た"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "小柄な日向の武器は？",
+    "choice1": "機動力",
+    "choice2": "技術力",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "跳躍力とスピードが武器。技術は後から身につける"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "日向がバレーを始めたきっかけの選手は？",
+    "choice1": "大きな巨人",
+    "choice2": "小さな巨人",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "テレビで見た烏野の小柄なエース。日向の憧れ"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "日向と影山のコンビ技は？",
+    "choice1": "変態速攻",
+    "choice2": "変人速攻",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "二人は「変人コンビ」と呼ばれている"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "全国予選の決勝で烏野が戦ったのは？",
+    "choice1": "青葉城西",
+    "choice2": "白鳥沢",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "青葉城西は準決勝の相手。決勝は白鳥沢"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "「ゴミ捨て場の決戦」で烏野と戦ったのは？",
+    "choice1": "音駒",
+    "choice2": "稲荷崎",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "烏（からす）と猫の因縁の対決"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "宮兄弟でセッターなのは？",
+    "choice1": "あつむ",
+    "choice2": "おさむ",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "おさむはウィングスパイカー。双子でポジションが違う"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "デンジが変身すると頭から出るのは？",
+    "choice1": "チェンソー",
+    "choice2": "剣",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "胸のヒモを引くとチェンソーマンに変身する"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "レゼが変身するのは何の魔人？",
+    "choice1": "爆弾",
+    "choice2": "銃",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "首のピンを抜いて爆弾の魔人になる"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "レゼとデンジが出会った場所は？",
+    "choice1": "学校",
+    "choice2": "電話ボックス",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "雨宿りの電話ボックス。学校は後で二人が忍び込む場所"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "デンジのささやかな夢は？",
+    "choice1": "大金持ちになる",
+    "choice2": "普通の生活",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "借金生活で、まともな暮らしを知らなかった"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "サツキとメイが出会った大きな生き物は？",
+    "choice1": "トトロ",
+    "choice2": "ポニョ",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "森の主。タイトルが『となりのトトロ』"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "ポニョが好きになった男の子は？",
+    "choice1": "そうすけ",
+    "choice2": "こうすけ",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "「ポニョ、そうすけ、好きっ！」のセリフが有名"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "ナウシカの相棒テトは何の動物？",
+    "choice1": "キツネリス",
+    "choice2": "モモンガ",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "最初はナウシカの指を噛むが、すぐになつく"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "湯婆婆の双子の姉は？",
+    "choice1": "銭婆",
+    "choice2": "坊",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "坊は湯婆婆の息子。銭婆は沼の底に住んでいる"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "シシ神が夜に変わる姿は？",
+    "choice1": "デイダラボッチ",
+    "choice2": "タタリ神",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "タタリ神は呪いを受けた獣の姿。冒頭のナゴがそれ"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "しんちゃんの未来の花嫁は？",
+    "choice1": "タミコ",
+    "choice2": "アイちゃん",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "映画『オラの花嫁』に登場。アイちゃんは自称婚約者"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "ロイドのコードネームは？",
+    "choice1": "黄昏",
+    "choice2": "夜",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "西国の凄腕スパイ。ヨルの名前とかけたハズレ"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "論外なのはどっち？",
+    "choice1": "禪院直哉",
+    "choice2": "禪院甚爾",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "16巻の作者コメント。ファンからはドブカスとも呼ばれる"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "サザエさんが飼っている猫は？",
+    "choice1": "トラ",
+    "choice2": "タマ",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "磯野家の飼い猫。首輪に鈴をつけている"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "磯野家の名前の共通点は？",
+    "choice1": "海のもの",
+    "choice2": "山のもの",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "波平・フネ・サザエ・カツオ・ワカメ。全部海に関係する"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "カツオの兄弟は？",
+    "choice1": "タラちゃん",
+    "choice2": "サザエ",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "タラちゃんはサザエの子なのでカツオの甥"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "BOSS",
+    "text": "波平の兄の名前は？",
+    "choice1": "海平",
+    "choice2": "山平",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "磯野海平。波平よりさらに髪が少ない"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "フリーレンの職業は？",
+    "choice1": "魔法使い",
+    "choice2": "戦士",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "千年以上生きるエルフの魔法使い"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "コナンの正体は？",
+    "choice1": "小学生",
+    "choice2": "高校生",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "高校生探偵・工藤新一が薬で体を縮められた姿"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "願いを叶えるために集めるものは？",
+    "choice1": "ドラゴンボール",
+    "choice2": "クリスタル",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "7つ集めると神龍が願いを叶えてくれる"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "やさしい",
+    "text": "アイの職業は？",
+    "choice1": "アイドル",
+    "choice2": "女優",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "B小町のセンター。双子の母親"
+  },
+  {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "重複",
     "choice1": "ちょうふく",
     "choice2": "じゅうふく",
@@ -880,7 +1160,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "依存心",
     "choice1": "いぞんしん",
     "choice2": "いそんしん",
@@ -907,7 +1187,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "他人事",
     "choice1": "ひとごと",
     "choice2": "たにんごと",
@@ -1005,273 +1285,543 @@
     "time_limit": 10
   },
   {
-    "genre": "漢字",
-    "difficulty": "子供向け",
-    "text": "相殺",
-    "choice1": "そうさつ",
-    "choice2": "そうさい",
+    "genre": "歴史",
+    "difficulty": "やさしい",
+    "text": "新しい一万円札にえがかれている人は？",
+    "choice1": "福沢諭吉",
+    "choice2": "渋沢栄一",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "旧札もまだ使えるので「新しい」が決め手"
   },
   {
-    "genre": "漢字",
-    "difficulty": "子供向け",
-    "text": "遵守",
-    "choice1": "じゅんしゅ",
-    "choice2": "そんしゅ",
-    "answer": "choice1",
-    "time_limit": 10
-  },
-  {
-    "genre": "漢字",
-    "difficulty": "子供向け",
-    "text": "間髪をいれず",
-    "choice1": "かんはつをいれず",
-    "choice2": "かんぱつをいれず",
-    "answer": "choice1",
-    "time_limit": 10
-  },
-  {
-    "genre": "漢字",
-    "difficulty": "子供向け",
-    "text": "漸く",
-    "choice1": "しばらく",
-    "choice2": "ようやく",
+    "genre": "歴史",
+    "difficulty": "やさしい",
+    "text": "「鳴かぬなら殺してしまえホトトギス」は誰？",
+    "choice1": "徳川家康",
+    "choice2": "織田信長",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "句は後世の作。家康は「鳴くまで待とう」"
   },
   {
-    "genre": "漢字",
-    "difficulty": "子供向け",
-    "text": "脆弱",
-    "choice1": "ぜいじゃく",
-    "choice2": "きじゃく",
+    "genre": "歴史",
+    "difficulty": "やさしい",
+    "text": "伊達政宗の兜についている飾りの形は？",
+    "choice1": "三日月",
+    "choice2": "太陽",
     "answer": "choice1",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "弦月型の前立て。独眼竜のトレードマーク"
   },
   {
-    "genre": "漢字",
-    "difficulty": "子供向け",
-    "text": "破綻",
-    "choice1": "はたん",
-    "choice2": "はじょう",
+    "genre": "歴史",
+    "difficulty": "やさしい",
+    "text": "西郷隆盛の銅像が連れている動物は？",
+    "choice1": "犬",
+    "choice2": "馬",
     "answer": "choice1",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "上野公園の銅像。愛犬ツンを連れている"
   },
   {
-    "genre": "漢字",
-    "difficulty": "子供向け",
-    "text": "各々",
-    "choice1": "めいめい",
-    "choice2": "おのおの",
+    "genre": "歴史",
+    "difficulty": "やさしい",
+    "text": "新選組が着ていた羽織の模様は？",
+    "choice1": "水玉",
+    "choice2": "ギザギザ",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "浅葱色のだんだら模様。山形のギザギザ"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
+    "difficulty": "やさしい",
+    "text": "秀吉が作らせた持ち運べる茶室の材料は？",
+    "choice1": "金",
+    "choice2": "木",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "黄金の茶室。組み立て式で運べた"
+  },
+  {
+    "genre": "歴史",
+    "difficulty": "やさしい",
+    "text": "侍が頭に結っていた髪型は？",
+    "choice1": "ポニーテール",
+    "choice2": "ちょんまげ",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "兜をかぶると蒸れるので頭頂を剃ったとされる"
+  },
+  {
+    "genre": "歴史",
+    "difficulty": "やさしい",
+    "text": "忍者が投げる武器は？",
+    "choice1": "手裏剣",
+    "choice2": "ブーメラン",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "投げたあと戻ってはこない"
+  },
+  {
+    "genre": "歴史",
     "difficulty": "一般",
-    "text": "割愛",
-    "choice1": "かつあい",
-    "choice2": "わりあい",
-    "answer": "choice1",
-    "time_limit": 10
+    "text": "信長が手紙の中で秀吉を呼んだあだ名は？",
+    "choice1": "猿",
+    "choice2": "ハゲネズミ",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "ねね宛ての書状に「はげねずみ」とある"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "一般",
-    "text": "市井",
-    "choice1": "しじょう",
-    "choice2": "しせい",
-    "answer": "choice2",
-    "time_limit": 10
+    "text": "日本を「ジパング」と西洋に紹介したのは？",
+    "choice1": "マルコ・ポーロ",
+    "choice2": "ザビエル",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "東方見聞録。本人は日本に来ていない"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "一般",
-    "text": "示唆",
-    "choice1": "しさ",
-    "choice2": "しきょう",
-    "answer": "choice1",
-    "time_limit": 10
+    "text": "伊達政宗が片目を失った原因は？",
+    "choice1": "戦でのケガ",
+    "choice2": "病気",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "幼いころの疱瘡（天然痘）によるもの"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "一般",
-    "text": "凡例",
-    "choice1": "ぼんれい",
-    "choice2": "はんれい",
-    "answer": "choice2",
-    "time_limit": 10
+    "text": "徳川家の家紋にえがかれている植物は？",
+    "choice1": "葵",
+    "choice2": "菊",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "三つ葉葵。印籠でおなじみ。菊は皇室の紋"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "一般",
-    "text": "言質",
-    "choice1": "げんしち",
-    "choice2": "げんち",
+    "text": "坂本龍馬が愛用した当時めずらしい武器は？",
+    "choice1": "弓",
+    "choice2": "ピストル",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "寺田屋で実際に撃って難を逃れている"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "一般",
-    "text": "頒布",
-    "choice1": "はんぷ",
-    "choice2": "りょうふ",
+    "text": "本能寺の変のあと信長の遺体は？",
+    "choice1": "見つからなかった",
+    "choice2": "丁重に葬られた",
     "answer": "choice1",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "今も発見されていない"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "一般",
-    "text": "早急",
-    "choice1": "そうきゅう",
-    "choice2": "さっきゅう",
+    "text": "ペリーが日本への贈り物に持ってきたのは？",
+    "choice1": "蒸気機関車の模型",
+    "choice2": "大砲",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "実際に走らせて見せた。電信機も贈っている"
+  },
+  {
+    "genre": "歴史",
+    "difficulty": "一般",
+    "text": "徳川吉宗が庶民のために植えさせた木は？",
+    "choice1": "松",
+    "choice2": "桜",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "花見の習慣が広まるきっかけと言われる"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
+    "difficulty": "一般",
+    "text": "秀吉が信長に気に入られたと言われる行動は？",
+    "choice1": "草履を温めた",
+    "choice2": "馬を助けた",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "江戸時代の読み物が出どころ。史実かは不明"
+  },
+  {
+    "genre": "歴史",
     "difficulty": "専門",
-    "text": "出納",
-    "choice1": "しゅつのう",
-    "choice2": "すいのう",
+    "text": "信長が家臣にしたアフリカ出身の人物は？",
+    "choice1": "与一",
+    "choice2": "弥助",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "信長公記に記述がある"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "専門",
-    "text": "拘泥",
-    "choice1": "こうでい",
-    "choice2": "こうどろ",
-    "answer": "choice1",
-    "time_limit": 10
-  },
-  {
-    "genre": "漢字",
-    "difficulty": "専門",
-    "text": "軋轢",
-    "choice1": "さつれき",
-    "choice2": "あつれき",
+    "text": "秀吉の刀狩で集めた刀は何に使うとされた？",
+    "choice1": "鉄砲の材料",
+    "choice2": "大仏の釘",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "刀狩令の条文にそう書かれている"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "専門",
-    "text": "反故",
-    "choice1": "ほご",
-    "choice2": "はんこ",
+    "text": "風林火山の「風」が表しているのは？",
+    "choice1": "速いこと",
+    "choice2": "静かなこと",
     "answer": "choice1",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "疾きこと風の如く。静かなのは林のほう"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "専門",
-    "text": "間諜",
-    "choice1": "かんぼうえい",
-    "choice2": "かんちょう",
+    "text": "徳川家康が自分で作っていたものは？",
+    "choice1": "刀",
+    "choice2": "薬",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "薬研で調合して自分で飲んでいた"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "専門",
-    "text": "希求",
-    "choice1": "ききゅう",
-    "choice2": "きこう",
+    "text": "上杉謙信が旗に掲げていた1文字は？",
+    "choice1": "毘",
+    "choice2": "竜",
     "answer": "choice1",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "毘沙門天の毘。自らを毘沙門天の化身とした"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "専門",
-    "text": "逝去",
-    "choice1": "せいきょ",
-    "choice2": "せいきょう",
-    "answer": "choice1",
-    "time_limit": 10
+    "text": "日本に旧石器時代があると最初に見つけたのは？",
+    "choice1": "大学の先生",
+    "choice2": "行商をしていた人",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "相沢忠洋。独学で発掘し学界の常識を覆した"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "専門",
-    "text": "杜撰",
-    "choice1": "ずさん",
-    "choice2": "とせん",
+    "text": "負けて逃げた家康が味噌だと言い張ったと伝わるのは？",
+    "choice1": "うんち",
+    "choice2": "どろ",
     "answer": "choice1",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "江戸後期の本が出どころ。研究では作り話とされる"
   },
   {
-    "genre": "漢字",
-    "difficulty": "BOSS",
-    "text": "兀々",
-    "choice1": "こつこつ",
-    "choice2": "ぐつぐつ",
+    "genre": "歴史",
+    "difficulty": "専門",
+    "text": "江戸時代、長崎から江戸まで歩いて運ばれた動物は？",
+    "choice1": "ゾウ",
+    "choice2": "キリン",
     "answer": "choice1",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "ベトナムから来た象。京都では天皇の前にも出た"
   },
   {
-    "genre": "漢字",
-    "difficulty": "BOSS",
-    "text": "宿痾",
-    "choice1": "しゅくあく",
-    "choice2": "しゅくあ",
+    "genre": "歴史",
+    "difficulty": "専門",
+    "text": "新選組の土方歳三が若いころ売っていたものは？",
+    "choice1": "薬",
+    "choice2": "刀",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "実家の家伝薬「石田散薬」を売り歩いていた"
+  },
+  {
+    "genre": "歴史",
+    "difficulty": "専門",
+    "text": "伊能忠敬が日本中を歩いて地図を作り始めたのは？",
+    "choice1": "25歳",
+    "choice2": "55歳",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "隠居してから天文学を学び直し、17年歩いた"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "BOSS",
-    "text": "知悉",
-    "choice1": "ちしつ",
-    "choice2": "ちし",
-    "answer": "choice1",
-    "time_limit": 10
-  },
-  {
-    "genre": "漢字",
-    "difficulty": "BOSS",
-    "text": "嚆矢",
-    "choice1": "こうし",
-    "choice2": "きょうし",
-    "answer": "choice1",
-    "time_limit": 10
-  },
-  {
-    "genre": "漢字",
-    "difficulty": "BOSS",
-    "text": "舌禍",
-    "choice1": "ぜつか",
-    "choice2": "ぜっか",
+    "text": "秀吉の右手の指は何本だったと記録される？",
+    "choice1": "5本",
+    "choice2": "6本",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "国祖遺言とフロイス日本史。親指が1本多い"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "BOSS",
-    "text": "横柄",
-    "choice1": "よこがら",
-    "choice2": "おうへい",
-    "answer": "choice2",
-    "time_limit": 10
-  },
-  {
-    "genre": "漢字",
-    "difficulty": "BOSS",
-    "text": "貪婪",
-    "choice1": "どんらん",
-    "choice2": "たんらん",
+    "text": "信長が安土城に1500人集めて開いた大会は？",
+    "choice1": "相撲",
+    "choice2": "競馬",
     "answer": "choice1",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "強かった14人をその場で家臣に取り立てた"
   },
   {
-    "genre": "漢字",
+    "genre": "歴史",
     "difficulty": "BOSS",
-    "text": "忖度",
-    "choice1": "すんたく",
-    "choice2": "そんたく",
+    "text": "新選組・沖田総司が亡くなった原因は？",
+    "choice1": "斬られた",
+    "choice2": "病気",
     "answer": "choice2",
-    "time_limit": 10
+    "time_limit": 10,
+    "explain": "結核。最強の剣士が刀では死ななかった"
+  },
+  {
+    "genre": "歴史",
+    "difficulty": "BOSS",
+    "text": "宮本武蔵が巌流島で使ったとされる武器は？",
+    "choice1": "刀",
+    "choice2": "木刀",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "舟の櫂を削って作ったと伝わる"
+  },
+  {
+    "genre": "歴史",
+    "difficulty": "BOSS",
+    "text": "徳川家康が健康のため好んで食べたのは？",
+    "choice1": "麦飯",
+    "choice2": "白米",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "天下人になっても白米を避けた"
+  },
+  {
+    "genre": "歴史",
+    "difficulty": "BOSS",
+    "text": "徳川慶喜が夜を徹してのめり込んだ趣味は？",
+    "choice1": "写真",
+    "choice2": "野球",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "弟の影響で始めた。静岡の風景を多数撮影"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "ねこの なきごえは？",
+    "choice1": "わんわん",
+    "choice2": "にゃー",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "わんわんは いぬ"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "そらを とべるのは どっち？",
+    "choice1": "ペンギン",
+    "choice2": "すずめ",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "ペンギンは およぐのが とくい"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "たこの あしは なんぼん？",
+    "choice1": "8ほん",
+    "choice2": "6ぽん",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "6ぽんは こんちゅうの あし"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "ありの あしは なんぼん？",
+    "choice1": "4ほん",
+    "choice2": "6ぽん",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "こんちゅうは みんな 6ぽん"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "パンダが よく たべるのは？",
+    "choice1": "ささ",
+    "choice2": "にんじん",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "いちにち じゅう ささを たべている"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "はちみつを つくるのは？",
+    "choice1": "あり",
+    "choice2": "はち",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "はなの みつを あつめて つくる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "うみで いちばん おおきい どうぶつは？",
+    "choice1": "くじら",
+    "choice2": "さめ",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "シロナガスクジラは 30メートル"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "いちばん はやく はしる どうぶつは？",
+    "choice1": "うま",
+    "choice2": "チーター",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "じどうしゃ くらい はやい"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "しろくまが すんでいるのは？",
+    "choice1": "さむい ところ",
+    "choice2": "あつい ところ",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "こおりの うえで くらしている"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "かたつむりが せおっているのは？",
+    "choice1": "はね",
+    "choice2": "から",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "からの なかに からだを しまえる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "たまごから うまれるのは？",
+    "choice1": "にわとり",
+    "choice2": "ねこ",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "ねこは おかあさんの おなかから うまれる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "さかなは なにで いきを する？",
+    "choice1": "えら",
+    "choice2": "はな",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "みずの なかの くうきを とりこむ"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "だんごむしは さわると どうなる？",
+    "choice1": "とぶ",
+    "choice2": "まるくなる",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "まるまって みを まもる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "さくらが さく きせつは？",
+    "choice1": "はる",
+    "choice2": "あき",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "あきは こうようの きせつ"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "ゆきが ふる きせつは？",
+    "choice1": "なつ",
+    "choice2": "ふゆ",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "さむい ときに ふる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "たいようが しずむのは？",
+    "choice1": "にし",
+    "choice2": "ひがし",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "のぼるのは ひがし"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "こおりが とけると なにに なる？",
+    "choice1": "ゆげ",
+    "choice2": "みず",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "ひやすと また こおりに なる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "にじの いろは いくつ？",
+    "choice1": "7つ",
+    "choice2": "3つ",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "にほんでは 7しょくと いわれる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "かみなりは ひかりと おと どっちが さき？",
+    "choice1": "おと",
+    "choice2": "ひかり",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "ひかりの ほうが はやい"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "くるまの タイヤは いくつ？",
+    "choice1": "4つ",
+    "choice2": "2つ",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "2つは じてんしゃや バイク"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "ヨーグルトは なにから できる？",
+    "choice1": "ぎゅうにゅう",
+    "choice2": "たまご",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "ぎゅうにゅうを はっこう させる"
   }
 ]
