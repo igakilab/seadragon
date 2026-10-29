@@ -1,6 +1,7 @@
 """ui.py"""
 import os
 import math
+import random
 import pygame
 
 WIDTH, HEIGHT = 1280, 720
@@ -14,6 +15,7 @@ ZOOM_RUSH  = 0.34
 CRASH_AT   = 0.30     # 衝突する瞬間（0.0〜1.0 の進行度）
 CRASH_ZOOM = 0.34     # 突進でどこまで寄るか
 SHAKE_AMP  = 26       # 衝突時の画面の揺れ幅（px）
+BOSS_DOWN_BURST = 1.35 #ボス撃破演出
 CRASH_FADE = 0.92     # 行き止まりが出きるタイミング（CRASH_AT に対する割合）
 SINK_PAN   = 0.95     # どれだけ視点が下がるか（0.0〜1.0）
 SINK_LEVEL = 0.66     # 最終的な水位（画面高さに対する割合）
@@ -332,7 +334,7 @@ def _hud(state):
         _text(f"{d} / {md} 問目", 30, (255, 255, 255), (110, 180), bold=True)
     if state.get("scene") == "question":
         _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
-              32, (150, 215, 255), (WIDTH // 2, VOTE_Y), bold=True)
+              32, (255, 255, 255), (WIDTH // 2, VOTE_Y), bold=True)
 
 
 def _draw_camera(frame, rect):
@@ -399,14 +401,8 @@ def _result_clear(state, p):
           2.4 + (1.0 - 2.4) * _ease_out_back(_seg(p, 0.0, 0.40)))
 
     a = _seg(p, 0.38, 0.72)
-    if a > 0:
-        dy = int(45 * (1 - _ease_out(a)))                 # 下からスライドイン
-        _blit(_text_surf(f"{state.get('reached', 0)} / "
-                         f"{state.get('question_count', 0)} 問正解", 48, (245, 245, 245)),
-              (WIDTH // 2, 345 + dy), alpha=255 * a)
-
     if p >= 0.98:
-        _blit(_text_surf("Enter でタイトルへ", 34, (205, 205, 205)), (WIDTH // 2, 585))
+        _blit(_text_surf("Enter でタイトルへ", 34, (205, 205, 205)), (WIDTH // 2, 360))
     
     c_alpha = _seg(p, 0.70, 1.00)
     if c_alpha > 0:
@@ -440,14 +436,8 @@ def _result_gameover(state, p):
         _blit(_text_surf(f"正解は「{ct}」", 46, (255, 226, 120), True, ow=3),
               (WIDTH // 2, 300), alpha=255 * c)
 
-    b = _seg(p, 0.74, 0.90)
-    if b > 0:
-        _blit(_text_surf(f"{state.get('reached', 0)} / "
-                         f"{state.get('question_count', 0)} 問正解", 44, (225, 225, 225)),
-              (WIDTH // 2, 390), alpha=255 * b)
-
     if p >= 0.98:
-        _blit(_text_surf("Enter でタイトルへ", 34, (195, 195, 195)), (WIDTH // 2, 600))
+        _blit(_text_surf("Enter でタイトルへ", 34, (195, 195, 195)), (WIDTH // 2, 410))
     
     c_alpha = _seg(p, 0.70, 1.00)
     if c_alpha > 0:
@@ -519,7 +509,17 @@ def _hp_row(center, label, total, left, size, color):
         x += gap
 
 
-def _draw_boss(cx, cy, scale, tint):
+def _silhouette(surf, color, alpha):
+    """絵と同じ形の、べた塗りの影を作る。
+    四角いサーフェス全体を塗ると透明な部分まで色がつくので、形だけ取り出す"""
+    sil = surf.copy()
+    sil.fill((255, 255, 255, 0), special_flags=pygame.BLEND_RGBA_ADD)   # 形はそのまま真っ白に
+    sil.fill(color + (255,), special_flags=pygame.BLEND_RGBA_MULT)      # その白を好きな色にする
+    sil.set_alpha(max(0, min(255, alpha)))
+    return sil
+
+
+def _draw_boss(cx, cy, scale, tint, angle=0.0, alpha=255, white=0.0):
     img = _img(UI_DIR, "boss_char.png")
     if img:
         w, h = img.get_size()
@@ -533,10 +533,57 @@ def _draw_boss(cx, cy, scale, tint):
                             (_r.w * 0.26, _r.h * 0.08, _r.w * 0.48, _r.h * 0.42))
     if tint > 0:
         s = s.copy()
-        ov = pygame.Surface(s.get_size(), pygame.SRCALPHA)
-        ov.fill((255, 40, 40, int(190 * tint)))
-        s.blit(ov, (0, 0))
+        s.blit(_silhouette(s, (255, 40, 40), int(190 * tint)), (0, 0))
+
+    if white > 0:                          # 撃破のとき白く飛ばす
+        s = s.copy()
+        s.blit(_silhouette(s, (255, 255, 255), int(240 * white)), (0, 0))
+    
+    if angle:
+        s = pygame.transform.rotate(s, angle)
+    
+    if alpha < 255:
+        s = s.copy()
+        s.set_alpha(max(0, int(alpha)))
     _screen.blit(s, s.get_rect(center=(cx, cy)))
+
+
+    # 撃破のときに飛び散る破片。
+_r = random.Random(7)
+_SHARDS = [(_r.uniform(-math.pi, math.pi), _r.uniform(260, 760),
+            _r.uniform(9, 26), _r.uniform(0.0, 0.10)) for _ in range(46)]
+
+
+def _shards(cx, cy, t, power=1.0):
+    """中心から破片が飛び散る。t は飛び始めてからの秒数"""
+    if t <= 0:
+        return
+    for ang, spd, size, delay in _SHARDS:
+        u = t - delay
+        if u <= 0:
+            continue
+        x = cx + math.cos(ang) * spd * u * power
+        y = cy + math.sin(ang) * spd * u * power + 520 * u * u 
+        a = max(0.0, 1.0 - u / 1.05)
+        if a <= 0:
+            continue
+        p = pygame.Surface((int(size), int(size)), pygame.SRCALPHA)
+        pygame.draw.rect(p, (255, 236, 170, int(255 * a)), p.get_rect(), border_radius=2)
+        _screen.blit(p, (int(x), int(y)))
+
+
+def _slash(cx, cy, t):
+    """斬撃。白い線が斜めに走って、すぐ消える"""
+    a = max(0.0, 1.0 - t / 0.22)
+    if a <= 0:
+        return
+    for i, (dx, dy, wdt) in enumerate(((-1, -1, 10), (-1, -1, 4), (-1, 1, 7))):
+        L = int(BOSS_H * (0.75 + 0.1 * i) * min(1.0, t / 0.06 + 0.35))
+        ox = 30 * (i - 1)
+        pygame.draw.line(_screen, (255, 255, 255),
+                         (cx + ox - dx * L // 2, cy - dy * L // 2),
+                         (cx + ox + dx * L // 2, cy + dy * L // 2),
+                         max(1, int(wdt * a)))
 
 
 def _boss_fight(state, frame):
@@ -544,12 +591,34 @@ def _boss_fight(state, frame):
     scene = state.get("scene")
     fb    = state.get("fb_t", 0.0)
     res   = state.get("judge_result")
-    dmg   = scene == "feedback" and res == "correct"
-    hit   = scene == "feedback" and res != "correct"
+    turn  = state.get("boss_hit", True)
+    dmg   = scene == "feedback" and res == "correct" and turn 
+    hit   = scene == "feedback" and res != "correct" and turn
+    VOTE_Y = 680
+    
+    down  = dmg and state.get("boss_hp", 1) <= 0      # 最後の一撃
 
     flash = back = tint = red = 0.0
     shake = 0
-    if dmg:                                  # 光る → 仰け反る → 赤く点滅
+    angle = 0.0
+    alpha = 255
+    white = 0.0
+
+    if down:                                 # 撃破。斬撃 → 硬直 → 傾いて倒れる → 爆散
+        flash = max(0.0, 1.0 - fb / 0.18)
+        if fb < 0.55:
+            white = 0.9 * abs(math.sin(fb * 26))
+            shake = int(math.sin(fb * 52) * SHAKE_AMP * 0.8)
+        elif fb < BOSS_DOWN_BURST:           # ゆっくり傾いて沈む
+            u = (fb - 0.55) / (BOSS_DOWN_BURST - 0.55)
+            angle = -42 * _ease_in(u)
+            back  = u
+            white = 0.25 + 0.55 * u
+            alpha = int(255 * (1.0 - 0.35 * u))
+        else:                                # 破片になって消える
+            alpha = 0
+            flash = max(flash, max(0.0, 1.0 - (fb - BOSS_DOWN_BURST) / 0.22))
+    elif dmg:                                # 光る → 仰け反る → 赤く点滅
         flash = max(0.0, 1.0 - fb / 0.14)
         back  = max(0.0, 1.0 - max(0.0, fb - 0.05) / 0.45)
         if 0.05 < fb < 0.75:
@@ -558,7 +627,9 @@ def _boss_fight(state, frame):
         red   = max(0.0, 1.0 - fb / 0.6) * abs(math.sin(fb * 22))
         shake = int(math.sin(fb * 40) * SHAKE_AMP * max(0.0, 1.0 - fb / 0.5))
 
-    _draw_boss(BOSS_C[0] + shake, BOSS_C[1] + int(back * 55), 1.0 - 0.05 * back, tint)
+    if alpha > 0:
+        _draw_boss(BOSS_C[0] + shake, BOSS_C[1] + int(back * 55),
+                   1.0 - 0.05 * back, tint, angle, alpha, white)
 
     _sign(state.get("text", ""))
     hl_l = hl_r = None
@@ -581,15 +652,62 @@ def _boss_fight(state, frame):
     if scene == "question":
         _timer(state.get("time_left", 0), BOSS_TIMER_C)
         _draw_camera(frame, CAM_RECT)
+        _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
+              32, (255, 255, 255), (WIDTH // 2, VOTE_Y), bold=True)
+
+    if dmg:                                  # 当たった瞬間の斬撃と、飛び散る破片
+        _slash(BOSS_C[0], BOSS_C[1], fb)
+        _shards(BOSS_C[0], BOSS_C[1] - 30, fb - 0.04, 0.45)
+
+    if down and fb >= BOSS_DOWN_BURST:
+        _shards(BOSS_C[0], BOSS_C[1], fb - BOSS_DOWN_BURST, 1.0)
 
     if flash > 0:
         fl = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
         fl.fill((255, 255, 255, int(220 * flash)))
         _screen.blit(fl, (0, 0))
+    
+    if down and fb >= BOSS_DOWN_BURST + 0.12:
+        a = min(1.0, (fb - BOSS_DOWN_BURST - 0.12) / 0.18)
+        sc = 1.0 + 0.6 * (1.0 - _ease_out_back(a))
+        _blit(_text_surf("げきは！", int(92 * sc), (255, 235, 150), bold=True, ow=4),
+              (WIDTH // 2, BOSS_C[1] - 20), alpha=255 * a)
     if red > 0:
         fl = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
         fl.fill((255, 30, 30, int(130 * red)))
         _screen.blit(fl, (0, 0))
+
+
+def _people(state):
+    n = max(1, int(state.get("max_people", 6)))
+
+    ov = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+    ov.fill((0, 0, 0, 150))
+    _screen.blit(ov, (0, 0))
+
+    _text("なんにんで あそびますか？", 58, (255, 255, 255),
+          (WIDTH // 2, 170), bold=True, ow=3)
+    _text("係の人が数字キーを押してください", 30, (205, 205, 205),
+          (WIDTH // 2, 238))
+
+    bw, gap = 150, 24
+    total = n * bw + (n - 1) * gap
+    x0 = (WIDTH - total) // 2
+    for i in range(n):
+        r = pygame.Rect(x0 + i * (bw + gap), 330, bw, 150)
+        plate = pygame.Surface(r.size, pygame.SRCALPHA)
+        pygame.draw.rect(plate, (0, 0, 0, 170), plate.get_rect(), border_radius=18)
+        pygame.draw.rect(plate, (255, 255, 255, 110), plate.get_rect(),
+                         width=3, border_radius=18)
+        _screen.blit(plate, r.topleft)
+        _text(str(i + 1), 76, (255, 235, 150),
+              (r.centerx, r.centery - 14), bold=True, ow=3)
+        _text("にん", 28, (225, 225, 225), (r.centerx, r.centery + 44), bold=True)
+
+    _text("※ ここで決めた人数で正解を判定します", 30, (160, 215, 255),
+          (WIDTH // 2, 554), bold=True)
+    _text("Esc でジャンル選びにもどる", 28, (205, 205, 205),
+          (WIDTH // 2, HEIGHT - 56))
 
 
 def _check(state, frame):
@@ -612,6 +730,8 @@ def _check(state, frame):
            "right": "つぎは 右 に立ってください",
            "ok":    "準備OK！"}[step]
     _text(msg, 52, (255, 255, 255), (WIDTH // 2, 120), bold=True, ow=3)
+    _text(f"{state.get('people', 1)} にん", 30, (255, 235, 150),
+          (WIDTH - 110, 56), bold=True, ow=2)
 
     if frame is not None:
         _draw_camera(frame, CHECK_CAM)
@@ -631,9 +751,15 @@ def _check(state, frame):
             r.w = max(1, int(CHECK_GAUGE.w * min(hold, 1.0)))
             pygame.draw.rect(_screen, (90, 230, 140), r, border_radius=9)
         pygame.draw.rect(_screen, (255, 255, 255), CHECK_GAUGE, width=2, border_radius=9)
-        if hold <= 0:
-            _text("マーカーがカメラに写っていません", 30, (255, 190, 120),
-                  (WIDTH // 2, 628), bold=True)
+        need = state.get("people", 1)
+        seen = min(state.get("check_seen", 0), need)
+        ok   = seen >= need
+        if not ok:      # ゲージの上。下は操作説明があるので空けておく
+            _text("ぜんいん マーカーを カメラに むけてね", 28, (255, 190, 120),
+                  (WIDTH // 2, 562), bold=True, ow=2)
+        _text(f"{seen} / {need} 人", 34,
+              (120, 255, 170) if ok else (255, 210, 120),
+              (WIDTH // 2, 622), bold=True, ow=2)
     else:
         n = min(3, int(state.get("countdown", 0.0)) + 1)
         _text(str(n), 140, (255, 225, 90), (WIDTH // 2, 620), bold=True, ow=4)
@@ -757,6 +883,12 @@ def draw(state, frame, flip=True):
             _result_clear(state, p)
         else:
             _result_gameover(state, p)
+
+    elif scene == "check":
+        _check(state, frame)
+
+    elif scene == "count":
+        _people(state)
 
     elif scene == "check":
         _check(state, frame)
