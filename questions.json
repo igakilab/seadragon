@@ -2122,5 +2122,545 @@
     "answer": "choice1",
     "time_limit": 15,
     "explain": "ぎゅうにゅうを はっこう させる"
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "河豚",
+    "choice1": "フグ",
+    "choice2": "イルカ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "南瓜",
+    "choice1": "カボチャ",
+    "choice2": "キュウリ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "西瓜",
+    "choice1": "スイカ",
+    "choice2": "メロン",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "雲丹",
+    "choice1": "ウニ",
+    "choice2": "クラゲ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "秋刀魚",
+    "choice1": "サンマ",
+    "choice2": "サバ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "大蒜",
+    "choice1": "ニンニク",
+    "choice2": "ショウガ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "蒲公英",
+    "choice1": "タンポポ",
+    "choice2": "ヒマワリ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "玉蜀黍",
+    "choice1": "トウモロコシ",
+    "choice2": "サツマイモ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "海苔",
+    "choice1": "ノリ",
+    "choice2": "ワカメ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "土竜",
+    "choice1": "モグラ",
+    "choice2": "ミミズ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "蟷螂",
+    "choice1": "カマキリ",
+    "choice2": "バッタ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "木乃伊",
+    "choice1": "ミイラ",
+    "choice2": "ゾンビ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "仙人掌",
+    "choice1": "サボテン",
+    "choice2": "アロエ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "蜻蛉",
+    "choice1": "トンボ",
+    "choice2": "ホタル",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "海豹",
+    "choice1": "アザラシ",
+    "choice2": "アシカ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "石蓴",
+    "choice1": "アオサ",
+    "choice2": "モズク",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "山毛欅",
+    "choice1": "ブナ",
+    "choice2": "ケヤキ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "馴鹿",
+    "choice1": "トナカイ",
+    "choice2": "カモシカ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "鮟鱇",
+    "choice1": "アンコウ",
+    "choice2": "マンボウ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "金曼陀羅",
+    "choice1": "チョウセンアサガオ",
+    "choice2": "ヒガンバナ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "百足",
+    "choice1": "ムカデ",
+    "choice2": "ヤスデ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "鼬",
+    "choice1": "イタチ",
+    "choice2": "テン",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "陸鹿比売海老",
+    "choice1": "オカダンゴムシ",
+    "choice2": "フナムシ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "樹懶",
+    "choice1": "ナマケモノ",
+    "choice2": "コアラ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "翻車魚",
+    "choice1": "マンボウ",
+    "choice2": "エイ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "水母",
+    "choice1": "クラゲ",
+    "choice2": "イソギンチャク",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "獏",
+    "choice1": "バク",
+    "choice2": "サイ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "膃肭臍",
+    "choice1": "オットセイ",
+    "choice2": "セイウチ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "海参",
+    "choice1": "ナマコ",
+    "choice2": "ウミウシ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "寄居虫",
+    "choice1": "ヤドカリ",
+    "choice2": "ミノムシ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "相殺",
+    "choice1": "そうさつ",
+    "choice2": "そうさい",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "遵守",
+    "choice1": "じゅんしゅ",
+    "choice2": "そんしゅ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "間髪をいれず",
+    "choice1": "かんはつをいれず",
+    "choice2": "かんぱつをいれず",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "漸く",
+    "choice1": "しばらく",
+    "choice2": "ようやく",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "脆弱",
+    "choice1": "ぜいじゃく",
+    "choice2": "きじゃく",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "破綻",
+    "choice1": "はたん",
+    "choice2": "はじょう",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "子供向け",
+    "text": "各々",
+    "choice1": "めいめい",
+    "choice2": "おのおの",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "割愛",
+    "choice1": "かつあい",
+    "choice2": "わりあい",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "市井",
+    "choice1": "しじょう",
+    "choice2": "しせい",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "示唆",
+    "choice1": "しさ",
+    "choice2": "しきょう",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "凡例",
+    "choice1": "ぼんれい",
+    "choice2": "はんれい",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "言質",
+    "choice1": "げんしち",
+    "choice2": "げんち",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "頒布",
+    "choice1": "はんぷ",
+    "choice2": "りょうふ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "一般",
+    "text": "早急",
+    "choice1": "そうきゅう",
+    "choice2": "さっきゅう",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "出納",
+    "choice1": "しゅつのう",
+    "choice2": "すいのう",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "拘泥",
+    "choice1": "こうでい",
+    "choice2": "こうどろ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "軋轢",
+    "choice1": "さつれき",
+    "choice2": "あつれき",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "反故",
+    "choice1": "ほご",
+    "choice2": "はんこ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "間諜",
+    "choice1": "かんぼうえい",
+    "choice2": "かんちょう",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "希求",
+    "choice1": "ききゅう",
+    "choice2": "きこう",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "逝去",
+    "choice1": "せいきょ",
+    "choice2": "せいきょう",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "専門",
+    "text": "杜撰",
+    "choice1": "ずさん",
+    "choice2": "とせん",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "兀々",
+    "choice1": "こつこつ",
+    "choice2": "ぐつぐつ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "宿痾",
+    "choice1": "しゅくあく",
+    "choice2": "しゅくあ",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "知悉",
+    "choice1": "ちしつ",
+    "choice2": "ちし",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "嚆矢",
+    "choice1": "こうし",
+    "choice2": "きょうし",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "舌禍",
+    "choice1": "ぜつか",
+    "choice2": "ぜっか",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "横柄",
+    "choice1": "よこがら",
+    "choice2": "おうへい",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "貪婪",
+    "choice1": "どんらん",
+    "choice2": "たんらん",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "漢字",
+    "difficulty": "BOSS",
+    "text": "忖度",
+    "choice1": "すんたく",
+    "choice2": "そんたく",
+    "answer": "choice2",
+    "time_limit": 10
   }
 ]
