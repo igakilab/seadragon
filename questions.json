@@ -2242,7 +2242,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "河豚",
     "choice1": "フグ",
     "choice2": "イルカ",
@@ -2251,7 +2251,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "南瓜",
     "choice1": "カボチャ",
     "choice2": "キュウリ",
@@ -2260,7 +2260,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "西瓜",
     "choice1": "スイカ",
     "choice2": "メロン",
@@ -2269,7 +2269,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "雲丹",
     "choice1": "ウニ",
     "choice2": "クラゲ",
@@ -2278,7 +2278,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "秋刀魚",
     "choice1": "サンマ",
     "choice2": "サバ",
@@ -2287,7 +2287,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "大蒜",
     "choice1": "ニンニク",
     "choice2": "ショウガ",
@@ -2296,7 +2296,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "蒲公英",
     "choice1": "タンポポ",
     "choice2": "ヒマワリ",
@@ -2512,7 +2512,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "相殺",
     "choice1": "そうさつ",
     "choice2": "そうさい",
@@ -2521,7 +2521,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "遵守",
     "choice1": "じゅんしゅ",
     "choice2": "そんしゅ",
@@ -2530,7 +2530,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "間髪をいれず",
     "choice1": "かんはつをいれず",
     "choice2": "かんぱつをいれず",
@@ -2539,7 +2539,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "漸く",
     "choice1": "しばらく",
     "choice2": "ようやく",
@@ -2548,7 +2548,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "脆弱",
     "choice1": "ぜいじゃく",
     "choice2": "きじゃく",
@@ -2557,7 +2557,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "破綻",
     "choice1": "はたん",
     "choice2": "はじょう",
@@ -2566,7 +2566,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "各々",
     "choice1": "めいめい",
     "choice2": "おのおの",
