@@ -10,7 +10,7 @@ PLAYER_HP = 3               # プレイヤーの正解数。3問間違えると�
 
 
 DIFFICULTY_COUNTS = [
-    {"id": "子供向け", "count": 2},
+    {"id": "やさしい", "count": 2},
     {"id": "一般",     "count": 2},
     {"id": "専門",     "count": 3},
     {"id": "BOSS", "count": BOSS_HP + PLAYER_HP - 1}
@@ -19,22 +19,26 @@ NORMAL_COUNT = sum(s["count"] for s in DIFFICULTY_COUNTS if s["id"] != "BOSS")
 
 SUSPENSE_DUR  = 3.0        # 締め切ってから次に進むまでの「溜め」（秒）
 FEEDBACK_OK   = 1.5        # 正解の表示時間（秒）
+FEEDBACK_DOWN = 2.6        # ボス戦で撃破したときの表示時間（秒）
 FEEDBACK_NG   = 2.0        # 不正解の表示時間（今は使われない。不正解は即 result）
 MOVING_DUR    = 1.5        # 場面転換の長さ
 FALL_DUR      = 4.0        # 滝を落ちる演出の長さ
-FALL_RATE     = 0.125      # 正解したとき滝ルートになる確率。1プレイに3回抽選するので
+FALL_RATE     = 0.075      # 正解したとき滝ルートになる確率。1プレイに3回抽選するので
                            # 0.125 でだいたい3プレイに1回になる
 FALL_ONCE     = True       # 1プレイに1回までにする
+MAX_PEOPLE    = 5          #1度にプレイできる人数
+TIE_MARGIN    = 0.20
 RESULT_CLEAR  = 1.5        # CLEAR の登場アニメの長さ
 RESULT_OVER   = 3.2        # GAME OVER の演出の長さ（突進→衝突→沈没→答え合わせ）
 TITLE_ZOOM    = 10.0       # タイトル背景がズームしきるまでの秒数
 
-TIME_LIMIT    = None      # デバッグするときは時間指定、プレイ時はNone 
+TIME_LIMIT    = 7          # デバッグするときは時間指定、プレイ時はNone 
 
 CHECK_HOLD    = 0.8        # 左右それぞれ、この秒数分連続で見えたら合格
+CHECK_DECAY   = 0.12       # 途切れたらこの秒数で減衰する
 CHECK_READY   = 3.0        # チェック完了後のゲーム開始までのカウントダウン(秒)
 
-VOTE_WINDOW   = 1.0        # 時間切れ前の何秒間の投票を集計するか
+VOTE_WINDOW   = 1       # 時間切れ前の何秒間の投票を集計するか
                            # （1フレームだけ見るとカメラの揺らぎで結果が変わる）
  
 CLEAR_BG      = "clear.png"
@@ -42,16 +46,17 @@ DEADEND_BG    = "deadend.png"
 GOAL_LABEL    = "宝の神殿"
  
 GENRES = [
-    {"id": "all",       "label": "1. すべて"}, 
-    {"id": "生き物",    "label": "2. 生き物"}, 
-    {"id": "地理",      "label": "3. 地理"},
-    {"id": "音楽",      "label": "4. 音楽"},
-    {"id": "情報",      "label": "5. 情報"},
-    {"id": "アニメ",    "label": "6. アニメ"},
-    {"id": "ポケモン",  "label": "7. ポケモン"},
-    {"id": "ONE PIECE", "label": "8. ONE PIECE"}, 
-    {"id": "漢字", "label": "9. 漢字"},
-    {"id": "ゲーム", "label": "10. ゲーム"},
+    {"id": "all",                   "label": "1. すべて"}, 
+    {"id": "こども（ひらがな）",      "label": "2. こども（ひらがな）",
+     "only": "こども"},
+    {"id": "いきもの",               "label": "3. いきもの"},
+    {"id": "ゲーム",                 "label": "4. ゲーム"},
+    {"id": "アニメ・マンガ",          "label": "5. アニメ・マンガ"},
+    {"id": "たべもの",               "label": "6. たべもの"},
+    {"id": "音楽",                   "label": "7. 音楽"},
+    {"id": "雑学",                   "label": "8. 雑学"}, 
+    {"id": "漢字",                   "label": "9. 漢字"},
+    {"id": "歴史",                   "label": "0. 歴史"},
 ]
  
 _questions = []
@@ -102,13 +107,11 @@ def _validate():
  
  
 def judge(left, right, total):
-    if total <= 0:
+    if left + right <= 0:
         return "none"
-    if left > total / 2:
-        return "left"
-    if right > total / 2:
-        return "right"
-    return "none"
+    if abs(left - right) / (left + right) < TIE_MARGIN:
+        return "none"
+    return "left" if left > right else "right"
  
  
 def _node():
@@ -139,6 +142,15 @@ def _apply_filter():
     if not genre_pool:
         genre_pool = list(_questions)
 
+        # こども枠。難易度の段階を作らず、やさしい問題だけで最後まで行く
+    only = next((g.get("only") for g in GENRES if g["id"] == genre), None)
+    if only:
+        pool = [q for q in genre_pool if q.get("difficulty") == only] or genre_pool
+        need = sum(s["count"] for s in DIFFICULTY_COUNTS)
+        _filtered = (random.sample(pool, need) if len(pool) >= need
+                     else [random.choice(pool) for _ in range(need)])
+        return
+
     # 2. 難易度ごとに指定数をランダム抽出
     for step in DIFFICULTY_COUNTS:
         diff_id = step["id"]
@@ -167,11 +179,11 @@ def _reset():
     _state.clear()
     _state.update(scene="title", node=None, depth=0, path=[], next_node=None,
                   timer=0.0, time_left=0.0, total_time=0.0,
-                  reached=0, is_clear=False,
+                  reached=0, asked=0, is_clear=False,
                   judge_result=None, answer_side=None, locked_total=1,
                   final_left=0, final_right=0,
                   chosen_side="none", chosen_text="", at_goal=False,
-                  fell=False, genre=None,
+                  fell=False, genre=None, people=1,boss_turn=False,
                   check_step="left", check_hold=0.0,
                   boss_hp=BOSS_HP, player_hp=PLAYER_HP,
                   pending_se=None, se_timer=0.0)
@@ -183,11 +195,11 @@ def _start_game(votes):
     _apply_filter()
     _state.update(scene="question", node=_start, depth=0,
                   path=[_nodes[_start].get("label", _start)],
-                  timer=0.0, total_time=0.0, reached=0, is_clear=False,
+                  timer=0.0, total_time=0.0, reached=0, asked=0, is_clear=False,
                   judge_result=None, answer_side=None, at_goal=False,
                   chosen_side="none", chosen_text="", fell=False,
                   boss_hp=BOSS_HP, player_hp=PLAYER_HP,
-                  locked_total=max(votes.get("total", 0), 1))
+                  locked_total=max(_state.get("people", 1), 1))
     _state["time_left"] = _time_limit()
     _clear_votes()
     _state["pending_se"] = "shutsudai.mp3"
@@ -237,6 +249,8 @@ def _arrive():
     else:
         s["node"] = s["next_node"]
         _push_path(_node().get("label", s["node"]))
+
+    s["boss_turn"] = False
     if s["judge_result"] == "correct":
         ui.play_se("seikai.mp3")
     s.update(scene="feedback", timer=0.0)
@@ -293,8 +307,23 @@ def update(votes, keys, dt):
             s.update(scene="title", timer=0.0)
         else:
             for k in keys:
-                if k.isdigit() and 1 <= int(k) <= len(GENRES):
-                    s["genre"] = GENRES[int(k) - 1]["id"]
+                if not k.isdigit():
+                    continue
+                i = 10 if k == "0" else int(k)      # 0 は10番目
+                if 1 <= i <= len(GENRES):
+                    s["genre"] = GENRES[i - 1]["id"]
+                    ui.play_se("cleck.mp3")
+                    s.update(scene="count", timer=0.0)
+                    break
+
+    elif scene == "count":
+        s["timer"] += dt
+        if "ESC" in keys:
+            s.update(scene="select_genre", timer=0.0)
+        else:
+            for k in keys:
+                if k.isdigit() and 1 <= int(k) <= MAX_PEOPLE:
+                    s["people"] = int(k)
                     ui.play_se("cleck.mp3")
                     s.update(scene="check", timer=0.0,
                              check_step="left", check_hold=0.0)
@@ -312,8 +341,14 @@ def update(votes, keys, dt):
         else:
             seen = (votes.get("left", 0) if s["check_step"] == "left"
                     else votes.get("right", 0))
-            # 途切れたら最初から。一瞬の誤検出で合格しないようにする
-            s["check_hold"] = s["check_hold"] + dt if seen > 0 else 0.0
+            s["check_seen"] = seen                  # 画面に出すため
+            # 宣言した人数が全員そろって、はじめてゲージがたまる
+            if seen >= s.get("people", 1):
+                s["check_hold"] += dt
+            else:
+                # 一瞬の検出もれで0に戻すと、人数が多いほど永遠に合格できない。
+                # ゆっくり減らして、取りこぼしを許す
+                s["check_hold"] = max(0.0, s["check_hold"] - dt * CHECK_DECAY)
             if s["check_hold"] >= CHECK_HOLD:
                 nxt = "right" if s["check_step"] == "left" else "ok"
                 s.update(check_step=nxt, check_hold=0.0, timer=0.0)
@@ -339,6 +374,7 @@ def update(votes, keys, dt):
                                 q.get("choice2", "") if ans == "right" else "？")
             s["answer_side"]  = "left" if q["answer"] == "choice1" else "right"
             s["judge_result"] = "correct" if correct else "wrong"
+            s["asked"] += 1
             if correct:
                 s["reached"] += 1
             # 締め切り後もカメラは動くので、この時点の票数を固定する
@@ -357,8 +393,10 @@ def update(votes, keys, dt):
                 # ボス戦は移動しない。その場でHPをやり取りする
                 if s["judge_result"] == "correct":
                     s["boss_hp"] = max(0, s["boss_hp"] - 1)
+                
                 else:
                     s["player_hp"] = max(0, s["player_hp"] - 1)
+                s["boss_turn"] = True
                 s.update(scene="feedback", timer=0.0)
             elif s["judge_result"] != "correct" and MISS_IS_GAMEOVER:
                 _to_result(False)
@@ -370,6 +408,7 @@ def update(votes, keys, dt):
                 else:
                     s["next_node"] = None
                 if (s["next_node"] is not None and not s["fell"]
+                        and s.get("genre") != "こども（ひらがな）"
                         and _node().get("fall", True)
                         and random.random() < FALL_RATE):
                     if FALL_ONCE:
@@ -391,6 +430,8 @@ def update(votes, keys, dt):
     elif scene == "feedback":
         s["timer"] += dt
         dur = FEEDBACK_OK if s["judge_result"] == "correct" else FEEDBACK_NG
+        if _is_boss() and s["boss_hp"] <= 0:
+            dur = FEEDBACK_DOWN
         if s["timer"] >= dur:
             if _is_boss():
                 if s["boss_hp"] <= 0:              # 撃破 → 神殿へ
@@ -439,13 +480,23 @@ def _build(votes):
         out["genres"]         = GENRES
         out["selected_genre"] = s.get("genre")
         return out
+
+    if scene == "count":
+        out.update({
+            "bg":         _nodes[_start]["bg"],
+            "anim":       1.0,
+            "max_people": MAX_PEOPLE,
+        })
+        return out
  
     if scene == "check":
         out.update({
             "bg":         _nodes[_start]["bg"],
+            "people":     s.get("people", 1),
             "anim":       1.0,
             "check_step": s["check_step"],
             "check_hold": min(s["check_hold"] / CHECK_HOLD, 1.0),
+            "check_seen": s.get("check_seen", 0),
             "countdown":  max(0.0, CHECK_READY - s["timer"]),
         })
         return out
@@ -482,6 +533,7 @@ def _build(votes):
                 "my_hp":       s["player_hp"],
                 "my_hp_max":   PLAYER_HP,
                 "fb_t":        s["timer"] if scene == "feedback" else 0.0,
+                "boss_hit":    s.get("boss_turn", False),
             })
         if scene == "question":
             out["anim"] = min(max(1.0 - s["time_left"] / limit, 0.0), 1.0)
@@ -527,7 +579,7 @@ def _build(votes):
         "anim":           min(s["timer"] / dur, 1.0),
         "is_clear":       s["is_clear"],
         "reached":        s["reached"],
-        "question_count": NORMAL_COUNT + BOSS_HP,
+        "question_count": s.get("asked", 0),
         "total_time":     s["total_time"],
         "path":           list(s["path"]),
     })
