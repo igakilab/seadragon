@@ -2107,7 +2107,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "簡単",
+    "difficulty": "やさしい",
     "text": "他人事",
     "choice1": "ひとごと",
     "choice2": "たにんごと",
@@ -2116,7 +2116,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "簡単",
+    "difficulty": "やさしい",
     "text": "各々",
     "choice1": "めいめい",
     "choice2": "おのおの",
@@ -2125,7 +2125,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "簡単",
+    "difficulty": "やさしい",
     "text": "河豚",
     "choice1": "フグ",
     "choice2": "イルカ",
@@ -2134,7 +2134,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "簡単",
+    "difficulty": "やさしい",
     "text": "南瓜",
     "choice1": "カボチャ",
     "choice2": "キュウリ",
@@ -2143,7 +2143,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "簡単",
+    "difficulty": "やさしい",
     "text": "西瓜",
     "choice1": "スイカ",
     "choice2": "メロン",
@@ -2152,7 +2152,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "簡単",
+    "difficulty": "やさしい",
     "text": "秋刀魚",
     "choice1": "サンマ",
     "choice2": "サバ",
@@ -2161,7 +2161,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "簡単",
+    "difficulty": "やさしい",
     "text": "海苔",
     "choice1": "ノリ",
     "choice2": "ワカメ",
@@ -2170,7 +2170,7 @@
   },
   {
     "genre": "漢字",
-    "difficulty": "簡単",
+    "difficulty": "やさしい",
     "text": "水母",
     "choice1": "クラゲ",
     "choice2": "イソギンチャク",
@@ -2773,7 +2773,7 @@
   },
   {
     "genre": "食べ物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "ガリの原料",
     "choice1": "ショウガ",
     "choice2": "ダイコン",
@@ -2782,7 +2782,7 @@
   },
   {
     "genre": "食べ物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "納豆の原料",
     "choice1": "大豆",
     "choice2": "小麦",
@@ -2791,7 +2791,7 @@
   },
   {
     "genre": "食べ物",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "チョコレートの原料",
     "choice1": "カカオ豆",
     "choice2": "コーヒー豆",
@@ -2863,7 +2863,7 @@
   },
   {
     "genre": "ゲーム",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "マリオが大きくなるのは？",
     "choice1": "スーパーキノコ",
     "choice2": "1UPキノコ",
@@ -2872,7 +2872,7 @@
   },
   {
     "genre": "ゲーム",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "ダイヤモンドを掘れるのは？",
     "choice1": "木のつるはし",
     "choice2": "鉄のつるはし",
@@ -2881,7 +2881,7 @@
   },
   {
     "genre": "ゲーム",
-    "difficulty": "子供向け",
+    "difficulty": "やさしい",
     "text": "太鼓の達人の赤い太鼓の名前",
     "choice1": "どんちゃん",
     "choice2": "かっちゃん",

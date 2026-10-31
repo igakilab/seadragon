@@ -49,12 +49,12 @@ GENRES = [
     {"id": "all",                   "label": "1. すべて"}, 
     {"id": "こども（ひらがな）",      "label": "2. こども（ひらがな）",
      "only": "こども"},
-    {"id": "いきもの",               "label": "3. いきもの"},
+    {"id": "生き物",                 "label": "3. 生き物"},
     {"id": "ゲーム",                 "label": "4. ゲーム"},
     {"id": "アニメ・マンガ",          "label": "5. アニメ・マンガ"},
-    {"id": "たべもの",               "label": "6. たべもの"},
+    {"id": "食べ物",                 "label": "6. 食べ物"},
     {"id": "音楽",                   "label": "7. 音楽"},
-    {"id": "雑学",                   "label": "8. 雑学"}, 
+    {"id": "地理",                   "label": "8. 地理"}, 
     {"id": "漢字",                   "label": "9. 漢字"},
     {"id": "歴史",                   "label": "0. 歴史"},
 ]
@@ -142,7 +142,7 @@ def _apply_filter():
     if not genre_pool:
         genre_pool = list(_questions)
 
-        # こども枠。難易度の段階を作らず、やさしい問題だけで最後まで行く
+    # こども枠。難易度の段階を作らず、やさしい問題だけで最後まで行く
     only = next((g.get("only") for g in GENRES if g["id"] == genre), None)
     if only:
         pool = [q for q in genre_pool if q.get("difficulty") == only] or genre_pool
@@ -183,7 +183,7 @@ def _reset():
                   judge_result=None, answer_side=None, locked_total=1,
                   final_left=0, final_right=0,
                   chosen_side="none", chosen_text="", at_goal=False,
-                  fell=False, genre=None, people=1,boss_turn=False,
+                  fell=False, genre=None, people=1, boss_turn=False,
                   check_step="left", check_hold=0.0,
                   boss_hp=BOSS_HP, player_hp=PLAYER_HP,
                   pending_se=None, se_timer=0.0)
