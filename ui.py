@@ -5,7 +5,7 @@ import random
 import pygame
 
 WIDTH, HEIGHT = 1280, 720
-FULLSCREEN = True
+FULLSCREEN = False
 
 ZOOM_MAX   = 1.40
 ZOOM_SLOW  = 0.06
@@ -87,7 +87,7 @@ BOSS_CARD_L  = pygame.Rect( 120, 552,  420,  92)
 BOSS_CARD_R  = pygame.Rect( 740, 552,  420,  92)
 BOSS_C       = (WIDTH // 2, 382)                  # ボス画像の中心
 BOSS_H       = 420                                # ボス画像の高さの目安（px）
-BOSS_HP_C    = (WIDTH // 2, 192)
+BOSS_HP_C    = (182, 192)
 MY_HP_C      = (182, 686)
 BOSS_TIMER_C = (1105, 300)                        # ボス戦だけタイマーを右に逃がす
 
