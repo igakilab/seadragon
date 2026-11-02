@@ -368,6 +368,8 @@ def update(votes, keys, dt):
         if s["time_left"] <= 0:
             q = _question()
             ans = _decide()
+            if ans == "none":
+                ans = random.choice(("left", "right"))  # どちらも同数ならランダムに決める
             correct = ((ans == "left"  and q["answer"] == "choice1") or
                        (ans == "right" and q["answer"] == "choice2"))
             s["chosen_side"] = ans                 # "left"/"right"/"none"

@@ -336,7 +336,7 @@ def _hud(state):
         _text(f"{d} / {md} 問目", 30, (255, 255, 255), (110, 180), bold=True)
     if state.get("scene") == "question":
         _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
-              32, (255, 255, 255), (WIDTH // 2, VOTE_Y), bold=True)
+              48, (255, 255, 255), (WIDTH // 2, VOTE_Y), bold=True)
 
 
 def _draw_camera(frame, rect):
@@ -658,7 +658,7 @@ def _boss_fight(state, frame):
         _timer(state.get("time_left", 0), BOSS_TIMER_C)
         _draw_camera(frame, CAM_RECT)
         _text(f"L {state.get('left', 0)}   /   R {state.get('right', 0)}",
-              32, (255, 255, 255), (WIDTH // 2, VOTE_Y), bold=True)
+              48, (255, 255, 255), (WIDTH // 2, VOTE_Y), bold=True)
 
     if dmg:                                  # 当たった瞬間の斬撃と、飛び散る破片
         _slash(BOSS_C[0], BOSS_C[1], fb)
