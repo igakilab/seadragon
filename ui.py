@@ -16,6 +16,8 @@ CRASH_AT   = 0.30     # 衝突する瞬間（0.0〜1.0 の進行度）
 CRASH_ZOOM = 0.34     # 突進でどこまで寄るか
 SHAKE_AMP  = 26       # 衝突時の画面の揺れ幅（px）
 BOSS_DOWN_BURST = 1.35 #ボス撃破演出
+BOSS_LOSE_DUR = 2.2
+LOSE_FADE_AT = 0.55   #被弾演出終了後に暗転開始
 CRASH_FADE = 0.92     # 行き止まりが出きるタイミング（CRASH_AT に対する割合）
 SINK_PAN   = 0.95     # どれだけ視点が下がるか（0.0〜1.0）
 SINK_LEVEL = 0.66     # 最終的な水位（画面高さに対する割合）
@@ -413,10 +415,12 @@ def _result_clear(state, p):
 
 
 def _result_gameover(state, p):
-    _flood(p)
+    boss = state.get("boss_lose")
+    if not boss:
+        _flood(p)
 
     f = 1.0 - _seg(p, CRASH_AT, CRASH_AT + 0.10)          # 衝突の白フラッシュ
-    if p >= CRASH_AT and f > 0:
+    if p >= CRASH_AT and f > 0 and not boss:
         fl = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
         fl.fill((255, 255, 255, int(190 * f)))
         _screen.blit(fl, (0, 0))
@@ -594,6 +598,7 @@ def _boss_fight(state, frame):
     turn  = state.get("boss_hit", True)
     dmg   = scene == "feedback" and res == "correct" and turn 
     hit   = scene == "feedback" and res != "correct" and turn
+    lose  = hit and state.get("my_hp", 1) <= 0
     VOTE_Y = 680
     
     down  = dmg and state.get("boss_hp", 1) <= 0      # 最後の一撃
@@ -661,6 +666,13 @@ def _boss_fight(state, frame):
 
     if down and fb >= BOSS_DOWN_BURST:
         _shards(BOSS_C[0], BOSS_C[1], fb - BOSS_DOWN_BURST, 1.0)
+
+    if lose:
+        u = (fb - LOSE_FADE_AT) / (BOSS_LOSE_DUR - LOSE_FADE_AT)
+        if u > 0:
+            fade = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
+            fade.fill((0, 0, 0, int(255 * min(1.0, u) ** 1.6)))
+            _screen.blit(fade, (0, 0))
 
     if flash > 0:
         fl = pygame.Surface((WIDTH, HEIGHT), pygame.SRCALPHA)
@@ -882,6 +894,8 @@ def draw(state, frame, flip=True):
         if state.get("is_clear"):
             _result_clear(state, p)
         else:
+            if state.get("boss_lose"):
+                _screen.fill((0, 0, 0))
             _result_gameover(state, p)
 
     elif scene == "check":
