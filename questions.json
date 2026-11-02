@@ -54,11 +54,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "いきもの",
-=======
-    "genre": "生き物",
->>>>>>> Stashed changes
     "difficulty": "やさしい",
     "text": "ライオンは何食動物？",
     "choice1": "肉食",
@@ -925,17 +921,17 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "『天空の城ラピュタ』の滅びの呪文は？",
+    "text": "[天空の城ラピュタ]滅びの呪文は？",
     "choice1": "バルス",
     "choice2": "バロス",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "放送のたびにSNSで一斉に唱えられる「バルス祭り」が恒例"
+    "explain": "放送のたびにSNSで唱えられる「バルス祭り」が恒例"
   },
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "ピカチュウが進化すると？",
+    "text": "[ポケモン]ピカチュウが進化すると？",
     "choice1": "ピチュー",
     "choice2": "ライチュウ",
     "answer": "choice2",
@@ -955,7 +951,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "ヒノカミ神楽の正体は何の呼吸？",
+    "text": "[鬼滅の刃]ヒノカミ神楽の正体は何の呼吸？",
     "choice1": "炎の呼吸",
     "choice2": "日の呼吸",
     "answer": "choice2",
@@ -975,7 +971,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "アーニャの特殊能力は？",
+    "text": "[スパイファミリー]アーニャの特殊能力は？",
     "choice1": "未来が見える",
     "choice2": "心が読める",
     "answer": "choice2",
@@ -985,7 +981,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "五条悟の領域展開の名前は？",
+    "text": "[呪術廻戦]五条悟の領域展開の名前は？",
     "choice1": "無量空処",
     "choice2": "虚式 茈",
     "answer": "choice1",
@@ -1000,7 +996,7 @@
     "choice2": "ネズミ",
     "answer": "choice2",
     "time_limit": 10,
-    "explain": "ネズミに耳をかじられたのがトラウマ。青くなった原因でもある"
+    "explain": "ネズミに耳をかじられたのがトラウマ。青くなった原因"
   },
   {
     "genre": "アニメ・マンガ",
@@ -1035,7 +1031,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "毛利蘭が得意な武道は？",
+    "text": "[名探偵コナン]毛利蘭が得意な武道は？",
     "choice1": "柔道",
     "choice2": "空手",
     "answer": "choice2",
@@ -1055,7 +1051,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "『魔女の宅急便』のキキの黒猫は？",
+    "text": "[魔女の宅急便]キキの黒猫の名前は？",
     "choice1": "ジョジョ",
     "choice2": "ジジ",
     "answer": "choice2",
@@ -1065,7 +1061,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "サトシの最初のパートナーは？",
+    "text": "[ポケモン]サトシの最初のパートナーは？",
     "choice1": "ヒトカゲ",
     "choice2": "ピカチュウ",
     "answer": "choice2",
@@ -1075,7 +1071,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "悟空が理性を失って暴れた変身は？",
+    "text": "[ドラゴンボール]悟空が理性を失って暴れた変身は？",
     "choice1": "スーパーサイヤ人4",
     "choice2": "大猿",
     "answer": "choice2",
@@ -1085,7 +1081,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "炭治郎の妹の名前は？",
+    "text": "[鬼滅の刃]炭治郎の妹の名前は？",
     "choice1": "カナヲ",
     "choice2": "禰豆子",
     "answer": "choice2",
@@ -1095,7 +1091,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "無惨が青い彼岸花を探す理由は？",
+    "text": "[鬼滅の刃]無惨が青い彼岸花を探す理由は？",
     "choice1": "不老不死になるため",
     "choice2": "日光を克服するため",
     "answer": "choice2",
@@ -1105,7 +1101,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "虎杖悠仁が飲み込んだものは？",
+    "text": "[呪術廻戦]虎杖悠仁が飲み込んだものは？",
     "choice1": "呪霊の核",
     "choice2": "宿儺の指",
     "answer": "choice2",
@@ -1115,7 +1111,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "ルフィが目指しているのは？",
+    "text": "[ONE PIECE]ルフィが目指しているのは？",
     "choice1": "海賊王",
     "choice2": "海軍将校",
     "answer": "choice1",
@@ -1125,7 +1121,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "『進撃の巨人』で巨人の弱点は？",
+    "text": "[進撃の巨人]巨人の弱点は？",
     "choice1": "うなじ",
     "choice2": "心臓",
     "answer": "choice1",
@@ -1134,7 +1130,7 @@
   },
   {
     "genre": "アニメ・マンガ",
-    "difficulty": "一般",
+    "difficulty": "やさしい",
     "text": "日向翔陽がやっているスポーツは？",
     "choice1": "バスケットボール",
     "choice2": "バレーボール",
@@ -1145,7 +1141,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "ロイドの表向きの職業は？",
+    "text": "[スパイファミリー]ロイドの表向きの職業は？",
     "choice1": "弁護士",
     "choice2": "精神科医",
     "answer": "choice2",
@@ -1155,7 +1151,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "『推しの子』の双子の名前は？",
+    "text": "[推しの子]双子の名前は？",
     "choice1": "アクアとルビー",
     "choice2": "ルビーとサファイア",
     "answer": "choice1",
@@ -1175,7 +1171,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "デンジが合体した悪魔は？",
+    "text": "[チェンソーマン]デンジが合体した悪魔は？",
     "choice1": "ポチタ",
     "choice2": "パワー",
     "answer": "choice1",
@@ -1205,27 +1201,27 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "コイキングが進化すると？",
+    "text": "[ポケモン]コイキングが進化すると？",
     "choice1": "ギャラドス",
     "choice2": "ゴルダック",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "はねるしかできないが、レベル20で凶暴なギャラドスになる"
+    "explain": "はねるしかできないが、レベル20でギャラドスになる"
   },
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "イーブイが進化できる姿は何種類？",
+    "text": "[ポケモン]イーブイが進化できる姿は何種類？",
     "choice1": "3種類",
     "choice2": "8種類",
     "answer": "choice2",
     "time_limit": 10,
-    "explain": "シャワーズからニンフィアまで8種類。まとめて「ブイズ」と呼ばれる"
+    "explain": "シャワーズからニンフィアまで8種類。通称ブイズ"
   },
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "ミュウツーが生まれたきっかけは？",
+    "text": "[ポケモン]ミュウツーが生まれたきっかけは？",
     "choice1": "ミュウの遺伝子",
     "choice2": "隕石",
     "answer": "choice1",
@@ -1235,7 +1231,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "ヒトカゲのしっぽの火が消えるとどうなる？",
+    "text": "[ポケモン]ヒトカゲのしっぽの火が消えると？",
     "choice1": "進化する",
     "choice2": "死んでしまうと言われる",
     "answer": "choice2",
@@ -1245,8 +1241,8 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "ロケット団のニャースの特徴は？",
-    "choice1": "空を飛べる",
+    "text": "[ポケモン]ロケット団のニャースの特徴は？",
+    "choice1": "すぐに手が出る",
     "choice2": "人間の言葉を話す",
     "answer": "choice2",
     "time_limit": 10,
@@ -1254,8 +1250,8 @@
   },
   {
     "genre": "アニメ・マンガ",
-    "difficulty": "一般",
-    "text": "サトシと最初に旅をした仲間は？",
+    "difficulty": "専門",
+    "text": "[ポケモン]サトシと最初に旅をした仲間は？",
     "choice1": "ハルカとマサト",
     "choice2": "カスミとタケシ",
     "answer": "choice2",
@@ -1265,7 +1261,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "ゾロの戦闘スタイルは？",
+    "text": "[ONE PIECE]ゾロの戦闘スタイルは？",
     "choice1": "二刀流",
     "choice2": "三刀流",
     "answer": "choice2",
@@ -1275,7 +1271,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "ナミの夢は？",
+    "text": "[ONE PIECE]ナミの夢は？",
     "choice1": "世界一の泥棒になること",
     "choice2": "世界中の海図を描くこと",
     "answer": "choice2",
@@ -1285,7 +1281,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "ルフィの育ての親は？",
+    "text": "[ONE PIECE]ルフィの育ての親は？",
     "choice1": "マキノ",
     "choice2": "ダダン",
     "answer": "choice2",
@@ -1295,7 +1291,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "シャンクスの左目に傷をつけたのは？",
+    "text": "[ONE PIECE]シャンクスの左目に傷をつけたのは？",
     "choice1": "黒ひげ",
     "choice2": "近海の主",
     "answer": "choice1",
@@ -1305,7 +1301,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "「嘘つきノーランド」の話は本当だった？",
+    "text": "[ONE PIECE]「嘘つきノーランド」は本当だった？",
     "choice1": "嘘だった",
     "choice2": "本当だった",
     "answer": "choice2",
@@ -1315,57 +1311,57 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "ガープが大将にならないのはなぜ？",
-    "choice1": "天竜人の下につきたくないから",
-    "choice2": "息子のドラゴンが革命軍だから",
+    "text": "[ONE PIECE]ガープが大将にならないのはなぜ？",
+    "choice1": "天竜人の下につきたくない",
+    "choice2": "息子が革命軍だから",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "大将になると天竜人の直属になる。それを嫌って昇進を断り続けた"
+    "explain": "大将になると天竜人の直属になる。それを嫌って断り続けた"
   },
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "ルフィ・エース・サボは血のつながった兄弟？",
-    "choice1": "血はつながっていない",
-    "choice2": "血はつながっている",
+    "text": "[ONE PIECE]エースとサボは血のつながった兄弟？",
+    "choice1": "つながっていない",
+    "choice2": "つながっている",
     "answer": "choice1",
     "time_limit": 10,
     "explain": "盃を交わした義兄弟。血縁はないが本物の兄弟として育った"
   },
   {
     "genre": "アニメ・マンガ",
-    "difficulty": "専門",
-    "text": "「まったく！いい人生だった！」は誰のセリフ？",
+    "difficulty": "一般",
+    "text": "[ONE PIECE]「いい人生だった」は誰のセリフ？",
     "choice1": "Dr.クレハ",
     "choice2": "Dr.ヒルルク",
     "answer": "choice2",
     "time_limit": 10,
-    "explain": "チョッパーの恩人。Dr.クレハはチョッパーに医術を教えた師匠"
-  },
-  {
-    "genre": "アニメ・マンガ",
-    "difficulty": "一般",
-    "text": "ロビンが生まれたのはどこ？",
-    "choice1": "オハラ",
-    "choice2": "クローバー島",
-    "answer": "choice1",
-    "time_limit": 10,
-    "explain": "西の海にある島。全知の樹で歴史を研究する学者たちの島だった"
-  },
-  {
-    "genre": "アニメ・マンガ",
-    "difficulty": "一般",
-    "text": "ゴールド・ロジャーが処刑されたのは？",
-    "choice1": "マリンフォード",
-    "choice2": "ローグタウン",
-    "answer": "choice2",
-    "time_limit": 10,
-    "explain": "生まれ故郷ローグタウン。マリンフォードで処刑されたのはエース"
+    "explain": "チョッパーの恩人。Dr.クレハは医術を教えた師匠"
   },
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "ルフィの麦わら帽子に傷をつけたのは？",
+    "text": "[ONE PIECE]ロビンが生まれたのはどこ？",
+    "choice1": "オハラ",
+    "choice2": "クローバー島",
+    "answer": "choice1",
+    "time_limit": 10,
+    "explain": "西の海にある島。歴史を研究する学者たちの島だった"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "一般",
+    "text": "[ONE PIECE]ロジャーが処刑されたのは？",
+    "choice1": "マリンフォード",
+    "choice2": "ローグタウン",
+    "answer": "choice2",
+    "time_limit": 10,
+    "explain": "生まれ故郷ローグタウン。マリンフォードはエース"
+  },
+  {
+    "genre": "アニメ・マンガ",
+    "difficulty": "専門",
+    "text": "[ONE PIECE]麦わら帽子に傷をつけたのは？",
     "choice1": "黒ひげ",
     "choice2": "道化のバギー",
     "answer": "choice2",
@@ -1375,22 +1371,22 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "ベルメールさんのみかん畑を荒らしたのは？",
+    "text": "[ONE PIECE]ベルメールのみかん畑を荒らしたのは？",
     "choice1": "アーロン一味",
     "choice2": "海軍",
     "answer": "choice2",
     "time_limit": 10,
-    "explain": "金を探す名目で掘り返した。アーロンと通じていたネズミ大佐"
+    "explain": "金を探す名目で掘り返した。アーロンと通じたネズミ大佐"
   },
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "麦わらの一味とビビ・カルーの仲間の証は？",
+    "text": "[ONE PIECE]ビビ・カルーとの仲間の証は？",
     "choice1": "左腕に✕印",
     "choice2": "右腕に〇印",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "アラバスタで味方の目印にした印。別れの時は全員が左腕を上げた"
+    "explain": "アラバスタで味方の目印にした印。別れの時は全員が左腕"
   },
   {
     "genre": "アニメ・マンガ",
@@ -1405,22 +1401,22 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "ルフィがギア2を初めて使った相手は？",
+    "text": "[ONE PIECE]ギア2を初めて使った相手は？",
     "choice1": "ロブ・ルッチ",
     "choice2": "ブルーノ",
     "answer": "choice2",
     "time_limit": 10,
-    "explain": "エニエスロビーのCP9ブルーノ戦。ルッチ戦ではギア3も使う"
+    "explain": "エニエスロビーのCP9ブルーノ戦。ルッチ戦ではギア3"
   },
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "『鬼滅の刃』の柱は何人？",
+    "text": "[鬼滅の刃]柱は何人？",
     "choice1": "9人",
     "choice2": "12人",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "炎・水・岩・風・蛇・恋・霞・音・蟲の9人。12は十二鬼月の数"
+    "explain": "炎・水・岩・風・蛇・恋・霞・音・蟲の9人。12は十二鬼月"
   },
   {
     "genre": "アニメ・マンガ",
@@ -1435,7 +1431,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "ゾロの刀「和道一文字」の元の持ち主は？",
+    "text": "[ONE PIECE]「和道一文字」の元の持ち主は？",
     "choice1": "くいな",
     "choice2": "こうしろう",
     "answer": "choice1",
@@ -1445,7 +1441,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "悟空のサイヤ人としての名前は？",
+    "text": "[ドラゴンボール]悟空のサイヤ人としての名前は？",
     "choice1": "バーダック",
     "choice2": "カカロット",
     "answer": "choice2",
@@ -1455,7 +1451,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "ピカチュウの図鑑番号は？",
+    "text": "[ポケモン]ピカチュウの図鑑番号は？",
     "choice1": "25番",
     "choice2": "1番",
     "answer": "choice1",
@@ -1465,7 +1461,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "桜木花道の背番号は？",
+    "text": "[スラムダンク]桜木花道の背番号は？",
     "choice1": "10番",
     "choice2": "4番",
     "answer": "choice1",
@@ -1475,7 +1471,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "『推しの子』アイの最後の言葉は？",
+    "text": "[推しの子]アイの最後の言葉は？",
     "choice1": "大好き",
     "choice2": "愛してる",
     "answer": "choice2",
@@ -1485,7 +1481,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "ドキンちゃんが好きなのは？",
+    "text": "[アンパンマン]ドキンちゃんが好きなのは？",
     "choice1": "カレーパンマン",
     "choice2": "しょくぱんまん",
     "answer": "choice2",
@@ -1495,7 +1491,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "フェルンを育てたのは？",
+    "text": "[フリーレン]フェルンを育てたのは？",
     "choice1": "ハイター",
     "choice2": "アイゼン",
     "answer": "choice1",
@@ -1505,7 +1501,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "五条悟を封印した呪具は？",
+    "text": "[呪術廻戦]五条悟を封印した呪具は？",
     "choice1": "帳",
     "choice2": "獄門疆",
     "answer": "choice2",
@@ -1515,7 +1511,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "アーニャが通う学校は？",
+    "text": "[スパイファミリー]アーニャが通う学校は？",
     "choice1": "イーデン校",
     "choice2": "ウォルブルク校",
     "answer": "choice1",
@@ -1524,8 +1520,8 @@
   },
   {
     "genre": "アニメ・マンガ",
-    "difficulty": "BOSS",
-    "text": "[クレヨンしんちゃん」で野原家が住んでいる市は？",
+    "difficulty": "一般",
+    "text": "[クレヨンしんちゃん]野原家が住んでいる市は？",
     "choice1": "春日部市",
     "choice2": "越谷市",
     "answer": "choice1",
@@ -1540,12 +1536,12 @@
     "choice2": "OITX4649",
     "answer": "choice1",
     "time_limit": 10,
-    "explain": "1412は怪盗キッドのコード。4869は「シャーロック」の語呂"
+    "explain": "4869は「シャーロック」の語呂合わせ"
   },
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "かめはめ波を編み出したのは？",
+    "text": "[ドラゴンボール]かめはめ波を編み出したのは？",
     "choice1": "亀仙人",
     "choice2": "悟空",
     "answer": "choice1",
@@ -1554,8 +1550,8 @@
   },
   {
     "genre": "アニメ・マンガ",
-    "difficulty": "専門",
-    "text": "アイが所属していたグループは？",
+    "difficulty": "一般",
+    "text": "[推しの子]アイが所属していたグループは？",
     "choice1": "ニューB小町",
     "choice2": "B小町",
     "answer": "choice2",
@@ -1565,7 +1561,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "調査兵団の紋章は？",
+    "text": "[進撃の巨人]調査兵団の紋章は？",
     "choice1": "自由の翼",
     "choice2": "薔薇",
     "answer": "choice1",
@@ -1575,7 +1571,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "超大型巨人の身長は？",
+    "text": "[進撃の巨人]超大型巨人の身長は？",
     "choice1": "15m",
     "choice2": "60m",
     "answer": "choice2",
@@ -1585,7 +1581,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "一番外側にある壁は？",
+    "text": "[進撃の巨人]一番外側にある壁は？",
     "choice1": "ウォール・マリア",
     "choice2": "ウォール・シーナ",
     "answer": "choice1",
@@ -1594,8 +1590,8 @@
   },
   {
     "genre": "アニメ・マンガ",
-    "difficulty": "専門",
-    "text": "リヴァイの意外な一面は？",
+    "difficulty": "やさしい",
+    "text": "[進撃の巨人]リヴァイの意外な一面は？",
     "choice1": "潔癖症",
     "choice2": "高所恐怖症",
     "answer": "choice1",
@@ -1605,7 +1601,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "「進撃の巨人」の巨人の正体は？",
+    "text": "[進撃の巨人]巨人の正体は？",
     "choice1": "人間",
     "choice2": "人工の兵器",
     "answer": "choice1",
@@ -1615,7 +1611,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "エレンが未来を見たのは誰の記憶？",
+    "text": "[進撃の巨人]エレンが未来を見たのは誰の記憶？",
     "choice1": "始祖のユミル",
     "choice2": "父グリシャ",
     "answer": "choice2",
@@ -1625,7 +1621,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "小柄な日向の武器は？",
+    "text": "[ハイキュー!!]小柄な日向の武器は？",
     "choice1": "機動力",
     "choice2": "技術力",
     "answer": "choice1",
@@ -1635,7 +1631,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "日向がバレーを始めたきっかけの選手は？",
+    "text": "[ハイキュー!!]日向が憧れた選手の呼び名は？",
     "choice1": "大きな巨人",
     "choice2": "小さな巨人",
     "answer": "choice2",
@@ -1645,7 +1641,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "日向と影山のコンビ技は？",
+    "text": "[ハイキュー!!]日向と影山のコンビ技は？",
     "choice1": "変態速攻",
     "choice2": "変人速攻",
     "answer": "choice2",
@@ -1655,7 +1651,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "全国予選の決勝で烏野が戦ったのは？",
+    "text": "[ハイキュー!!]全国予選の決勝で烏野が戦ったのは？",
     "choice1": "青葉城西",
     "choice2": "白鳥沢",
     "answer": "choice2",
@@ -1665,7 +1661,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "「ゴミ捨て場の決戦」で烏野と戦ったのは？",
+    "text": "[ハイキュー!!]「ゴミ捨て場の決戦」の相手は？",
     "choice1": "音駒",
     "choice2": "稲荷崎",
     "answer": "choice1",
@@ -1675,7 +1671,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "宮兄弟でセッターなのは？",
+    "text": "[ハイキュー!!]宮兄弟でセッターなのは？",
     "choice1": "あつむ",
     "choice2": "おさむ",
     "answer": "choice1",
@@ -1685,7 +1681,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "デンジが変身すると頭から出るのは？",
+    "text": "[チェンソーマン]デンジが変身すると頭から出るのは？",
     "choice1": "チェンソー",
     "choice2": "剣",
     "answer": "choice1",
@@ -1695,7 +1691,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "レゼが変身するのは何の魔人？",
+    "text": "[チェンソーマン]レゼが変身するのは何の魔人？",
     "choice1": "爆弾",
     "choice2": "銃",
     "answer": "choice1",
@@ -1705,7 +1701,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "レゼとデンジが出会った場所は？",
+    "text": "[チェンソーマン]レゼとデンジが出会った場所は？",
     "choice1": "学校",
     "choice2": "電話ボックス",
     "answer": "choice2",
@@ -1715,7 +1711,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "デンジのささやかな夢は？",
+    "text": "[チェンソーマン]デンジのささやかな夢は？",
     "choice1": "大金持ちになる",
     "choice2": "普通の生活",
     "answer": "choice2",
@@ -1755,7 +1751,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "湯婆婆の双子の姉は？",
+    "text": "[千と千尋の神隠し]湯婆婆の双子の姉は？",
     "choice1": "銭婆",
     "choice2": "坊",
     "answer": "choice1",
@@ -1765,7 +1761,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "シシ神が夜に変わる姿は？",
+    "text": "[もののけ姫]シシ神が夜に変わる姿は？",
     "choice1": "デイダラボッチ",
     "choice2": "タタリ神",
     "answer": "choice1",
@@ -1785,7 +1781,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "ロイドのコードネームは？",
+    "text": "[スパイファミリー]ロイドのコードネームは？",
     "choice1": "黄昏",
     "choice2": "夜",
     "answer": "choice1",
@@ -1795,7 +1791,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "論外なのはどっち？",
+    "text": "[呪術廻戦]公式で「論外の男」と呼ばれたのは？",
     "choice1": "禪院直哉",
     "choice2": "禪院甚爾",
     "answer": "choice1",
@@ -1815,7 +1811,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "一般",
-    "text": "磯野家の名前の共通点は？",
+    "text": "[サザエさん]磯野家の名前の共通点は？",
     "choice1": "海のもの",
     "choice2": "山のもの",
     "answer": "choice1",
@@ -1825,7 +1821,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "専門",
-    "text": "カツオの兄弟は？",
+    "text": "[サザエさん]カツオの兄弟は？",
     "choice1": "タラちゃん",
     "choice2": "サザエ",
     "answer": "choice2",
@@ -1835,7 +1831,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "BOSS",
-    "text": "波平の兄の名前は？",
+    "text": "[サザエさん]波平の兄の名前は？",
     "choice1": "海平",
     "choice2": "山平",
     "answer": "choice1",
@@ -1875,7 +1871,7 @@
   {
     "genre": "アニメ・マンガ",
     "difficulty": "やさしい",
-    "text": "アイの職業は？",
+    "text": "[推しの子]アイの職業は？",
     "choice1": "アイドル",
     "choice2": "女優",
     "answer": "choice1",
@@ -2511,7 +2507,7 @@
     "time_limit": 10,
     "explain": "弟の影響で始めた。静岡の風景を多数撮影"
   },
-  {
+   {
     "genre": "こども（ひらがな）",
     "difficulty": "こども",
     "text": "ねこの なきごえは？",
@@ -2720,6 +2716,146 @@
     "answer": "choice1",
     "time_limit": 15,
     "explain": "ぎゅうにゅうを はっこう させる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "とうふは なにから できる？",
+    "choice1": "こむぎ",
+    "choice2": "だいず",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "だいずを しぼった しるから つくる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "しおは どこから とれる？",
+    "choice1": "うみ",
+    "choice2": "やま",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "うみの みずを かわかすと しおが のこる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "ケチャップは なにから できる？",
+    "choice1": "にんじん",
+    "choice2": "トマト",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "トマトを にて つくる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "でんしゃが はしるのは どこ？",
+    "choice1": "レール",
+    "choice2": "みち",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "レールの うえを はしる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "きゅうきゅうしゃは なにいろ？",
+    "choice1": "しろ",
+    "choice2": "あか",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "あかいのは しょうぼうしゃ"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "ランドセルを せおうのは？",
+    "choice1": "ようちえんじ",
+    "choice2": "しょうがくせい",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "しょうがっこうに はいると つかう"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "しんごうの すすめは なにいろ？",
+    "choice1": "あお",
+    "choice2": "あか",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "あかは とまれ"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "じしゃくが くっつくのは？",
+    "choice1": "き",
+    "choice2": "てつ",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "かみや きには くっつかない"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "かがみに うつると どうなる？",
+    "choice1": "ひだりみぎが ぎゃく",
+    "choice2": "おなじ むき",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "てを あげると はんたいの てに みえる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "つきは なにの まわりを まわる？",
+    "choice1": "ちきゅう",
+    "choice2": "たいよう",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "ちきゅうは たいようの まわりを まわる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "カメレオンが できるのは？",
+    "choice1": "いろを かえる",
+    "choice2": "そらを とぶ",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "まわりに あわせて いろが かわる"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "ラクダの せなかに あるのは？",
+    "choice1": "はね",
+    "choice2": "こぶ",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "こぶには えいようが つまっている"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "ふくろうが おきているのは？",
+    "choice1": "よる",
+    "choice2": "ひる",
+    "answer": "choice1",
+    "time_limit": 15,
+    "explain": "よるに えものを さがす"
+  },
+  {
+    "genre": "こども（ひらがな）",
+    "difficulty": "こども",
+    "text": "へびの あしは なんぼん？",
+    "choice1": "2ほん",
+    "choice2": "0ほん",
+    "answer": "choice2",
+    "time_limit": 15,
+    "explain": "あしは ない。おなかで すすむ"
   },
   {
     "genre": "漢字",
@@ -3388,7 +3524,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "やさしい",
     "text": "ガリの原料",
     "choice1": "ショウガ",
@@ -3397,7 +3533,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "やさしい",
     "text": "納豆の原料",
     "choice1": "大豆",
@@ -3406,7 +3542,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "やさしい",
     "text": "チョコレートの原料",
     "choice1": "カカオ豆",
@@ -3415,7 +3551,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "一般",
     "text": "キャベツの原種",
     "choice1": "ブロッコリー",
@@ -3424,7 +3560,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "一般",
     "text": "カルボナーラの本来の意味",
     "choice1": "炭焼き職人風",
@@ -3433,7 +3569,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "一般",
     "text": "豆腐の凝固剤",
     "choice1": "にがり",
@@ -3442,7 +3578,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "専門",
     "text": "スパゲッティの本来の意味",
     "choice1": "ひも",
@@ -3451,7 +3587,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "専門",
     "text": "トラウトサーモンの正体",
     "choice1": "ニジマス",
@@ -3460,7 +3596,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "BOSS",
     "text": "シュールストレミングの魚",
     "choice1": "ニシン",
@@ -3469,7 +3605,7 @@
     "time_limit": 10
   },
   {
-    "genre": "食べ物",
+    "genre": "たべもの",
     "difficulty": "BOSS",
     "text": "サフランの使用部位",
     "choice1": "めしべ",
@@ -3478,11 +3614,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "日本の一般的なショートケーキの上にのっている定番の果物は？",
     "choice1": "イチゴ",
@@ -3491,11 +3623,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "カレーライスの黄色い色の元になっているスパイスは？",
     "choice1": "ターメリック",
@@ -3504,11 +3632,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "木綿豆腐と絹ごし豆腐、崩れにくくて鍋料理に向いているのは？",
     "choice1": "木綿豆腐",
@@ -3517,11 +3641,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "メロンパンのメロンの由来として有力なのは？",
     "choice1": "見た目",
@@ -3530,11 +3650,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "チョコレートの原料カカオ豆は木の実のどこ？",
     "choice1": "種子",
@@ -3543,11 +3659,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "スイカは農林水産省の分類ではどっち？",
     "choice1": "野菜",
@@ -3556,11 +3668,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "緑茶・ウーロン茶・紅茶の原料となる茶葉は？",
     "choice1": "同じ植物",
@@ -3569,11 +3677,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "パスタの茹で具合で芯がわずかに残る状態を指すイタリア語は？",
     "choice1": "アルデンテ",
@@ -3582,11 +3686,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "味噌汁の味噌の主原料となる豆は？",
     "choice1": "大豆",
@@ -3595,11 +3695,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "簡単",
     "text": "お米を主原料として作られるお酒は？",
     "choice1": "日本酒",
@@ -3608,11 +3704,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "イチゴの表面にあるつぶつぶの正体は？",
     "choice1": "種",
@@ -3621,11 +3713,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "フランスパンの伝統的な材料に含まれていないのは？",
     "choice1": "砂糖",
@@ -3634,11 +3722,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "木綿豆腐と絹ごし豆腐で、カルシウムが多いのは？",
     "choice1": "木綿豆腐",
@@ -3647,11 +3731,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "ポン酢のポンの語源となった言葉は？",
     "choice1": "柑橘果汁",
@@ -3660,11 +3740,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "ショートケーキのショートの本来の意味は？",
     "choice1": "背が低い",
@@ -3673,11 +3749,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "天ぷら粉を溶くときに冷水を使う理由は？",
     "choice1": "グルテンの生成を抑えるため",
@@ -3686,11 +3758,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "ナポリタンスパゲッティが誕生した場所は？",
     "choice1": "イタリア・ナポリ",
@@ -3699,11 +3767,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "生ハムのプロシュートとハモン・セラーノでスペイン産は？",
     "choice1": "ハモン・セラーノ",
@@ -3712,11 +3776,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "ウスターソースの酸味や甘みのベースに使われる主な果物は？",
     "choice1": "リンゴ",
@@ -3725,11 +3785,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "一般",
     "text": "ナスのアク抜きをする際に浸ける液体として適しているのは？",
     "choice1": "水",
@@ -3738,11 +3794,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "専門",
     "text": "ワサビのツーンとする辛味成分は？",
     "choice1": "カプサイシン",
@@ -3751,11 +3803,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "専門",
     "text": "親子丼を最初に考案したとされる東京の老舗店は？",
     "choice1": "玉ひで",
@@ -3764,11 +3812,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "専門",
     "text": "肉を加熱した際に香ばしい茶色の焼き色がつく反応は？",
     "choice1": "メイラード反応",
@@ -3777,11 +3821,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "専門",
     "text": "世界三大珍味キャビアを採取するチョウザメは？",
     "choice1": "軟骨魚類",
@@ -3790,11 +3830,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "専門",
     "text": "コンソメスープの濁りを吸着して澄んだ琥珀色にする材料は？",
     "choice1": "卵白",
@@ -3803,11 +3839,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "専門",
     "text": "ワインの樽熟成でバニラのような香りをもたらす成分は？",
     "choice1": "バニリン",
@@ -3816,11 +3848,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "BOSS",
     "text": "世界一高価なスパイスサフランは植物のどの部分？",
     "choice1": "めしべ",
@@ -3829,11 +3857,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "BOSS",
     "text": "伝統的なバルサミコ酢の原料となるブドウ果汁の最低熟成期間は？",
     "choice1": "12年",
@@ -3842,11 +3866,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "BOSS",
     "text": "フグの猛毒テトロドトキシンは本来どこから体内に蓄積される？",
     "choice1": "エサの食物連鎖",
@@ -3855,11 +3875,7 @@
     "time_limit": 10
   },
   {
-<<<<<<< Updated upstream
     "genre": "たべもの",
-=======
-    "genre": "食べ物",
->>>>>>> Stashed changes
     "difficulty": "BOSS",
     "text": "高級コーヒー豆コピ・ルアクを体内で発酵・排泄する動物は？",
     "choice1": "ジャコウネコ",
