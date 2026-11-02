@@ -67,6 +67,10 @@ def count_markers(frame):
         if DEBUG_DRAW:
             cv2.aruco.drawDetectedMarkers(frame, corners, ids)
         for i in range(len(ids)):
+            marker_id = ids[i][0]  # 追加：マーカーのIDを取得
+            if marker_id not in [0, 1, 2]:  # 追加：0, 1, 2 以外は無視する
+                continue
+
             pts = corners[i][0]
             if cv2.contourArea(pts) < MIN_AREA:
                 continue
