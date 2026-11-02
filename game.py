@@ -20,6 +20,7 @@ NORMAL_COUNT = sum(s["count"] for s in DIFFICULTY_COUNTS if s["id"] != "BOSS")
 SUSPENSE_DUR  = 3.0        # 締め切ってから次に進むまでの「溜め」（秒）
 FEEDBACK_OK   = 1.5        # 正解の表示時間（秒）
 FEEDBACK_DOWN = 2.6        # ボス戦で撃破したときの表示時間（秒）
+FEEDBACK_LOSE = 2.2        # ボス戦で負けたときの暗転時間（秒）
 FEEDBACK_NG   = 2.0        # 不正解の表示時間（今は使われない。不正解は即 result）
 MOVING_DUR    = 1.5        # 場面転換の長さ
 FALL_DUR      = 4.0        # 滝を落ちる演出の長さ
@@ -49,12 +50,12 @@ GENRES = [
     {"id": "all",                   "label": "1. すべて"}, 
     {"id": "こども（ひらがな）",      "label": "2. こども（ひらがな）",
      "only": "こども"},
-    {"id": "生き物",                 "label": "3. 生き物"},
+    {"id": "いきもの",               "label": "3. いきもの"},
     {"id": "ゲーム",                 "label": "4. ゲーム"},
     {"id": "アニメ・マンガ",          "label": "5. アニメ・マンガ"},
-    {"id": "食べ物",                 "label": "6. 食べ物"},
+    {"id": "たべもの",               "label": "6. たべもの"},
     {"id": "音楽",                   "label": "7. 音楽"},
-    {"id": "地理",                   "label": "8. 地理"}, 
+    {"id": "雑学",                   "label": "8. 雑学"}, 
     {"id": "漢字",                   "label": "9. 漢字"},
     {"id": "歴史",                   "label": "0. 歴史"},
 ]
@@ -142,7 +143,7 @@ def _apply_filter():
     if not genre_pool:
         genre_pool = list(_questions)
 
-    # こども枠。難易度の段階を作らず、やさしい問題だけで最後まで行く
+        # こども枠。難易度の段階を作らず、やさしい問題だけで最後まで行く
     only = next((g.get("only") for g in GENRES if g["id"] == genre), None)
     if only:
         pool = [q for q in genre_pool if q.get("difficulty") == only] or genre_pool
@@ -183,7 +184,7 @@ def _reset():
                   judge_result=None, answer_side=None, locked_total=1,
                   final_left=0, final_right=0,
                   chosen_side="none", chosen_text="", at_goal=False,
-                  fell=False, genre=None, people=1, boss_turn=False,
+                  fell=False, genre=None, people=1,boss_turn=False,
                   check_step="left", check_hold=0.0,
                   boss_hp=BOSS_HP, player_hp=PLAYER_HP,
                   pending_se=None, se_timer=0.0)
@@ -256,8 +257,8 @@ def _arrive():
     s.update(scene="feedback", timer=0.0)
  
  
-def _to_result(is_clear):
-    _state.update(scene="result", timer=0.0, is_clear=is_clear)
+def _to_result(is_clear, boss_lose=False):
+    _state.update(scene="result", timer=0.0, is_clear=is_clear, boss_lose=boss_lose)
 
 
 def _next_question():
@@ -408,7 +409,6 @@ def update(votes, keys, dt):
                 else:
                     s["next_node"] = None
                 if (s["next_node"] is not None and not s["fell"]
-                        and s.get("genre") != "こども（ひらがな）"
                         and _node().get("fall", True)
                         and random.random() < FALL_RATE):
                     if FALL_ONCE:
@@ -432,6 +432,8 @@ def update(votes, keys, dt):
         dur = FEEDBACK_OK if s["judge_result"] == "correct" else FEEDBACK_NG
         if _is_boss() and s["boss_hp"] <= 0:
             dur = FEEDBACK_DOWN
+        elif _is_boss() and s["player_hp"] <= 0:
+            dur = FEEDBACK_LOSE
         if s["timer"] >= dur:
             if _is_boss():
                 if s["boss_hp"] <= 0:              # 撃破 → 神殿へ
@@ -439,7 +441,7 @@ def update(votes, keys, dt):
                     s["at_goal"] = True
                     _to_result(True)
                 elif s["player_hp"] <= 0:
-                    _to_result(False)
+                    _to_result(False, boss_lose=True)
                 else:
                     _next_question()               # まだ決着がつかない
             elif s["judge_result"] != "correct" and MISS_IS_GAMEOVER:
@@ -507,7 +509,7 @@ def _build(votes):
             "anim":        1.0,
             "chosen_text": s.get("chosen_text", "？"),
             "chosen_side": s.get("chosen_side", "none"),
-            "boss":        _is_boss(),               # ← この行を追加
+            "boss":        _is_boss(),             
         })
         return out
  
@@ -588,4 +590,5 @@ def _build(votes):
         out["correct_text"] = _correct_text()
         out["explain"]      = _explain()
         out["chosen_text"]  = s.get("chosen_text", "")
+        out["boss_lose"]    = s.get("boss_lose", False)
     return out
