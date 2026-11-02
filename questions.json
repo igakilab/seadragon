@@ -53,6 +53,294 @@
     "answer": "choice1",
     "time_limit": 10
   },
+    {
+    "genre": "生き物",
+    "difficulty": "やさしい",
+    "text": "ライオンは何食動物？",
+    "choice1": "肉食",
+    "choice2": "草食",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "やさしい",
+    "text": "ひまわりの種が好きなのは？",
+    "choice1": "猫",
+    "choice2": "ハムスター",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "やさしい",
+    "text": "ペンギンは何の仲間？",
+    "choice1": "魚",
+    "choice2": "鳥",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "カブトムシの足は何本？",
+    "choice1": "4本",
+    "choice2": "6本",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "サケはどこに卵を産む？",
+    "choice1": "川",
+    "choice2": "海",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "やさしい",
+    "text": "ダチョウは空を飛べる？",
+    "choice1": "飛べる",
+    "choice2": "飛べない",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "キリンの一日の睡眠時間は？",
+    "choice1": "8時間",
+    "choice2": "20分",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "カメの甲羅はどこの骨？",
+    "choice1": "あばら骨",
+    "choice2": "肩甲骨",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "エビのしっぽと同じ成分なのは？",
+    "choice1": "ゴキブリの羽",
+    "choice2": "あさりの貝殻",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "ダチョウの脳みその大きさは？",
+    "choice1": "卵",
+    "choice2": "かぼちゃ",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "ワニが口を開ける力は？",
+    "choice1": "30kg",
+    "choice2": "100kg",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "一般",
+    "text": "イルカは何類？",
+    "choice1": "魚類",
+    "choice2": "哺乳類",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "ハエは何色の光で死ぬ？",
+    "choice1": "青",
+    "choice2": "赤",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "ラッコは暖かい海にいくとどうなる？",
+    "choice1": "膨らむ",
+    "choice2": "沈む",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "ホッキョクグマの肌の色は？",
+    "choice1": "白",
+    "choice2": "黒",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "ウナギの体が黒いのはなぜ？",
+    "choice1": "紫外線から身を守るため",
+    "choice2": "捕食者から身を守るため",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "牛は一日に何リットルよだれをだす？",
+    "choice1": "80リットル",
+    "choice2": "180リットル",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "マグロができることは？",
+    "choice1": "背びれをしまう",
+    "choice2": "バックする",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "ゴリラの挨拶は何？",
+    "choice1": "おなら",
+    "choice2": "ゲップ",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "カピバラはおしりをグリグリされるとどうなる？",
+    "choice1": "甘えてくる",
+    "choice2": "寝る",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "ダンゴムシの好物は？",
+    "choice1": "コンクリート",
+    "choice2": "小石",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "専門",
+    "text": "アマエビは何で性別が変わる？",
+    "choice1": "泳いだ距離",
+    "choice2": "年齢",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "カブトガニの血の色は？",
+    "choice1": "青",
+    "choice2": "緑",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "シャム猫の毛が黒くなる原因は？",
+    "choice1": "衝撃",
+    "choice2": "温度",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "カブトガニの脳みその形は？",
+    "choice1": "ピーナッツ型",
+    "choice2": "ドーナツ型",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "キツツキが突くときどれくらいの衝撃を受けている？",
+    "choice1": "バスケットボールと衝突",
+    "choice2": "トラックと衝突",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "サソリに紫外線を当てるとどうなる？",
+    "choice1": "光る",
+    "choice2": "死ぬ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "モグラがトンネルを掘る速度は？",
+    "choice1": "カタツムリが進む速さ",
+    "choice2": "人間が歩く速さ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "ミズダコの寿命は何と同じ？",
+    "choice1": "ハムスター",
+    "choice2": "金魚",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "ペンギンはプロポーズするときに何をプレゼントする？",
+    "choice1": "氷",
+    "choice2": "小石",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "ゾウはどこで音を聞いてる？",
+    "choice1": "鼻",
+    "choice2": "足の裏",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "生き物",
+    "difficulty": "BOSS",
+    "text": "プラナリアは何に弱い？",
+    "choice1": "冷たい水",
+    "choice2": "ぬるま湯",
+    "answer": "choice2",
+    "time_limit": 10
+  },
   {
     "difficulty": "やさしい",
     "genre": "地理",
@@ -204,6 +492,330 @@
     "choice1": "ド/ミ♭/ソ♭/ラ",
     "choice2": "ド/ミ♭/ソ♭/シ♭",
     "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "やさしい",
+    "text": "1円玉を1枚作るのにかかる費用は？",
+    "choice1": "1円",
+    "choice2": "3円",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "やさしい",
+    "text": "任天堂は昔何を作ってた？",
+    "choice1": "花札",
+    "choice2": "けん玉",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "やさしい",
+    "text": "指パッチンの原理は？",
+    "choice1": "指がぶつかった音",
+    "choice2": "指が手のひらに当たった音",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "やさしい",
+    "text": "熱々のごはんに納豆をかけるとどうなる？",
+    "choice1": "栄養効果があがる",
+    "choice2": "栄養効果がさがる",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "やさしい",
+    "text": "カレーのシミはどうすれば綺麗に落ちる？",
+    "choice1": "天日干し",
+    "choice2": "陰干し",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "日本最大の砂丘はどっち？",
+    "choice1": "猿ヶ森砂丘",
+    "choice2": "鳥取砂丘",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "全世界の半分の富を持っている富豪は何人？",
+    "choice1": "31人",
+    "choice2": "62人",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "三文はおよそ何円？",
+    "choice1": "150円",
+    "choice2": "300円",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "ハグでストレスは何%軽減させる？",
+    "choice1": "30%",
+    "choice2": "60%",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "ドン・キホーテで一番売れてる商品は？",
+    "choice1": "びっくりチキン",
+    "choice2": "焼き芋",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "初老は何歳？",
+    "choice1": "40歳",
+    "choice2": "50歳",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "力士が食べるものは全て「ちゃんこ」と呼ぶ",
+    "choice1": "○",
+    "choice2": "✕",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "空き巣の被害に最も遭いやすいのは？",
+    "choice1": "金曜日",
+    "choice2": "日曜日",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "使命手配犯が自首したら罪は軽くなる？",
+    "choice1": "なる",
+    "choice2": "ならない",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "一般",
+    "text": "QRコードは何をヒントに作成された？",
+    "choice1": "囲碁",
+    "choice2": "将棋",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "ナイアガラの滝は世界遺産に登録されている",
+    "choice1": "○",
+    "choice2": "✕",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "日本初のセブンイレブンで一番最初に売れたのは？",
+    "choice1": "ボールペン",
+    "choice2": "サングラス",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "先に開発されたものは？",
+    "choice1": "マッチ",
+    "choice2": "ライター",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "宝くじで一等が当たる確率はサイコロで1の目が何回連続で出る確率と同じ？",
+    "choice1": "5回",
+    "choice2": "9回",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "海上自衛隊のメニューがカレーなのは？",
+    "choice1": "金曜日",
+    "choice2": "土曜日",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "告白は何曜日にすると成功しやすい？",
+    "choice1": "金曜日",
+    "choice2": "日曜日",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "小便小僧がおしっこをしているのはなぜ？",
+    "choice1": "爆弾の導火線の火を消すため",
+    "choice2": "火事の火を消すため",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "正しい表記は？",
+    "choice1": "メリーゴーランド",
+    "choice2": "メリーゴーラウンド",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "1円玉に描かれている木は？",
+    "choice1": "桜の木",
+    "choice2": "架空の木",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "喉が痛いときは何を食べると良い？",
+    "choice1": "マシュマロ",
+    "choice2": "レモンケーキ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "専門",
+    "text": "花火の先端の紙はどうするのが正しい？",
+    "choice1": "ちぎる",
+    "choice2": "燃やす",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "のりたまにはなにが入ってる？",
+    "choice1": "こしあん",
+    "choice2": "コーヒー",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "両国国技館の地下には何がある？",
+    "choice1": "焼き鳥工場",
+    "choice2": "ジム",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "伯方の塩の原産地は？",
+    "choice1": "メキシコ",
+    "choice2": "イタリア",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "立ちくらみの正式名称は？",
+    "choice1": "視界暗黒感",
+    "choice2": "眼前暗黒感",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "お菓子メーカーのロッテが初めて販売したのは？",
+    "choice1": "枕",
+    "choice2": "使い捨てカイロ",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "世界一短いエスカレーターは何段？",
+    "choice1": "3段",
+    "choice2": "5段",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "世界で初めてテレビに映ったのは？",
+    "choice1": "カタカナの「イ」",
+    "choice2": "英語の「Hello」",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "こたつの電気代はエアコンの何分の1以下？",
+    "choice1": "2分の1以下",
+    "choice2": "4分の1以下",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "掃除機のコードの黄色のテープの意味は？",
+    "choice1": "これ以上伸ばして使用",
+    "choice2": "これ以上伸ばさないで使用",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "雑学",
+    "difficulty": "BOSS",
+    "text": "虫刺されに何をかけると炎症が和らぐ？",
+    "choice1": "塩",
+    "choice2": "酢",
+    "answer": "choice2",
     "time_limit": 10
   },
   {
