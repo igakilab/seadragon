@@ -53,7 +53,7 @@
     "answer": "choice1",
     "time_limit": 10
   },
-    {
+  {
     "genre": "生き物",
     "difficulty": "やさしい",
     "text": "ライオンは何食動物？",
@@ -3470,6 +3470,276 @@
     "text": "サフランの使用部位",
     "choice1": "めしべ",
     "choice2": "おしべ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "日本の一般的なショートケーキの上にのっている定番の果物は？",
+    "choice1": "イチゴ",
+    "choice2": "バナナ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "カレーライスの黄色い色の元になっているスパイスは？",
+    "choice1": "ターメリック",
+    "choice2": "シナモン",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "木綿豆腐と絹ごし豆腐、崩れにくくて鍋料理に向いているのは？",
+    "choice1": "木綿豆腐",
+    "choice2": "絹ごし豆腐",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "メロンパンのメロンの由来として有力なのは？",
+    "choice1": "見た目",
+    "choice2": "メロンの果汁",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "チョコレートの原料カカオ豆は木の実のどこ？",
+    "choice1": "種子",
+    "choice2": "果肉",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "スイカは農林水産省の分類ではどっち？",
+    "choice1": "野菜",
+    "choice2": "果物",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "緑茶・ウーロン茶・紅茶の原料となる茶葉は？",
+    "choice1": "同じ植物",
+    "choice2": "全く別の植物",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "パスタの茹で具合で芯がわずかに残る状態を指すイタリア語は？",
+    "choice1": "アルデンテ",
+    "choice2": "ベン・コット",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "味噌汁の味噌の主原料となる豆は？",
+    "choice1": "大豆",
+    "choice2": "小豆",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "簡単",
+    "text": "お米を主原料として作られるお酒は？",
+    "choice1": "日本酒",
+    "choice2": "ワイン",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "イチゴの表面にあるつぶつぶの正体は？",
+    "choice1": "種",
+    "choice2": "果実",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "フランスパンの伝統的な材料に含まれていないのは？",
+    "choice1": "砂糖",
+    "choice2": "塩",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "木綿豆腐と絹ごし豆腐で、カルシウムが多いのは？",
+    "choice1": "木綿豆腐",
+    "choice2": "絹ごし豆腐",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "ポン酢のポンの語源となった言葉は？",
+    "choice1": "柑橘果汁",
+    "choice2": "日本酒",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "ショートケーキのショートの本来の意味は？",
+    "choice1": "背が低い",
+    "choice2": "サクサク・もろい",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "天ぷら粉を溶くときに冷水を使う理由は？",
+    "choice1": "グルテンの生成を抑えるため",
+    "choice2": "油の温度を下げるため",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "ナポリタンスパゲッティが誕生した場所は？",
+    "choice1": "イタリア・ナポリ",
+    "choice2": "日本・横浜",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "生ハムのプロシュートとハモン・セラーノでスペイン産は？",
+    "choice1": "ハモン・セラーノ",
+    "choice2": "プロシュート",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "ウスターソースの酸味や甘みのベースに使われる主な果物は？",
+    "choice1": "リンゴ",
+    "choice2": "デーツ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "一般",
+    "text": "ナスのアク抜きをする際に浸ける液体として適しているのは？",
+    "choice1": "水",
+    "choice2": "お湯",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "専門",
+    "text": "ワサビのツーンとする辛味成分は？",
+    "choice1": "カプサイシン",
+    "choice2": "アリルイソチオシアネート",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "専門",
+    "text": "親子丼を最初に考案したとされる東京の老舗店は？",
+    "choice1": "玉ひで",
+    "choice2": "鳥つね",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "専門",
+    "text": "肉を加熱した際に香ばしい茶色の焼き色がつく反応は？",
+    "choice1": "メイラード反応",
+    "choice2": "キャラメル化",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "専門",
+    "text": "世界三大珍味キャビアを採取するチョウザメは？",
+    "choice1": "軟骨魚類",
+    "choice2": "硬骨魚類",
+    "answer": "choice2",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "専門",
+    "text": "コンソメスープの濁りを吸着して澄んだ琥珀色にする材料は？",
+    "choice1": "卵白",
+    "choice2": "ゼラチン",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "専門",
+    "text": "ワインの樽熟成でバニラのような香りをもたらす成分は？",
+    "choice1": "バニリン",
+    "choice2": "タンニン",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "BOSS",
+    "text": "世界一高価なスパイスサフランは植物のどの部分？",
+    "choice1": "めしべ",
+    "choice2": "おしべ",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "BOSS",
+    "text": "伝統的なバルサミコ酢の原料となるブドウ果汁の最低熟成期間は？",
+    "choice1": "12年",
+    "choice2": "5年",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "BOSS",
+    "text": "フグの猛毒テトロドトキシンは本来どこから体内に蓄積される？",
+    "choice1": "エサの食物連鎖",
+    "choice2": "フグ自身の分泌器官",
+    "answer": "choice1",
+    "time_limit": 10
+  },
+  {
+    "genre": "たべもの",
+    "difficulty": "BOSS",
+    "text": "高級コーヒー豆コピ・ルアクを体内で発酵・排泄する動物は？",
+    "choice1": "ジャコウネコ",
+    "choice2": "ハナグマ",
     "answer": "choice1",
     "time_limit": 10
   },
