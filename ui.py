@@ -5,7 +5,7 @@ import random
 import pygame
 
 WIDTH, HEIGHT = 1280, 720
-FULLSCREEN = False
+FULLSCREEN = True
 
 ZOOM_MAX   = 1.40
 ZOOM_SLOW  = 0.06
