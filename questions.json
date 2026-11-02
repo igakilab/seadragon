@@ -1,6 +1,6 @@
 [
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "世界で一番大きな生き物は？",
     "choice1": "シロナガスクジラ",
@@ -9,7 +9,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "パンダの主食は？",
     "choice1": "タケノコ",
@@ -18,7 +18,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "野生のコアラが住んでいる場所は？",
     "choice1": "南アフリカ",
@@ -27,7 +27,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "コアラが1日のうち半分以上の時間を使ってしているのは？",
     "choice1": "寝ること",
@@ -36,7 +36,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "一番速く走れる動物は？",
     "choice1": "チーター",
@@ -45,7 +45,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "チーターが走るときの一番速いスピードはどれ？",
     "choice1": "車",
@@ -54,7 +54,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "ライオンは何食動物？",
     "choice1": "肉食",
@@ -63,7 +63,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "ひまわりの種が好きなのは？",
     "choice1": "猫",
@@ -72,7 +72,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "ペンギンは何の仲間？",
     "choice1": "魚",
@@ -81,7 +81,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "カブトムシの足は何本？",
     "choice1": "4本",
@@ -90,7 +90,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "サケはどこに卵を産む？",
     "choice1": "川",
@@ -99,7 +99,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "ダチョウは空を飛べる？",
     "choice1": "飛べる",
@@ -108,7 +108,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "キリンの一日の睡眠時間は？",
     "choice1": "8時間",
@@ -117,7 +117,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "カメの甲羅はどこの骨？",
     "choice1": "あばら骨",
@@ -126,7 +126,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "エビのしっぽと同じ成分なのは？",
     "choice1": "ゴキブリの羽",
@@ -135,7 +135,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "ダチョウの脳みその大きさは？",
     "choice1": "卵",
@@ -144,7 +144,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "ワニが口を開ける力は？",
     "choice1": "30kg",
@@ -153,7 +153,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "イルカは何類？",
     "choice1": "魚類",
@@ -162,7 +162,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "ハエは何色の光で死ぬ？",
     "choice1": "青",
@@ -171,7 +171,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "ラッコは暖かい海にいくとどうなる？",
     "choice1": "膨らむ",
@@ -180,7 +180,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "ホッキョクグマの肌の色は？",
     "choice1": "白",
@@ -189,7 +189,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "ウナギの体が黒いのはなぜ？",
     "choice1": "紫外線から身を守るため",
@@ -198,7 +198,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "牛は一日に何リットルよだれをだす？",
     "choice1": "80リットル",
@@ -207,7 +207,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "マグロができることは？",
     "choice1": "背びれをしまう",
@@ -216,7 +216,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "ゴリラの挨拶は何？",
     "choice1": "おなら",
@@ -225,7 +225,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "カピバラはおしりをグリグリされるとどうなる？",
     "choice1": "甘えてくる",
@@ -234,7 +234,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "ダンゴムシの好物は？",
     "choice1": "コンクリート",
@@ -243,7 +243,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "専門",
     "text": "アマエビは何で性別が変わる？",
     "choice1": "泳いだ距離",
@@ -252,7 +252,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "カブトガニの血の色は？",
     "choice1": "青",
@@ -261,7 +261,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "シャム猫の毛が黒くなる原因は？",
     "choice1": "衝撃",
@@ -270,7 +270,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "カブトガニの脳みその形は？",
     "choice1": "ピーナッツ型",
@@ -279,7 +279,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "キツツキが突くときどれくらいの衝撃を受けている？",
     "choice1": "バスケットボールと衝突",
@@ -288,7 +288,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "サソリに紫外線を当てるとどうなる？",
     "choice1": "光る",
@@ -297,7 +297,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "モグラがトンネルを掘る速度は？",
     "choice1": "カタツムリが進む速さ",
@@ -306,7 +306,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "ミズダコの寿命は何と同じ？",
     "choice1": "ハムスター",
@@ -315,7 +315,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "ペンギンはプロポーズするときに何をプレゼントする？",
     "choice1": "氷",
@@ -324,7 +324,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "ゾウはどこで音を聞いてる？",
     "choice1": "鼻",
@@ -333,7 +333,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "BOSS",
     "text": "プラナリアは何に弱い？",
     "choice1": "冷たい水",
@@ -819,7 +819,7 @@
     "time_limit": 10
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "やさしい",
     "text": "パンダの赤ちゃんは生まれたとき何色？",
     "choice1": "ピンク色",
@@ -829,7 +829,7 @@
     "explain": "毛がなくてピンク色。白黒模様は生後1〜2週間で出てくる"
   },
   {
-    "genre": "生き物",
+    "genre": "いきもの",
     "difficulty": "一般",
     "text": "タコの心臓はいくつ？",
     "choice1": "１つ",
