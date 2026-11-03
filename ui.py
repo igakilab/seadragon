@@ -5,7 +5,7 @@ import random
 import pygame
 
 WIDTH, HEIGHT = 1280, 720
-FULLSCREEN = True
+FULLSCREEN = False
 
 ZOOM_MAX   = 1.40
 ZOOM_SLOW  = 0.06
@@ -408,7 +408,7 @@ def _result_clear(state, p):
     
     c_alpha = _seg(p, 0.70, 1.00)
     if c_alpha > 0:
-        credit_text = "BGM,SE : BGM工房404 / OtoLogic / ポケットサウンド – https://pocket-se.info/"
+        credit_text = "BGM,SE : BGM工房404 / OtoLogic / ポケットサウンド – https://pocket-se.info/ 音楽：ユーフルカ https://youfulca.com/"
         surf = _text_surf(credit_text, 18, (200, 200, 200), ow=1)
         # 右端から 30px 空けた位置（WIDTH - 30）に右揃えで配置
         _screen.blit(surf, surf.get_rect(right=WIDTH - 30, bottom=HEIGHT - 20))
@@ -445,7 +445,7 @@ def _result_gameover(state, p):
     
     c_alpha = _seg(p, 0.70, 1.00)
     if c_alpha > 0:
-        credit_text = "BGM,SE : BGM工房404 / OtoLogic / ポケットサウンド – https://pocket-se.info/"
+        credit_text = "BGM,SE : BGM工房404 / OtoLogic / ポケットサウンド – https://pocket-se.info/ 音楽：ユーフルカ https://youfulca.com/"
         surf = _text_surf(credit_text, 18, (200, 200, 200), ow=1)
         # 右端から 30px 空けた位置（WIDTH - 30）に右揃えで配置
         _screen.blit(surf, surf.get_rect(right=WIDTH - 30, bottom=HEIGHT - 20))

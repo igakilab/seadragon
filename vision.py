@@ -3,7 +3,7 @@
 import sys
 import cv2
 
-USE_CAMERA  = False         # False にするとキーボード（← →）だけで動く
+USE_CAMERA  = True         # False にするとキーボード（← →）だけで動く
 CAMERA_ID   = 1           # 0=内蔵カメラ、1=USBカメラ、2=USBカメラ2台目
 FRAME_W     = 960
 FRAME_H     = 540
