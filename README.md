@@ -20,8 +20,8 @@ py -3.11 --version
 
 **A. Gitを使う場合**
 ```
-git clone https://github.com/<ユーザー名>/<リポジトリ名>.git
-cd <リポジトリ名>
+git clone https://github.com/igakilab/seadragon.git
+cd seadragon
 ```
 ※ GitHub Desktop の「File」→「Clone repository」でもダウンロードできます。
 
