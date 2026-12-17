@@ -10,8 +10,8 @@
 
 1. リポジトリをクローンします。
 ```
-git clone https://github.com/kumashun12/quiz-game.git
-cd quiz-game-copy
+git clone https://github.com/igakilab/seadragon.git
+cd seadragon
 ```
 
 2. Pythonのバージョンを確認します。
